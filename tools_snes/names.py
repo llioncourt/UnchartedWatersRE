@@ -136,6 +136,7 @@ FUNCS = {
     ('root', 0x205A): 'display_setup', ('root', 0x20CC): 'base_gfx_load', ('root', 0x2159): 'data_files_open',
     ('root', 0x218F): 'game_init',
     ('root', 0x82A5): 'calendar_loop', ('root', 0x7E20): 'days_in_month', ('root', 0x8029): 'daily_step', ('root', 0x7DF5): 'is_leap_year',
+    ('root', 0x3D91): 'pad_wait_change',
     ('cminato', 0x96CA): 'rival_merchant_trade', ('cminato', 0x9AFF): 'rival_fleet_home',
     ('cminato', 0xA102): 'rival_pick_destination',
     ('ibento', 0x983A): 'mission_crates_set', ('ibento', 0x985D): 'mission_letter_set',

@@ -1923,7 +1923,7 @@ SENMAIN_L_B001:
   k_callx SENMAIN_F_AF85, 6
   k_pushi 6
   k_push -2
-  k_callx RF_3D91, 4
+  k_callx pad_wait_change, 4
   k_pushi 0
   k_callx pad_buttons, 2
   k_stl -2
@@ -2542,7 +2542,7 @@ SENMAIN_L_B3DD:
   k_jumpt SENMAIN_L_B3DD
   k_pushi 6
   k_push -8
-  k_callx RF_3D91, 4
+  k_callx pad_wait_change, 4
   k_pushi 0
   k_callx pad_buttons, 2
   k_stl -8
@@ -3716,7 +3716,7 @@ SENMAIN_L_BB75:
   k_stl -10
   k_pushi 6
   k_push -6
-  k_callx RF_3D91, 4
+  k_callx pad_wait_change, 4
   k_pushi 0
   k_callx pad_buttons, 2
   k_stl -6

@@ -687,7 +687,7 @@ JOURIKU_L_9A29:
   k_stl -2
   k_pushi 12
   k_push -10
-  k_callx RF_3D91, 4
+  k_callx pad_wait_change, 4
   k_pushi 0
   k_callx pad_buttons, 2
   k_stl -10

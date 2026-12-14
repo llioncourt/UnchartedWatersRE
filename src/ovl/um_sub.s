@@ -2403,7 +2403,7 @@ UM_SUB_L_C167:
   k_stl -2
   k_pushi 10
   k_push -2
-  k_callx RF_3D91, 4
+  k_callx pad_wait_change, 4
   k_ldl -2
   k_switchn 4
     .word $0100, UM_SUB_L_C1BF

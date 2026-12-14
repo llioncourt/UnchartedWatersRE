@@ -3544,7 +3544,7 @@ RL_37E9:
   k_stl -2
   k_pushi 12
   k_push -10
-  k_callx RF_3D91, 4
+  k_callx pad_wait_change, 4
   k_pushi 0
   k_callx pad_buttons, 2
   k_stl -10
@@ -4340,7 +4340,7 @@ bg_maps_clear_all:
   k_callx bg_map_clear, 2
   k_return
 ; sys: wait_frames | calls 1
-RF_3D91:
+pad_wait_change:
   k_func 0
   k_jump RL_3DAA
 RL_3D99:
@@ -6520,7 +6520,7 @@ RL_49D3:
 RL_49E8:
   k_pushi 12
   k_push -2
-  k_callx RF_3D91, 4
+  k_callx pad_wait_change, 4
   k_call RF_3759
   k_stl -2
   k_ldl -2
@@ -10541,7 +10541,7 @@ RL_6363:
   k_callx RF_3E5A, 14
   k_pushi 7
   k_push -6
-  k_callx RF_3D91, 4
+  k_callx pad_wait_change, 4
   k_pushi 0
   k_callx pad_buttons, 2
   k_stl -6
@@ -13315,7 +13315,7 @@ RL_73F9:
 RL_73FB:
   k_push -6
   k_push -18
-  k_callx RF_3D91, 4
+  k_callx pad_wait_change, 4
   k_jump RL_736A
 RL_7404:
   k_ldln -95
@@ -13951,7 +13951,7 @@ RL_7777:
 RL_77C9:
   k_push -6
   k_push -18
-  k_callx RF_3D91, 4
+  k_callx pad_wait_change, 4
   k_ldli 8
   k_stl -6
   k_pusha g_fh_fdata
@@ -14354,7 +14354,7 @@ RL_7A44:
   k_stl -18
   k_push -6
   k_push -18
-  k_callx RF_3D91, 4
+  k_callx pad_wait_change, 4
   k_pusharg 17
   k_leal -57
   k_pushl

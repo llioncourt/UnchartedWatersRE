@@ -1587,7 +1587,7 @@ KOUEKI_L_B9F0:
   k_callx RF_3E5A, 14
   k_pushi 12
   k_push -6
-  k_callx RF_3D91, 4
+  k_callx pad_wait_change, 4
   k_ldl -6
   k_switchn 4
     .word $0100, KOUEKI_L_BA59

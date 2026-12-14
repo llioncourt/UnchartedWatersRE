@@ -776,7 +776,7 @@ S_PK_F_BC4E:
   k_stl -2
   k_pushi 8
   k_push -2
-  k_callx RF_3D91, 4
+  k_callx pad_wait_change, 4
 S_PK_L_BC81:
   k_pushi 0
   k_push -16
@@ -798,7 +798,7 @@ S_PK_L_BC9E:
   k_stl -2
   k_push -14
   k_push -2
-  k_callx RF_3D91, 4
+  k_callx pad_wait_change, 4
   k_ldl -2
   k_switchn 4
     .word $0100, S_PK_L_BD6D

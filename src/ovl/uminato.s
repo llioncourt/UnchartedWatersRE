@@ -127,7 +127,7 @@ UMINATO_L_96AD:
   k_stl -2
   k_pushi 12
   k_push -2
-  k_callx RF_3D91, 4
+  k_callx pad_wait_change, 4
   k_ldl -2
   k_switchn 4
     .word $0100, UMINATO_L_9722

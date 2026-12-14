@@ -1063,7 +1063,7 @@ UCOM_L_9C49:
   k_callx UCOM_F_9615, 6
   k_pushi 12
   k_pushn -32
-  k_callx RF_3D91, 4
+  k_callx pad_wait_change, 4
   k_call RF_3759
   k_stln -32
   k_switchn 4
@@ -1404,7 +1404,7 @@ UCOM_L_9E55:
   k_callx UCOM_F_9615, 6
   k_pushi 6
   k_push -2
-  k_callx RF_3D91, 4
+  k_callx pad_wait_change, 4
   k_call RF_3759
   k_stl -2
   k_ldl -2
@@ -5621,7 +5621,7 @@ UCOM_L_B8E8:
   k_callx RF_3E5A, 14
   k_pushi 12
   k_push -8
-  k_callx RF_3D91, 4
+  k_callx pad_wait_change, 4
   k_pushi 0
   k_callx pad_buttons, 2
   k_stl -8

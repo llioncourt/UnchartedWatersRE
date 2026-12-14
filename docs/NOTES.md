@@ -105,9 +105,10 @@ Feito nesta janela (ROM IDENTICAL conferido com ca65/ld65 depois das trocas):
 - `root` $82A5 `calendar_loop`: laço principal do calendário. Para cada mês (`g_month` < 12) chama `daily_step` ($8029) uma vez por dia enquanto `g_day` < `days_in_month(g_year, g_month)` ($7E20), sai se `g_ending` ligar; no fim do mês zera `g_day`, roda o overlay maituki e avança `g_month`; no fim do ano zera `g_month` e chama `deadline_check`.
 - `root` $7E20 `days_in_month(ano, mês)`: lê a tabela `RD_949E[mês]` e soma 1 quando o mês é 1 (fevereiro, contando de 0) e `is_leap_year` ($7DF5) dá verdadeiro para `ano + 1500`; logo `g_year` guarda o ano menos 1500.
 - `daily_step` começa com `rand(20)`: se der 0, roda o overlay ibento (1 chance em 20 por dia).
+- `root` $3D91 `pad_wait_change(estado, n)`: espera até n quadros enquanto `pad_buttons(0)` continuar igual ao primeiro argumento.
 
 Não identificado (fica por endereço): o significado do bit 2 de `$EA89` e do byte `$F277`; `root` $229B chama `sound_effect(0)` (sensou, uarugo, scom), mas o efeito de 0 não está provado; o que o modo 0/1 muda dentro de `text_print`.
 
-Total desta janela: 30 funções de `root` nomeadas; restam 201 rótulos `RF_` no `root`, mais os overlays. Para conferir: `python3 build.py <ROM>` com ca65/ld65 no PATH tem que dar ROM IDENTICAL.
+Total desta janela: 31 funções de `root` nomeadas; restam 200 rótulos `RF_` no `root`, mais os overlays. Para conferir: `python3 build.py <ROM>` com ca65/ld65 no PATH tem que dar ROM IDENTICAL.
 
 Onde retomar: o próximo passo natural é `daily_step` ($8029) e o que ela chama (frotas, `RF_7DB7`), depois `RF_3C4E` (chama `text_print` e `text_printf_mode1`) e `RF_3935` (converte número em dígitos e mexe em sprites; papel ainda não provado). Também há funções pequenas de `root` ainda sem nome (lista: rótulos `RF_` com até 9 instruções em `src/root.s`), por exemplo $23C0 e $66E1 (leem os campos +22 e +20 da carga do navio, `$E9A6 + 24×s`, ainda sem significado) e $59A3 (tabela `RD_8FDB`). Cada nome novo entra em `tools_snes/names.py`, na fonte e em `docs/NAMES.md`, e o build tem que continuar ROM IDENTICAL.

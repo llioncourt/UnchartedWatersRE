@@ -211,6 +211,7 @@ Gerado de `tools_snes/names.py`. O que não tem nome aqui mantém o rótulo de e
 | root | $372C | `pad_buttons_any` |
 | root | $3D5C | `bg_map_clear` |
 | root | $3D7C | `bg_maps_clear_all` |
+| root | $3D91 | `pad_wait_change` |
 | root | $3DB2 | `delay_frames_breakable` |
 | root | $3F31 | `rng_seed` |
 | root | $3F4F | `map_rom_read` |

@@ -641,7 +641,7 @@ INITOP_L_9AFC:
   k_callx RF_3E5A, 14
   k_pushn -53
   k_pushn -55
-  k_callx RF_3D91, 4
+  k_callx pad_wait_change, 4
   k_ldli 12
   k_stln -53
   k_pushi 0
