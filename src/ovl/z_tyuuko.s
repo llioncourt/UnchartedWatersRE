@@ -865,7 +865,7 @@ Z_TYUUKO_L_D5E3:
   k_pushn -13
   k_pushi 1
   k_pushiw Z_TYUUKO_D_DA1E
-  k_callx RF_3C4E, 8
+  k_callx number_prompt, 8
   k_stln -11
   k_ldln -11
   k_ldriw $0E0A

@@ -1845,7 +1845,7 @@ ZOUSEN_L_BD78:
   k_push -2
   k_pushi 1
   k_pushiw ZOUSEN_D_CBB2
-  k_callx RF_3C4E, 6
+  k_callx number_prompt, 6
   k_stl -4
   k_ldl -4
   k_ldrib -1

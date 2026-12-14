@@ -455,7 +455,7 @@ UMINATO2_L_B31F:
   k_push -2
   k_pushi 0
   k_pushiw UMINATO2_D_B9FA
-  k_callx RF_3C4E, 8
+  k_callx number_prompt, 8
   k_stl -8
   k_ldl -8
   k_ldrib -1

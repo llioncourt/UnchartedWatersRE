@@ -695,7 +695,7 @@ S_PK_F_BBD4:
   k_pusharg 13
   k_pusharg 11
   k_pushiw S_PK_D_D29C
-  k_callx RF_3C4E, 8
+  k_callx number_prompt, 8
   k_stln -3
   k_ldli 0
   k_stla $F18C

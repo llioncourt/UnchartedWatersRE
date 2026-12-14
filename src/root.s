@@ -2015,7 +2015,7 @@ RF_2D39:
   k_pushi 10
   k_pushi 1
   k_pushiw RD_8E6A
-  k_callx RF_3C4E, 8
+  k_callx number_prompt, 8
   k_stl -2
   k_ldl -2
   k_ldrib -1
@@ -4162,7 +4162,7 @@ RL_3C37:
   k_long $27
   k_return
 ; calls 3
-RF_3C4E:
+number_prompt:
   k_func 0
   k_pushi 1
   k_pusharg 11
@@ -4184,16 +4184,16 @@ RF_3C6D:
   k_pusharg 15
   k_pusharg 13
   k_pusharg 11
-  k_callx RF_3C4E, 8
+  k_callx number_prompt, 8
   k_return
 ; calls 1
-RF_3C7B:
+number_prompt_from1:
   k_func 0
   k_pushi 1
   k_pusharg 13
   k_pushi 1
   k_pusharg 11
-  k_callx RF_3C4E, 8
+  k_callx number_prompt, 8
   k_return
 ; sys: tilemap_write, sprite_commit
 RF_3C89:
@@ -11478,7 +11478,7 @@ RL_6954:
   k_push -2
   k_pushi 0
   k_pushiw RD_9279
-  k_callx RF_3C4E, 8
+  k_callx number_prompt, 8
   k_stl -4
   k_ldl -4
   k_ldrib -1
@@ -11640,7 +11640,7 @@ RF_6A2A:
   k_push -2
   k_pushi 0
   k_pushiw RD_92A4
-  k_callx RF_3C4E, 8
+  k_callx number_prompt, 8
   k_stl -4
   k_ldl -4
   k_ldrib -1

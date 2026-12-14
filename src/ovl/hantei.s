@@ -283,7 +283,7 @@ HANTEI_L_B1BF:
   k_pusha g_player_gold
   k_pushi 1
   k_pusha HANTEI_D_B7C0
-  k_callx RF_3C4E, 6
+  k_callx number_prompt, 6
   k_stl -2
   k_ldl -2
   k_ldrib -1
@@ -621,7 +621,7 @@ HANTEI_L_B47B:
   k_pusha g_player_gold
   k_pushi 1
   k_pushiw HANTEI_D_BAE8
-  k_callx RF_3C4E, 8
+  k_callx number_prompt, 8
   k_stl -2
   k_ldl -2
   k_ldrib -1

@@ -209,6 +209,8 @@ Gerado de `tools_snes/names.py`. O que não tem nome aqui mantém o rótulo de e
 | root | $3654 | `delay_frames` |
 | root | $366B | `str_to_long` |
 | root | $372C | `pad_buttons_any` |
+| root | $3C4E | `number_prompt` |
+| root | $3C7B | `number_prompt_from1` |
 | root | $3D5C | `bg_map_clear` |
 | root | $3D7C | `bg_maps_clear_all` |
 | root | $3D91 | `pad_wait_change` |

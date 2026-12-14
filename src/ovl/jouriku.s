@@ -1233,7 +1233,7 @@ JOURIKU_L_9DBB:
   k_push -12
   k_pushi 0
   k_pushiw JOURIKU_D_A59D
-  k_callx RF_3C4E, 6
+  k_callx number_prompt, 6
   k_stl -8
   k_ldl -8
   k_ldrib -1

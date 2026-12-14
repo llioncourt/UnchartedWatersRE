@@ -1894,7 +1894,7 @@ KOUEKI_L_BBBA:
   k_push -4
   k_pushi 1
   k_pushiw KOUEKI_D_C921
-  k_callx RF_3C4E, 8
+  k_callx number_prompt, 8
   k_stl -2
   k_ldl -2
   k_ldrib -1
@@ -3069,7 +3069,7 @@ KOUEKI_L_C3F6:
   k_push -2
   k_pushi 1
   k_pushiw KOUEKI_D_CB7B
-  k_callx RF_3C4E, 8
+  k_callx number_prompt, 8
   k_stl -4
   k_ldl -4
   k_ldrib -1

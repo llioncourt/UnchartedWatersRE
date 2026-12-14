@@ -1602,7 +1602,7 @@ UCOM_L_9F74:
   k_callx text_printf_mode1, 4
   k_pusharg 11
   k_pushiw UCOM_D_C185
-  k_callx RF_3C7B, 4
+  k_callx number_prompt_from1, 4
   k_stl -10
   k_ldl -10
   k_ldrib -1
@@ -5393,7 +5393,7 @@ UCOM_L_B79D:
   k_push -8
   k_pushi 1
   k_pushiw UCOM_D_C768
-  k_callx RF_3C4E, 8
+  k_callx number_prompt, 8
   k_stl -6
   k_ldl -6
   k_ldrib -1

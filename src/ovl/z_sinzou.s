@@ -1033,7 +1033,7 @@ Z_SINZOU_L_D651:
   k_pushn -11
   k_pushi 1
   k_pushiw Z_SINZOU_D_DA91
-  k_callx RF_3C4E, 8
+  k_callx number_prompt, 8
   k_stln -5
   k_ldln -5
   k_ldrib -1
