@@ -2,10 +2,10 @@
 RF_2003 = $2003
 overlay9600_load = $200C
 RL_2059 = $2059
-RF_205A = $205A
-RF_20CC = $20CC
-RF_2159 = $2159
-RF_218F = $218F
+display_setup = $205A
+base_gfx_load = $20CC
+data_files_open = $2159
+game_init = $218F
 game_main = $219E
 RD_21BA = $21BA
 syscall = $21BE

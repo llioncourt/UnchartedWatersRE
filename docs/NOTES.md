@@ -98,9 +98,10 @@ Feito nesta janela (ROM IDENTICAL conferido com ca65/ld65 depois das trocas):
 - `root` $3DB2 `delay_frames_breakable`: espera até N quadros (`wait_frames(1)` por volta), mas sai antes se `pad_buttons(0)` devolver botão apertado.
 - `root` $362A `pad_buttons`: com argumento n > 0 devolve `pad_read((n − 1) mod 2)`; com 0 devolve `pad_read(0)` e, se vier zero, `pad_read(1)`. $372C `pad_buttons_any` é `pad_buttons(0)`.
 - `root` $200C `overlay9600_load`: abre o arquivo cujo nome está em `RD_8ACE[n]`, lê `RD_8B31[n]` bytes para `$7E:9600`, fecha e, se o segundo argumento não for zero, chama `$9600`. Índices conferidos na ROM: 0 initop, 1 ibento, 2 maituki, 3 cminato, 4 ucom, 5 uarugo, 6 jouriku, 7 uminato, 8 sensou, 9 scom, 10 ending.
-- `root` $219E `game_main`: chama `RF_218F`, zera `g_ending`, roda o overlay initop, chama `RF_82A5` e depois roda o overlay ending.
+- `root` $219E `game_main`: chama `game_init`, zera `g_ending`, roda o overlay initop, chama `RF_82A5` e depois roda o overlay ending.
 - `root` $21CA `sound_effect_gated`: com argumento n ≥ 23 e o bit 2 de `$EA89` ligado, chama `sound_effect(n − 22)`; abaixo de 23 não faz nada.
 - `root` $366B `str_to_long`: pula espaços e tabs e converte os dígitos decimais seguintes num valor de 32 bits.
+- `root` $218F `game_init`: chama `display_setup` ($205A, monta uma tabela local e chama `display_init`), `data_files_open` ($2159, abre sgdata, cbmap0, fdata e kdata e guarda os handles em `g_fh_*`) e `base_gfx_load` ($20CC, chamada também pelo overlay initop: `screen_off`, descomprime gráficos do banco $0C com `lz_decompress` e sobe para a VRAM com `vram_load_tiles`).
 
 Não identificado (fica por endereço): o significado do bit 2 de `$EA89` e do byte `$F277`; `root` $229B chama `sound_effect(0)` (sensou, uarugo, scom), mas o efeito de 0 não está provado; o que o modo 0/1 muda dentro de `text_print`.
 

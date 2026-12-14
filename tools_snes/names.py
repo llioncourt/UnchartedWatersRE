@@ -133,6 +133,8 @@ FUNCS = {
     ('root', 0x362A): 'pad_buttons', ('root', 0x372C): 'pad_buttons_any',
     ('root', 0x200C): 'overlay9600_load', ('root', 0x219E): 'game_main', ('root', 0x21CA): 'sound_effect_gated',
     ('root', 0x366B): 'str_to_long',
+    ('root', 0x205A): 'display_setup', ('root', 0x20CC): 'base_gfx_load', ('root', 0x2159): 'data_files_open',
+    ('root', 0x218F): 'game_init',
     ('cminato', 0x96CA): 'rival_merchant_trade', ('cminato', 0x9AFF): 'rival_fleet_home',
     ('cminato', 0xA102): 'rival_pick_destination',
     ('ibento', 0x983A): 'mission_crates_set', ('ibento', 0x985D): 'mission_letter_set',

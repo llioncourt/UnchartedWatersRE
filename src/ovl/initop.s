@@ -3244,7 +3244,7 @@ INITOP_F_AD8D:
   k_pushi 0
   k_pushi 0
   k_callx RF_530E, 4
-  k_call RF_20CC
+  k_call base_gfx_load
   k_pushi 15
   k_pushib 37
   k_callx syscall, 4  ; sys 37 brightness_set

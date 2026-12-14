@@ -50,7 +50,7 @@ overlay9600_load:
 RL_2059:
   k_return
 ; sys: display_init
-RF_205A:
+display_setup:
   k_func 258
   k_leal -256
   k_stlf -258
@@ -105,7 +105,7 @@ RF_205A:
   k_callx syscall, 4  ; sys 1 display_init
   k_return
 ; sys: hv_counter_read, screen_off, lz_decompress, vram_load_tiles, vram_load_obj_tiles, screen_on | calls 3
-RF_20CC:
+base_gfx_load:
   k_func 0
   k_pushib 21
   k_callx syscall, 2  ; sys 21 hv_counter_read
@@ -171,7 +171,7 @@ RF_20CC:
   k_callx RF_3E7E, 4
   k_return
 ; sys: file_open | vars: g_fh_sgdata, g_fh_cbmap0, g_fh_fdata, g_fh_kdata
-RF_2159:
+data_files_open:
   k_func 0
   k_pushiw RD_8B47
   k_pushib 24
@@ -191,16 +191,16 @@ RF_2159:
   k_stla g_fh_kdata
   k_return
 ; calls 3
-RF_218F:
+game_init:
   k_func 0
-  k_call RF_205A
-  k_call RF_2159
-  k_call RF_20CC
+  k_call display_setup
+  k_call data_files_open
+  k_call base_gfx_load
   k_return
 ; vars: g_ending | calls 3
 game_main:
   k_func 0
-  k_call RF_218F
+  k_call game_init
   k_ldli 0
   k_stlba g_ending
   k_pushi 1
