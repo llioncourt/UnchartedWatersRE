@@ -165,7 +165,7 @@ OUKYU_L_B134:
   k_jumpf OUKYU_L_B13B
   k_return
 OUKYU_L_B13B:
-  k_call RF_2281
+  k_call sound_stop_gated
   k_ldl -4
   k_return
 ; vars: g_cargo | calls 1
@@ -1889,7 +1889,7 @@ OUKYU_L_BE8A:
   k_ldli 1
   k_return
 OUKYU_L_BE9E:
-  k_call RF_2281
+  k_call sound_stop_gated
   k_ldli 0
   k_return
 OUKYU_L_BEA3:
@@ -2595,7 +2595,7 @@ OUKYU_L_C3D1:
   k_ldli 1
   k_return
 OUKYU_L_C416:
-  k_call RF_2281
+  k_call sound_stop_gated
   k_pushi 1
   k_pushi 10
   k_callx RF_21EA, 4
@@ -2964,7 +2964,7 @@ OUKYU_L_C6E4:
   k_pushi 3
   k_pushib 56
   k_callx syscall, 6  ; sys 56 anim_control
-  k_call RF_2281
+  k_call sound_stop_gated
   k_ldli 1
   k_return
 OUKYU_L_C718:

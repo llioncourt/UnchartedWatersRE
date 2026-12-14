@@ -306,7 +306,7 @@ RL_2263:
   k_ldli 0
   k_return
 ; sys: sound_play
-RF_2265:
+sound_play_gated:
   k_func 0
   k_ldlba $EA89
   k_ldri 4
@@ -321,7 +321,7 @@ RF_2265:
 RL_2280:
   k_return
 ; sys: sound_stop
-RF_2281:
+sound_stop_gated:
   k_func 0
   k_ldlba $EA89
   k_ldri 4
@@ -1838,7 +1838,7 @@ RL_2BB6:
   k_pushi 2
   k_callx RF_4F48, 2
   k_pushib 30
-  k_callx RF_3654, 2
+  k_callx delay_frames, 2
   k_call RF_3D7C
   k_pushi 0
   k_pushi 0
@@ -1878,7 +1878,7 @@ RL_2BB6:
   k_pushi 2
   k_callx RF_4F2A, 2
   k_pushib 30
-  k_callx RF_3654, 2
+  k_callx delay_frames, 2
   k_pusha g_fh_cbmap0
   k_pushiw $6036
   k_pushi 3
@@ -1999,7 +1999,7 @@ RL_2CFB:
   k_callx syscall, 2  ; sys 39 window_off
   k_call RF_4D8B
 RL_2D31:
-  k_call RF_2281
+  k_call sound_stop_gated
   k_call RF_2BB1
 RL_2D37:
   k_ldli 0
@@ -2109,7 +2109,7 @@ RL_2DCF:
   k_call RF_2D61
   k_jump RL_2E11
 RL_2DF8:
-  k_call RF_2281
+  k_call sound_stop_gated
   k_ldliw $00FB
   k_swap
   k_ldlba $EA89
@@ -3285,7 +3285,7 @@ RL_364D:
 RL_3653:
   k_return
 ; sys: wait_frames
-RF_3654:
+delay_frames:
   k_func 0
   k_jump RL_3663
 RL_365C:
@@ -4570,7 +4570,7 @@ rng:
   k_ldriw $7FFF
   k_and
   k_return
-RF_3F31:
+rng_seed:
   k_func 0
   k_ldlarg 11
   k_long $26
@@ -7394,7 +7394,7 @@ RL_4F31:
   k_pushib 37
   k_callx syscall, 4  ; sys 37 brightness_set
   k_pusharg 11
-  k_callx RF_3654, 2
+  k_callx delay_frames, 2
   k_ldl -2
   k_inc
   k_stl -2
@@ -7413,7 +7413,7 @@ RL_4F4F:
   k_pushib 37
   k_callx syscall, 4  ; sys 37 brightness_set
   k_pusharg 11
-  k_callx RF_3654, 2
+  k_callx delay_frames, 2
   k_ldl -2
   k_dec
   k_stl -2

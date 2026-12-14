@@ -1918,7 +1918,7 @@ INITOP_L_A475:
   k_jumpt INITOP_L_A475
   k_pushi 1
   k_callx RF_4F48, 2
-  k_call RF_2281
+  k_call sound_stop_gated
   k_call RF_4DD8
   k_call RF_3D7C
   k_call INITOP_F_A26F
@@ -3229,7 +3229,7 @@ INITOP_F_AD8D:
   k_pushi 0
   k_pushib 37
   k_callx syscall, 4  ; sys 37 brightness_set
-  k_call RF_2281
+  k_call sound_stop_gated
   k_pushib 74
   k_callx syscall, 2  ; sys 74 hdma_effect_off
   k_pushi 8

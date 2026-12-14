@@ -69,7 +69,7 @@ ENDING_F_966B:
   k_pushi 0
   k_pushib 56
   k_callx syscall, 6  ; sys 56 anim_control
-  k_call RF_2281
+  k_call sound_stop_gated
   k_ldlba g_ending
   k_ldri 5
   k_ult
@@ -129,7 +129,7 @@ ENDING_L_971A:
   k_callx RF_2FB9, 4
 ENDING_L_971E:
   k_pushi 0
-  k_callx RF_2265, 2
+  k_callx sound_play_gated, 2
   k_pushib 50
   k_callx RF_3DD1, 2
   k_call RF_2BB1
@@ -1054,7 +1054,7 @@ ENDING_F_9CF5:
   k_pushi 2
   k_callx RF_4F2A, 2
   k_pushib 30
-  k_callx RF_3654, 2
+  k_callx delay_frames, 2
   k_pusha g_fh_cbmap0
   k_pushiw $6036
   k_pushi 3
@@ -1248,7 +1248,7 @@ ENDING_L_9EC2:
   k_pushib 37
   k_callx syscall, 4  ; sys 37 brightness_set
   k_pushi 3
-  k_callx RF_3654, 2
+  k_callx delay_frames, 2
   k_ldl -2
   k_inc
   k_stl -2

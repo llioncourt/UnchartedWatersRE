@@ -72,8 +72,22 @@ Overlays de `$B000` chamam funções do overlay de `$9600` que estiver carregado
 | `$EF61` | flags da princesa (1 missão ativa, 2 resgatada, 8 sequestrada) |
 | `$EF69` | porto atual |
 | `$F169` | `$FF` = final |
+| `$F278` | estado do gerador aleatório, 32 bits (`rng`: estado × $41C64E6D + $3039, devolve (estado >> 16) & $7FFF; `rng_seed` grava o argumento aqui) |
 | `$F27E/$F280/$F282/$F284` | handles: sgdata, cbmap0, fdata, kdata |
 
 ## Regras do jogo já decodificadas
 
 Ver o guia de comércio (artifact) e o walkthrough. Resumo: preço = base × (índice) / 100; frotas rivais compram a especial (+4..6 no índice, +3 no preço base até 600) e baixam o índice da capital ao voltar (−2..3); o índice volta 0..4 pontos/mês para 100%. Fama para o rei chamar: (título+1)² × 400. Missão por título: 0 caixas, 1 carta, 2 pirata, 3 tesouro, 4 princesa.
+
+## Handoff (2026-12-14, branch `deasm-2026-12-14`)
+
+Feito nesta janela (ROM IDENTICAL conferido com ca65/ld65 depois das trocas):
+
+- `root` $3654 `delay_frames`: laço que chama `wait_frames(1)` tantas vezes quanto o argumento.
+- `root` $3F31 `rng_seed`: grava o argumento (estendido para 32 bits) em `$F278`, o estado lido e atualizado por `rng`.
+- `root` $2265 `sound_play_gated`: chama `sound_play` com o byte do argumento e o byte `$F277`, só se o bit 2 de `$EA89` estiver ligado.
+- `root` $2281 `sound_stop_gated`: chama `sound_stop` só se o bit 2 de `$EA89` estiver ligado; sempre grava `$FF` em `$F277`.
+
+Não identificado (fica por endereço): o significado do bit 2 de `$EA89` e do byte `$F277`; `root` $229B chama `sound_effect(0)` (sensou, uarugo, scom), mas o efeito de 0 não está provado.
+
+Onde retomar: funções pequenas de `root` ainda sem nome (lista: rótulos `RF_` com até 9 instruções em `src/root.s`), por exemplo $23C0 e $66E1 (leem os campos +22 e +20 da carga do navio, `$E9A6 + 24×s`, ainda sem significado) e $59A3 (tabela `RD_8FDB`). Cada nome novo entra em `tools_snes/names.py`, na fonte e em `docs/NAMES.md`, e o build tem que continuar ROM IDENTICAL.

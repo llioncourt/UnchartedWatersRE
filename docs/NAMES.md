@@ -186,7 +186,11 @@ Gerado de `tools_snes/names.py`. O que não tem nome aqui mantém o rótulo de e
 | oukyu | $B79C | `palace_mission_letter` |
 | oukyu | $B9B3 | `palace_mission_crates` |
 | root | $21BE | `syscall` |
+| root | $2265 | `sound_play_gated` |
+| root | $2281 | `sound_stop_gated` |
 | root | $22A8 | `face_block_load` |
+| root | $3654 | `delay_frames` |
+| root | $3F31 | `rng_seed` |
 | root | $3F4F | `map_rom_read` |
 | root | $41CD | `item_best_power` |
 | root | $4353 | `port_owner_update` |

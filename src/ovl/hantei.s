@@ -771,7 +771,7 @@ HANTEI_L_B5B4:
   k_callx RF_609A, 2
   k_pushiw HANTEI_D_BC64
   k_callx RF_4B44, 2
-  k_call RF_2281
+  k_call sound_stop_gated
   k_return
 ; vars: g_player_items, g_princess, g_port | calls 8
 HANTEI_F_B5CF:
