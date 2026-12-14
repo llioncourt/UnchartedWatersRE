@@ -3567,7 +3567,7 @@ UARUGO_F_A9EA:
 UARUGO_F_AA23:
   k_func 2
   k_pushib 24
-  k_callx RF_21CA, 2
+  k_callx sound_effect_gated, 2
   k_pushi 3
   k_pushib 16
   k_callx syscall, 4  ; sys 16 wait_frames

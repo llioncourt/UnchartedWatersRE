@@ -10,10 +10,10 @@
 ; calls 1
 RF_2003:
   k_func 0
-  k_call RF_219E
+  k_call game_main
   k_return
 ; sys: file_open, file_seek, file_read_7e, file_close
-RF_200C:
+overlay9600_load:
   k_func 0
   k_ldlarg 11
   k_shl1
@@ -198,18 +198,18 @@ RF_218F:
   k_call RF_20CC
   k_return
 ; vars: g_ending | calls 3
-RF_219E:
+game_main:
   k_func 0
   k_call RF_218F
   k_ldli 0
   k_stlba g_ending
   k_pushi 1
   k_pushi 0
-  k_callx RF_200C, 4
+  k_callx overlay9600_load, 4
   k_call RF_82A5
   k_pushi 1
   k_pushi 10
-  k_callx RF_200C, 4
+  k_callx overlay9600_load, 4
   k_return
 RD_21BA:
   .byte $22, $00, $80, $00
@@ -218,7 +218,7 @@ syscall:
   jsl f:$008000
   .byte $22, $00, $80, $00
 ; sys: sound_effect
-RF_21CA:
+sound_effect_gated:
   k_func 0
   k_ldlarg 11
   k_ldrib 23
@@ -3299,7 +3299,7 @@ RL_3663:
   k_inc
   k_jumpt RL_365C
   k_return
-RF_366B:
+str_to_long:
   k_func 6
   k_ldlarg 11
 RL_3671:
@@ -3989,7 +3989,7 @@ RL_3AF4:
 RL_3B18:
   k_leal -6
   k_pushl
-  k_callx RF_366B, 2
+  k_callx str_to_long, 2
   k_longw $0E, $FFE6
   k_ldli 1
   k_stln -48
@@ -4723,7 +4723,7 @@ RL_4040:
   k_pushi 1
   k_pushi 0
 RL_4042:
-  k_callx RF_200C, 4
+  k_callx overlay9600_load, 4
 RL_4046:
   k_return
 RL_4047:
@@ -4781,7 +4781,7 @@ RL_4094:
   k_pushi 1
   k_pushi 3
 RL_4096:
-  k_callx RF_200C, 4
+  k_callx overlay9600_load, 4
 RL_409A:
   k_return
 RL_409B:
@@ -15048,7 +15048,7 @@ RL_7F21:
   k_jumpf RL_7F49
   k_pushi 1
   k_pushi 6
-  k_callx RF_200C, 4
+  k_callx overlay9600_load, 4
 RL_7F49:
   k_return
 RF_7F4A:
@@ -15194,7 +15194,7 @@ RF_8029:
   k_jumpt RL_803D
   k_pushi 1
   k_pushi 1
-  k_callx RF_200C, 4
+  k_callx overlay9600_load, 4
 RL_803D:
   k_ldliw g_fleets
   k_stl -4
@@ -15226,7 +15226,7 @@ RL_8043:
   k_call RF_7DB7
   k_pushi 1
   k_pushi 7
-  k_callx RF_200C, 4
+  k_callx overlay9600_load, 4
   k_ldli 0
   k_stlba $EA8E
   k_jump RL_8090
@@ -15421,7 +15421,7 @@ RL_8178:
 RL_81AA:
   k_pushi 1
   k_pushi 4
-  k_callx RF_200C, 4
+  k_callx overlay9600_load, 4
 RL_81B0:
   k_ldlba $F197
   k_jumpf RL_81C2
@@ -15498,7 +15498,7 @@ RL_8214:
 RL_823E:
   k_pushi 1
   k_pushi 9
-  k_callx RF_200C, 4
+  k_callx overlay9600_load, 4
 RL_8244:
   k_ldlba g_ending
   k_jumpt RL_8257
@@ -15592,7 +15592,7 @@ RL_82D5:
   k_stlba g_day
   k_pushi 1
   k_pushi 2
-  k_callx RF_200C, 4
+  k_callx overlay9600_load, 4
   k_ldlba g_month
   k_inc
   k_stlba g_month

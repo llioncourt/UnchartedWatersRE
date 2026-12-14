@@ -2040,7 +2040,7 @@ JOURIKU_F_A21F:
   k_pushi 2
   k_callx RF_28CC, 2
   k_pushib 26
-  k_callx RF_21CA, 2
+  k_callx sound_effect_gated, 2
   k_pushi 0
   k_pushiw JOURIKU_D_A75D
   k_callx text_print, 4

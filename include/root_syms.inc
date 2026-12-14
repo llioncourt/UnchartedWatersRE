@@ -1,15 +1,15 @@
 ; root image symbols
 RF_2003 = $2003
-RF_200C = $200C
+overlay9600_load = $200C
 RL_2059 = $2059
 RF_205A = $205A
 RF_20CC = $20CC
 RF_2159 = $2159
 RF_218F = $218F
-RF_219E = $219E
+game_main = $219E
 RD_21BA = $21BA
 syscall = $21BE
-RF_21CA = $21CA
+sound_effect_gated = $21CA
 RL_21D7 = $21D7
 RL_21E9 = $21E9
 RF_21EA = $21EA
@@ -222,7 +222,7 @@ RL_3653 = $3653
 delay_frames = $3654
 RL_365C = $365C
 RL_3663 = $3663
-RF_366B = $366B
+str_to_long = $366B
 RL_3671 = $3671
 RL_3687 = $3687
 RL_3695 = $3695

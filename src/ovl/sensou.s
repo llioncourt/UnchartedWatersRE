@@ -812,7 +812,7 @@ SENSOU_L_9B43:
   k_ult
   k_jumpt SENSOU_L_9B43
   k_pushib 25
-  k_callx RF_21CA, 2
+  k_callx sound_effect_gated, 2
   k_ldli 0
 SENSOU_L_9B6C:
   k_stl -6
@@ -1404,7 +1404,7 @@ SENSOU_L_9E49:
   k_stl -2
 SENSOU_L_9F0B:
   k_pushib 23
-  k_callx RF_21CA, 2
+  k_callx sound_effect_gated, 2
   k_pusha g_fh_cbmap0
   k_pushiw $184C
   k_pushi 1
@@ -1477,7 +1477,7 @@ SENSOU_L_9F0B:
   k_pushi 1
   k_callx RF_3DF1, 14
   k_pushib 23
-  k_callx RF_21CA, 2
+  k_callx sound_effect_gated, 2
   k_pushi 0
   k_pushi 1
   k_pushi 6

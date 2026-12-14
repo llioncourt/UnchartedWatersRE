@@ -669,7 +669,7 @@ SCOM_L_999C:
   k_ldli 1
   k_stl -16
   k_pushib 25
-  k_callx RF_21CA, 2
+  k_callx sound_effect_gated, 2
   k_ldl -8
   k_addli 3
   k_derefb
