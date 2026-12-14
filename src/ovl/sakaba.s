@@ -169,7 +169,7 @@ SAKABA_L_B0DA:
   k_add
   k_deref
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_callx RF_3DDF, 2
 SAKABA_L_B135:

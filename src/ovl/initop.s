@@ -131,10 +131,10 @@ INITOP_F_96FE:
   k_callx RF_530E, 4
   k_pushi 0
   k_pushiw INITOP_D_ADF4
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_pushi 0
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_return
 ; calls 10
 INITOP_F_972A:
@@ -270,35 +270,35 @@ INITOP_F_980E:
   k_callx RF_4F65, 12
   k_pushi 8
   k_pushi 9
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw INITOP_D_ADFC
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 11
   k_pushi 9
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw INITOP_D_AE0A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushib 24
   k_pushi 10
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw INITOP_D_AE15
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; calls 3
 INITOP_F_9853:
   k_func 2
   k_pushib 25
   k_pushi 7
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pusharg 11
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_pushiw INITOP_D_AE21
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_stl -2
   k_ldl -2
@@ -320,10 +320,10 @@ INITOP_F_9873:
 INITOP_L_988F:
   k_pushib 25
   k_pushi 7
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw INITOP_D_AE55
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 INITOP_L_989E:
   k_pushi 0
   k_leal -34
@@ -359,10 +359,10 @@ INITOP_L_98B4:
   k_callx syscall, 14  ; sys 5 tilemap_write
   k_pushib 25
   k_pushi 6
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw INITOP_D_AE68
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushib 60
   k_pushib 16
   k_callx syscall, 4  ; sys 16 wait_frames
@@ -394,7 +394,7 @@ INITOP_L_9918:
   k_jumpt INITOP_L_9935
   k_pushib 24
   k_pushi 10
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushiw g_hero_name
   k_callx RF_40DE, 2
 INITOP_L_9935:
@@ -433,7 +433,7 @@ INITOP_L_994F:
   k_callx RF_4F65, 12
   k_pushi 5
   k_pushi 10
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusha g_player_name_ptr
   k_callx RF_40DE, 2
 INITOP_L_998B:
@@ -463,7 +463,7 @@ INITOP_L_999E:
   k_addli 6
   k_pushl
   k_pushi 10
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlbf -7
   k_shl1
   k_ldriw INITOP_D_AE24
@@ -471,13 +471,13 @@ INITOP_L_999E:
   k_deref
   k_pushl
   k_pushiw INITOP_D_AE94
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldlbf -7
   k_shl1
   k_addli 6
   k_pushl
   k_pushib 19
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_leal -6
   k_pushl
   k_ldlbf -7
@@ -486,7 +486,7 @@ INITOP_L_999E:
   k_derefb
   k_pushl
   k_pushiw INITOP_D_AE97
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldlbf -7
   k_inc
 INITOP_L_99EF:
@@ -520,11 +520,11 @@ INITOP_L_99EF:
   k_addli 7
   k_pushl
   k_pushi 10
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlbf -1
   k_pushl
   k_pushiw INITOP_D_AE9B
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushiw INITOP_D_AEA8
   k_callx INITOP_F_9853, 2
   k_jumpf INITOP_L_998B
@@ -554,16 +554,16 @@ INITOP_L_9A60:
   k_callx syscall, 14  ; sys 5 tilemap_write
   k_pushib 22
   k_pushi 9
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw INITOP_D_AEB1
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushib 24
   k_pushi 9
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw INITOP_D_AEBF
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 0
   k_jump INITOP_L_9AD1
 INITOP_L_9A91:
@@ -590,7 +590,7 @@ INITOP_L_9A91:
   k_addli 6
   k_pushl
   k_pushib 19
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_leal -6
   k_pushl
   k_ldlbf -7
@@ -599,7 +599,7 @@ INITOP_L_9A91:
   k_derefb
   k_pushl
   k_pushiw INITOP_D_AECC
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldlbf -7
   k_inc
 INITOP_L_9AD1:
@@ -613,11 +613,11 @@ INITOP_L_9AD1:
   k_addli 7
   k_pushl
   k_pushib 19
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlbf -1
   k_pushl
   k_pushiw INITOP_D_AED0
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldli 0
   k_stln -51
   k_ldli 0
@@ -731,7 +731,7 @@ INITOP_L_9BA9:
   k_addli 6
   k_pushl
   k_pushib 19
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_leal -19
   k_pushl
   k_ldln -51
@@ -749,18 +749,18 @@ INITOP_L_9BA9:
   k_add
   k_pushl
   k_pushiw INITOP_D_AED4
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldlbf -7
   k_shl1
   k_addli 7
   k_pushl
   k_pushib 19
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlbf -1
   k_pushl
   k_pushiw INITOP_D_AED8
 INITOP_L_9C03:
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldli 1
   k_stln -53
   k_jump INITOP_L_9B60
@@ -802,7 +802,7 @@ INITOP_L_9C0D:
   k_addli 6
   k_pushl
   k_pushib 19
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_leal -19
   k_pushl
   k_ldln -51
@@ -820,13 +820,13 @@ INITOP_L_9C0D:
   k_add
   k_pushl
   k_pushiw INITOP_D_AEDC
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldlbf -7
   k_shl1
   k_addli 7
   k_pushl
   k_pushib 19
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlbf -1
   k_pushl
   k_pushiw INITOP_D_AEE0
@@ -873,10 +873,10 @@ INITOP_L_9CA1:
 INITOP_L_9CC0:
   k_pushib 25
   k_pushi 5
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw INITOP_D_AEED
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_leal -49
   k_pushl
@@ -887,12 +887,12 @@ INITOP_L_9CC0:
   k_jumpt INITOP_L_9CF6
   k_pushib 23
   k_pushi 13
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_callx RF_40A5, 2
   k_pushl
   k_pushiw INITOP_D_AF04
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
 INITOP_L_9CF6:
   k_pushiw INITOP_D_AF07
   k_callx INITOP_F_9853, 2
@@ -926,7 +926,7 @@ INITOP_L_9D1C:
   k_callx RF_4F65, 12
   k_pushi 5
   k_pushi 10
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusha g_player_name_ptr
   k_callx RF_40DE, 2
   k_ldli 0
@@ -937,7 +937,7 @@ INITOP_L_9D47:
   k_addli 6
   k_pushl
   k_pushi 10
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_ldlbf -7
   k_shl1
@@ -945,20 +945,20 @@ INITOP_L_9D47:
   k_add
   k_deref
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlbf -7
   k_shl1
   k_addli 6
   k_pushl
   k_pushib 19
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlbf -7
   k_ldr -14
   k_add
   k_derefb
   k_pushl
   k_pushiw INITOP_D_AF10
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldlbf -7
   k_inc
 INITOP_L_9D7F:
@@ -972,12 +972,12 @@ INITOP_L_9D7F:
   k_addli 6
   k_pushl
   k_pushi 10
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_callx RF_40A5, 2
   k_pushl
   k_pushiw INITOP_D_AF14
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushiw INITOP_D_AF1D
   k_callx INITOP_F_9853, 2
   k_return
@@ -1028,10 +1028,10 @@ INITOP_F_9DDF:
   k_jumpf INITOP_L_9E10
   k_pushib 24
   k_pushi 10
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw INITOP_D_AF26
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 0
   k_return
 INITOP_L_9E10:
@@ -1049,10 +1049,10 @@ INITOP_L_9E10:
   k_callx syscall, 12  ; sys 23 memcpy_long
   k_pushib 24
   k_pushi 10
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw INITOP_D_AF38
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 1
   k_return
 ; calls 1
@@ -1688,7 +1688,7 @@ INITOP_L_A2BA:
 INITOP_L_A2C8:
   k_pushi 1
   k_pushiw INITOP_D_BA31
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump INITOP_L_A3DE
 INITOP_L_A2D3:
   k_ldlarg 11
@@ -1803,7 +1803,7 @@ INITOP_L_A3B7:
   k_pushi 1
   k_leal -7
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 7
   k_callx INITOP_F_A286, 2
   k_ldla $F320
@@ -1901,7 +1901,7 @@ INITOP_L_A475:
   k_callx syscall, 14  ; sys 5 tilemap_write
   k_pushi 1
   k_pushiw INITOP_D_BA33
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -2
   k_shl1
   k_ldriw INITOP_D_B2A4

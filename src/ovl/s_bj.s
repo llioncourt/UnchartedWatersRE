@@ -393,7 +393,7 @@ S_BJ_L_BAB9:
 S_BJ_L_BABC:
   k_pushi 1
   k_pushiw S_BJ_D_C481
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlbf -2
   k_return
 S_BJ_L_BAC8:
@@ -454,15 +454,15 @@ S_BJ_F_BB12:
   k_callx RF_50D1, 12
   k_pushi 4
   k_pushi 11
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldli 11
   k_stla $F18C
   k_pushi 1
   k_pushiw S_BJ_D_C485
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusharg 11
   k_pushiw S_BJ_D_C489
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldli 0
   k_stla $F18C
   k_return
@@ -522,7 +522,7 @@ S_BJ_F_BB7D:
 S_BJ_L_BBA5:
   k_pushi 1
   k_pushiw S_BJ_D_C494
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call S_BJ_F_BB41
   k_ldli 0
   k_stlbf -72
@@ -532,10 +532,10 @@ S_BJ_L_BBA5:
   k_stlbf -80
   k_pushib 23
   k_pushi 12
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushn -115
   k_pushiw S_BJ_D_C498
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldln -115
   k_ldri 5
   k_ult
@@ -625,7 +625,7 @@ S_BJ_L_BC54:
 S_BJ_L_BC67:
   k_pushi 6
   k_pushi 11
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldln -115
   k_ldrib 50
   k_ult
@@ -670,16 +670,16 @@ S_BJ_L_BCAD:
   k_stln -115
   k_pushib 21
   k_pushi 11
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushn -117
   k_pushiw S_BJ_D_C4A8
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushib 23
   k_pushi 12
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushn -115
   k_pushiw S_BJ_D_C4B0
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_jump S_BJ_L_BD3F
 S_BJ_L_BCE1:
   k_leal -56
@@ -1166,18 +1166,18 @@ S_BJ_L_C062:
   k_callx S_BJ_F_B896, 6
   k_pushib 18
   k_pushib 25
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlbf -79
   k_pushl
   k_pushiw S_BJ_D_C4BF
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushi 10
   k_pushib 25
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlbf -80
   k_pushl
   k_pushiw S_BJ_D_C4C3
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldlbf -80
   k_ldrib 21
   k_ule
@@ -1302,17 +1302,17 @@ S_BJ_L_C15C:
   k_stla $F18C
   k_pushi 11
   k_pushi 2
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw S_BJ_D_C4C7
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_stlbf -83
   k_ldli 0
   k_stla $F18C
   k_pushi 1
   k_pushiw S_BJ_D_C4D1
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call $97BE
   k_ldlbf -83
   k_jumpt S_BJ_L_BBA5

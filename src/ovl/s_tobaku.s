@@ -86,7 +86,7 @@ S_TOBAKU_L_B895:
   k_pushi 1
   k_pushiw S_TOBAKU_D_BA43
 S_TOBAKU_L_B89C:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_callx RF_3DDF, 2
   k_ldli 1
@@ -142,7 +142,7 @@ S_TOBAKU_L_B8FB:
   k_ldlbf -1
   k_pushl
   k_pushiw S_TOBAKU_D_BA7D
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushi 1
   k_callx RF_3DDF, 2
   k_ldli 1
@@ -209,7 +209,7 @@ S_TOBAKU_L_B986:
   k_pushi 1
   k_pushiw S_TOBAKU_D_BB02
 S_TOBAKU_L_B98D:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_callx RF_3DDF, 2
   k_ldli 1
@@ -227,7 +227,7 @@ S_TOBAKU_F_B99F:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw S_TOBAKU_D_BB4B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_pushi 2
   k_pushiw S_TOBAKU_D_BB32

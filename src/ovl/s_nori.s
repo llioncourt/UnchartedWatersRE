@@ -76,12 +76,12 @@ S_NORI_L_B878:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_NORI_D_B9F8
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusha g_player_name_ptr
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_NORI_D_BA20
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_callx RF_3DDF, 2
   k_ldl -18
@@ -143,14 +143,14 @@ S_NORI_L_B878:
   k_callx RF_609A, 2
   k_push -6
   k_pushiw S_NORI_D_BA22
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldl -6
   k_ldr -12
   k_gt
   k_jumpf S_NORI_L_B90A
   k_push -8
   k_pushiw S_NORI_D_BA33
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
 S_NORI_L_B90A:
   k_pushi 2
   k_callx RF_3DDF, 2
@@ -209,7 +209,7 @@ S_NORI_L_B969:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw S_NORI_D_BA65
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_pushi 2
   k_pushiw S_NORI_D_BA4E

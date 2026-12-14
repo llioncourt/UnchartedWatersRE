@@ -237,7 +237,7 @@ SENSOU_L_9784:
   k_add
   k_deref
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; sys: tilemap_write | calls 2
 SENSOU_F_9793:
@@ -252,10 +252,10 @@ SENSOU_F_9793:
   k_callx syscall, 14  ; sys 5 tilemap_write
   k_pushi 1
   k_pushiw SENSOU_D_A0C0
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushib 26
   k_pushi 13
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_return
 ; sys: sprite_move
 SENSOU_F_97B7:
@@ -328,58 +328,58 @@ SENSOU_F_9816:
   k_stl -4
   k_pushib 24
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushiw SENSOU_D_A0CA
-  k_callx RF_3608, 2
+  k_callx text_printf, 2
   k_pushib 24
   k_pushib 25
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushiw SENSOU_D_A0CF
-  k_callx RF_3608, 2
+  k_callx text_printf, 2
   k_pushib 25
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_derefb
   k_pushl
   k_pushiw SENSOU_D_A0D4
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushib 25
   k_pushib 25
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -4
   k_derefb
   k_pushl
   k_pushiw SENSOU_D_A0D8
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushib 26
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushiw SENSOU_D_A0DC
-  k_callx RF_3608, 2
+  k_callx text_printf, 2
   k_pushib 26
   k_pushib 25
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushiw SENSOU_D_A0E1
-  k_callx RF_3608, 2
+  k_callx text_printf, 2
   k_pushib 27
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_addli 4
   k_deref
   k_pushl
   k_pushiw SENSOU_D_A0E6
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushib 27
   k_pushib 25
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -4
   k_addli 4
   k_deref
   k_pushl
   k_pushiw SENSOU_D_A0EA
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_return
 ; sys: color_math, window_off, tilemap_write, sprites_hide | vars: g_ships, g_fh_cbmap0 | calls 9
 SENSOU_F_98AE:
@@ -429,7 +429,7 @@ SENSOU_F_98AE:
   k_stl -2
   k_pushib 22
   k_pushi 2
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_jumpt SENSOU_L_991C
   k_ldl -4
@@ -453,7 +453,7 @@ SENSOU_L_9921:
   k_stl -2
   k_pushib 22
   k_pushib 22
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_jumpt SENSOU_L_9944
   k_ldl -6
@@ -724,7 +724,7 @@ SENSOU_L_9AE0:
   k_pushi 1
   k_pushiw SENSOU_D_A0F1
 SENSOU_L_9AE4:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 SENSOU_L_9AE8:
   k_call SENSOU_F_97F5
   k_call RF_229B

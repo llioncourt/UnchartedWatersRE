@@ -20,7 +20,7 @@ OUKYU_F_B00F:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_C73D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_pushi 2
   k_pushiw OUKYU_D_C72A
@@ -70,12 +70,12 @@ palace_enter:
   k_callx RF_609A, 2
   k_pushi 0
   k_pushiw OUKYU_D_C785
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusha g_player_name_ptr
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw OUKYU_D_C797
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -131,7 +131,7 @@ OUKYU_L_B0E6:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_C809
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 2
   k_ldlbf -2
   k_pushl
@@ -423,7 +423,7 @@ OUKYU_L_B2EA:
   k_call RF_60B2
   k_pushi 0
   k_pushiw OUKYU_D_C820
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -437,7 +437,7 @@ OUKYU_L_B30A:
   k_call RF_60B2
   k_pushi 0
   k_pushiw OUKYU_D_C860
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -445,7 +445,7 @@ OUKYU_L_B30A:
   k_call RF_60B2
   k_pushi 0
   k_pushiw OUKYU_D_C8AC
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -453,7 +453,7 @@ OUKYU_L_B30A:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_C8FD
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 8
   k_swap
   k_ldlba g_princess
@@ -497,7 +497,7 @@ OUKYU_F_B356:
   k_callx RF_609A, 2
   k_pushi 0
   k_pushiw OUKYU_D_C917
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission+3
   k_pushl
   k_callx RF_40C3, 2
@@ -505,7 +505,7 @@ OUKYU_F_B356:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw OUKYU_D_C92C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -517,7 +517,7 @@ OUKYU_F_B356:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_C944
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 1
   k_swap
   k_ldlba g_title
@@ -538,7 +538,7 @@ OUKYU_L_B3DD:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_C965
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_pushiw $2710
   k_ldla g_king_mission+6
@@ -602,13 +602,13 @@ OUKYU_L_B434:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw OUKYU_D_C990
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf OUKYU_L_B486
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_C9C6
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldli 1
   k_return
@@ -616,7 +616,7 @@ OUKYU_L_B486:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_C9E6
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldli 0
   k_stlba g_princess
@@ -659,15 +659,15 @@ OUKYU_L_B4B0:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw OUKYU_D_CA0A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CA39
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushib 26
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlba g_king_mission+3
   k_pushl
   k_callx RF_40C3, 2
@@ -680,18 +680,18 @@ OUKYU_L_B4B0:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CA62
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CA92
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf OUKYU_L_B546
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CABE
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 8
   k_swap
   k_ldlba g_princess
@@ -705,7 +705,7 @@ OUKYU_L_B546:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CADA
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -4
   k_ldri 10
   k_udiv
@@ -754,7 +754,7 @@ OUKYU_L_B59E:
   k_pushi 0
   k_pushiw OUKYU_D_CAEC
 OUKYU_L_B5A2:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlbf -1
   k_shl1
   k_ldriw $1B24
@@ -775,7 +775,7 @@ OUKYU_F_B5B9:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CAF3
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_title
   k_ldri 9
   k_ult
@@ -784,7 +784,7 @@ OUKYU_F_B5B9:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CB1B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 1
   k_swap
   k_ldlba g_title
@@ -805,7 +805,7 @@ OUKYU_L_B5F5:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CB3B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushiw $2710
   k_ldla g_king_mission+6
   k_ldriw $03E8
@@ -827,13 +827,13 @@ OUKYU_L_B635:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CB66
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf OUKYU_L_B65F
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CB9A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldli 1
   k_return
@@ -841,7 +841,7 @@ OUKYU_L_B65F:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CBCB
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldli 0
   k_stlba g_princess
@@ -869,18 +869,18 @@ OUKYU_L_B689:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CBE7
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call RF_60B2
   k_pushi 0
   k_pushiw OUKYU_D_CC16
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission+3
   k_pushl
   k_callx OUKYU_F_B570, 2
   k_pushi 0
   k_pushiw OUKYU_D_CC21
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -888,13 +888,13 @@ OUKYU_L_B689:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CC40
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf OUKYU_L_B6EF
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CC7A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 8
   k_swap
   k_ldlba g_princess
@@ -908,7 +908,7 @@ OUKYU_L_B6EF:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CC90
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 0
   k_stlba g_princess
   k_call RF_472D
@@ -941,13 +941,13 @@ OUKYU_F_B719:
   k_callx RF_609A, 2
   k_pushi 0
   k_pushiw OUKYU_D_CCA5
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call OUKYU_F_B22C
   k_pushl
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw OUKYU_D_CCBC
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -959,12 +959,12 @@ OUKYU_F_B719:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw OUKYU_D_CCD5
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CD0E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_pushi 1
   k_ldlba g_port
@@ -974,7 +974,7 @@ OUKYU_F_B719:
   k_call RF_60B2
   k_pushi 0
   k_pushiw OUKYU_D_CD3D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -996,7 +996,7 @@ palace_mission_letter:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CD7F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_title
   k_ldri 9
   k_ult
@@ -1005,7 +1005,7 @@ palace_mission_letter:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CDAB
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 1
   k_swap
   k_ldlba g_title
@@ -1026,7 +1026,7 @@ OUKYU_L_B7D8:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CDCA
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushiw $2710
   k_ldla g_king_mission+6
   k_ldriw $03E8
@@ -1048,13 +1048,13 @@ OUKYU_L_B818:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CDFA
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf OUKYU_L_B842
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CE33
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldli 1
   k_return
@@ -1062,7 +1062,7 @@ OUKYU_L_B842:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CE4C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldli 0
   k_stlba g_princess
@@ -1090,12 +1090,12 @@ OUKYU_L_B86C:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CE7A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call RF_60B2
   k_pushi 0
   k_pushiw OUKYU_D_CEAF
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_ldlba g_king_mission+3
   k_ldri 2
@@ -1107,10 +1107,10 @@ OUKYU_L_B89D:
   k_ldliw OUKYU_D_CEEA
 OUKYU_L_B8A0:
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_pushiw OUKYU_D_CEEF
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission+3
   k_shl1
   k_ldriw $1B24
@@ -1126,13 +1126,13 @@ OUKYU_L_B8A0:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CEF4
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf OUKYU_L_B8F3
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CF13
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 8
   k_swap
   k_ldlba g_princess
@@ -1146,7 +1146,7 @@ OUKYU_L_B8F3:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CF2B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 0
   k_stlba g_princess
   k_call RF_472D
@@ -1272,7 +1272,7 @@ palace_mission_crates:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CF48
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call RF_60B2
   k_ldlba g_king_mission+3
@@ -1283,20 +1283,20 @@ palace_mission_crates:
   k_jumpf OUKYU_L_BA3A
   k_pushi 1
   k_pushiw OUKYU_D_CF6F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf OUKYU_L_BA10
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CFA5
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_return
 OUKYU_L_BA10:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_CFC7
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldl -6
   k_ldri 10
@@ -1324,7 +1324,7 @@ OUKYU_L_BA3A:
   k_callx OUKYU_F_B91D, 4
   k_pushi 1
   k_pushiw OUKYU_D_CFF1
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_title
   k_ldri 9
   k_ult
@@ -1339,7 +1339,7 @@ OUKYU_L_BA5E:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_D015
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushiw $2710
   k_ldla g_king_mission+6
   k_ldriw $03E8
@@ -1361,13 +1361,13 @@ OUKYU_L_BA8B:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_D04A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf OUKYU_L_BAB5
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_D07C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldli 1
   k_return
@@ -1375,7 +1375,7 @@ OUKYU_L_BAB5:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_D08E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldl -6
   k_ldri 10
@@ -1405,12 +1405,12 @@ OUKYU_L_BADF:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_D0B3
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call RF_60B2
   k_pushi 0
   k_pushiw OUKYU_D_D0EB
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission+3
   k_shl1
   k_ldriw $1B49
@@ -1471,23 +1471,23 @@ OUKYU_L_BADF:
   k_callx OUKYU_F_B140, 2
   k_pushl
   k_pushiw OUKYU_D_D117
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_call RF_472D
   k_call RF_60B2
   k_push -2
   k_pushiw OUKYU_D_D14D
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_call RF_3CFF
   k_jumpf OUKYU_L_BC4A
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_D182
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_D1BF
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla g_player_gold
   k_long $26
   k_long $14
@@ -1559,7 +1559,7 @@ OUKYU_L_BC4A:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_D1EC
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 0
   k_stlba g_princess
   k_ldl -6
@@ -1584,24 +1584,24 @@ OUKYU_L_BC74:
   k_call RF_60B2
   k_push -2
   k_pushiw OUKYU_D_D21A
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_call RF_472D
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_D23D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf OUKYU_L_BCA1
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_D269
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump OUKYU_L_BC3C
 OUKYU_L_BCA1:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_D293
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 0
   k_stlba g_princess
   k_ldl -6
@@ -1644,19 +1644,19 @@ OUKYU_F_BCCB:
 OUKYU_L_BCEC:
   k_pushi 1
   k_pushiw OUKYU_D_D2C9
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 7
   k_pushib 22
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw OUKYU_D_D2CD
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 8
   k_pushi 4
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw OUKYU_D_D2D5
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; vars: g_port_flags, g_port | calls 6
 OUKYU_F_BD12:
@@ -1744,7 +1744,7 @@ OUKYU_L_BD7D:
   k_addli 10
   k_pushl
   k_pushi 4
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushn -62
   k_callx RF_40DE, 2
   k_ldln -56
@@ -1754,14 +1754,14 @@ OUKYU_L_BD7D:
   k_addli 10
   k_pushl
   k_pushib 24
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlba g_port
   k_ldrn -52
   k_add
   k_derefb
   k_pushl
   k_pushiw OUKYU_D_D2EE
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldln -56
   k_ldri 3
   k_and
@@ -1787,10 +1787,10 @@ OUKYU_L_BDD6:
   k_jumpf OUKYU_L_BE17
   k_pushib 18
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw OUKYU_D_D2F2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldln -60
   k_dec
   k_stln -60
@@ -1942,13 +1942,13 @@ OUKYU_L_BEED:
   k_call RF_60B2
   k_pushi 0
   k_pushiw OUKYU_D_D37A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call OUKYU_F_B22C
   k_pushl
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw OUKYU_D_D384
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -1961,7 +1961,7 @@ OUKYU_L_BF2D:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_D3C5
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call $97BE
   k_ldliw $00F0
@@ -2005,7 +2005,7 @@ OUKYU_L_BF8B:
   k_call RF_60B2
   k_push -6
   k_pushiw OUKYU_D_D43D
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldl -6
   k_ldri 9
   k_ugt
@@ -2021,12 +2021,12 @@ OUKYU_L_BFB5:
   k_pushi 1
   k_pushiw OUKYU_D_D46C
 OUKYU_L_BFBB:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushib 25
   k_ldl -8
   k_addlib 21
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_push -6
   k_pushi 1
@@ -2130,7 +2130,7 @@ OUKYU_L_C08B:
   k_call RF_60B2
   k_push -6
   k_pushiw OUKYU_D_D4E5
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldl -6
   k_ldri 9
   k_ugt
@@ -2146,12 +2146,12 @@ OUKYU_L_C0A6:
   k_pushi 1
   k_pushiw OUKYU_D_D515
 OUKYU_L_C0AC:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushib 25
   k_ldl -8
   k_addlib 21
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_push -6
   k_pushi 1
@@ -2181,13 +2181,13 @@ OUKYU_L_C0CB:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_D51A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump OUKYU_L_C102
 OUKYU_L_C0F5:
   k_call RF_60B2
   k_pusha g_palace_savings
   k_pushiw OUKYU_D_D537
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
 OUKYU_L_C102:
   k_pushi 2
   k_callx RF_3DDF, 2
@@ -2221,7 +2221,7 @@ OUKYU_L_C13C:
   k_callx RF_609A, 2
   k_push -2
   k_pushiw OUKYU_D_D5B3
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushi 2
   k_callx RF_3DDF, 2
   k_ldli 2
@@ -2234,7 +2234,7 @@ OUKYU_L_C152:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_D5D3
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_ldlbf -3
   k_pushl
@@ -2314,7 +2314,7 @@ OUKYU_L_C1E7:
   k_stl -4
   k_push -4
   k_pushiw OUKYU_D_D635
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_push -4
   k_pushi 1
   k_pushiw OUKYU_D_D660
@@ -2427,7 +2427,7 @@ OUKYU_L_C2BE:
   k_stl -4
   k_push -4
   k_pushiw OUKYU_D_D6FB
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_call RF_472D
   k_call RF_60B2
   k_push -4
@@ -2557,7 +2557,7 @@ OUKYU_F_C38C:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw OUKYU_D_DC2A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldli 1
   k_return
@@ -2615,12 +2615,12 @@ OUKYU_L_C416:
   k_callx RF_609A, 2
   k_pushi 0
   k_pushiw OUKYU_D_DCC3
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusha g_player_name_ptr
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw OUKYU_D_DCC9
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -2632,7 +2632,7 @@ OUKYU_L_C416:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw OUKYU_D_DCE7
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldlbf -1
   k_jumpf OUKYU_L_C48F
@@ -2682,7 +2682,7 @@ OUKYU_L_C4B0:
   k_add
   k_deref
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_pushi 0
   k_pushi 0
@@ -2696,7 +2696,7 @@ OUKYU_L_C4B0:
   k_add
   k_deref
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldla g_player_gold
   k_ldriw $0190
@@ -2733,7 +2733,7 @@ OUKYU_L_C500:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw OUKYU_D_DD0B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldlba g_hero_stats+2
   k_jump OUKYU_L_C56D
@@ -2744,7 +2744,7 @@ OUKYU_L_C540:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_DD2C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_pushi 1
   k_pushi 12
@@ -2753,7 +2753,7 @@ OUKYU_L_C540:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw OUKYU_D_DD4E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldlba g_hero_stats+1
 OUKYU_L_C56D:
@@ -2814,7 +2814,7 @@ OUKYU_L_C5B1:
   k_callx RF_609A, 2
   k_pushi 0
   k_pushiw OUKYU_D_DD66
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlbf -8
   k_pushl
   k_callx RF_40C3, 2
@@ -2822,7 +2822,7 @@ OUKYU_L_C5B1:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw OUKYU_D_DD83
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -2833,7 +2833,7 @@ OUKYU_L_C5B1:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_DD93
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlbf -3
   k_shl1
   k_ldriw $1825
@@ -2872,7 +2872,7 @@ OUKYU_L_C637:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_DDB1
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldliw $012C
   k_swap
@@ -2888,7 +2888,7 @@ OUKYU_L_C637:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw OUKYU_D_DDD1
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlib 20
   k_jump OUKYU_L_C682
 OUKYU_L_C674:
@@ -2896,7 +2896,7 @@ OUKYU_L_C674:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw OUKYU_D_DDE0
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 0
 OUKYU_L_C682:
   k_stlbf -5
@@ -2940,7 +2940,7 @@ OUKYU_L_C6C9:
   k_call RF_60B2
   k_pushi 0
   k_pushiw OUKYU_D_DE0B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -2949,7 +2949,7 @@ OUKYU_L_C6E4:
   k_call RF_60B2
   k_pushi 1
   k_pushiw OUKYU_D_DE4C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_pushib 74
   k_callx syscall, 2  ; sys 74 hdma_effect_off

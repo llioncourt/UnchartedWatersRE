@@ -199,11 +199,11 @@ JOURIKU_F_974A:
   k_jumpf JOURIKU_L_9764
   k_pushi 1
   k_pushiw JOURIKU_D_A454
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 JOURIKU_L_9764:
   k_pushi 1
   k_pushiw JOURIKU_D_A46F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf JOURIKU_L_9793
   k_pushi 0
@@ -240,7 +240,7 @@ JOURIKU_F_9795:
   k_stl -2
   k_pushi 1
   k_pushiw JOURIKU_D_A487
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf JOURIKU_L_97BA
   k_pushib 64
@@ -852,10 +852,10 @@ JOURIKU_L_9B45:
   k_inc
   k_pushl
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw JOURIKU_D_A4DE
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; sys: oam_hide_all | calls 3
 JOURIKU_F_9B55:
@@ -865,7 +865,7 @@ JOURIKU_F_9B55:
   k_call JOURIKU_F_9B16
   k_pushi 1
   k_pushiw JOURIKU_D_A4E5
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_return
 ; vars: g_ships | calls 4
@@ -883,7 +883,7 @@ JOURIKU_F_9B6E:
   k_stl -4
   k_pusharg 11
   k_pushi 9
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_ldr -4
   k_ult
@@ -891,12 +891,12 @@ JOURIKU_F_9B6E:
   k_push -4
   k_push -2
   k_pushiw JOURIKU_D_A4F0
-  k_callx RF_3619, 6
+  k_callx text_printf_mode1, 6
   k_jump JOURIKU_L_9BA2
 JOURIKU_L_9B9A:
   k_pushi 1
   k_pushiw JOURIKU_D_A4F8
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 JOURIKU_L_9BA2:
   k_return
 ; calls 4
@@ -914,7 +914,7 @@ JOURIKU_F_9BA3:
   k_stl -4
   k_pusharg 11
   k_pushib 16
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_ldr -4
   k_ult
@@ -922,12 +922,12 @@ JOURIKU_F_9BA3:
   k_push -4
   k_push -2
   k_pushiw JOURIKU_D_A500
-  k_callx RF_3619, 6
+  k_callx text_printf_mode1, 6
   k_jump JOURIKU_L_9BD8
 JOURIKU_L_9BD0:
   k_pushi 1
   k_pushiw JOURIKU_D_A508
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 JOURIKU_L_9BD8:
   k_return
 ; calls 4
@@ -945,7 +945,7 @@ JOURIKU_F_9BD9:
   k_stl -4
   k_pusharg 11
   k_pushib 23
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_ldr -4
   k_ult
@@ -953,12 +953,12 @@ JOURIKU_F_9BD9:
   k_push -4
   k_push -2
   k_pushiw JOURIKU_D_A510
-  k_callx RF_3619, 6
+  k_callx text_printf_mode1, 6
   k_jump JOURIKU_L_9C0E
 JOURIKU_L_9C06:
   k_pushi 1
   k_pushiw JOURIKU_D_A518
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 JOURIKU_L_9C0E:
   k_return
 ; calls 4
@@ -966,7 +966,7 @@ JOURIKU_F_9C0F:
   k_func 0
   k_pushi 1
   k_pushiw JOURIKU_D_A520
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusharg 13
   k_pusharg 11
   k_callx JOURIKU_F_9B6E, 4
@@ -984,17 +984,17 @@ JOURIKU_F_9C2F:
   k_addli 13
   k_pushl
   k_pushib 20
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 13
   k_pushiw JOURIKU_D_A52A
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_return
 ; calls 5
 JOURIKU_F_9C46:
   k_func 0
   k_pushi 0
   k_pushiw JOURIKU_D_A531
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_pushi 0
   k_pushib 17
@@ -1006,34 +1006,34 @@ JOURIKU_F_9C46:
   k_inc
   k_pushl
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw JOURIKU_D_A538
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 11
   k_inc
   k_pushl
   k_pushi 10
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw JOURIKU_D_A53D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 11
   k_inc
   k_pushl
   k_pushib 17
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw JOURIKU_D_A542
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 11
   k_inc
   k_pushl
   k_pushib 23
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw JOURIKU_D_A547
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 2
   k_ldlarg 11
   k_addli 14
@@ -1049,10 +1049,10 @@ JOURIKU_F_9C46:
   k_addli 14
   k_pushl
   k_pushib 24
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw JOURIKU_D_A54E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; calls 11
 JOURIKU_F_9CC5:
@@ -1117,7 +1117,7 @@ JOURIKU_L_9D18:
 JOURIKU_L_9D1B:
   k_pushi 1
   k_pushiw JOURIKU_D_A567
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusharg 15
   k_pushi 2
   k_pushi 7
@@ -1502,7 +1502,7 @@ JOURIKU_L_9EB1:
   k_addli 2
   k_pushl
   k_pushi 2
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_leal -18
   k_pushl
   k_ldl -4
@@ -1905,10 +1905,10 @@ JOURIKU_L_A1A4:
   k_pushi 1
   k_pushiw JOURIKU_D_A6CF
 JOURIKU_L_A1A8:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_pushiw JOURIKU_D_A6ED
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf JOURIKU_L_A1C5
   k_leal -11
@@ -1981,7 +1981,7 @@ JOURIKU_L_A1FE:
   k_deref
   k_pushl
   k_pushiw JOURIKU_D_A705
-  k_callx RF_3619, 10
+  k_callx text_printf_mode1, 10
   k_ldli 1
   k_return
 ; sys: vram_load_tiles | vars: g_fleets, g_princess, g_player_name_ptr, g_king_mission, g_player_items | calls 22
@@ -2043,12 +2043,12 @@ JOURIKU_F_A21F:
   k_callx RF_21CA, 2
   k_pushi 0
   k_pushiw JOURIKU_D_A75D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusha g_player_name_ptr
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw JOURIKU_D_A767
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission+3
   k_pushl
   k_callx RF_40C3, 2
@@ -2056,7 +2056,7 @@ JOURIKU_F_A21F:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw JOURIKU_D_A775
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_2F18
   k_pushi 1
   k_callx RF_4F48, 2
@@ -2117,12 +2117,12 @@ JOURIKU_L_A315:
   k_call RF_5C91
   k_pushi 1
   k_pushiw JOURIKU_D_A777
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call RF_5C91
   k_pushi 0
   k_pushiw JOURIKU_D_A79F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -2153,7 +2153,7 @@ JOURIKU_L_A35A:
   k_callx RF_5C5A, 4
   k_pushi 1
   k_pushiw JOURIKU_D_A7D4
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldln -32
   k_ldriw $00FF
@@ -2228,7 +2228,7 @@ JOURIKU_L_A3B8:
   k_deref
   k_pushl
   k_pushiw JOURIKU_D_A7FB
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_jump JOURIKU_L_A335
 JOURIKU_L_A3EA:
   k_call RF_5C91

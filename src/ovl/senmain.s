@@ -2158,7 +2158,7 @@ SENMAIN_L_B183:
   k_call $9793
   k_pushi 1
   k_pushiw SENMAIN_D_CAA6
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_pusharg 11
   k_callx SENMAIN_F_AFDC, 4
@@ -2363,7 +2363,7 @@ SENMAIN_L_B2B7:
   k_call $9793
   k_pushi 0
   k_pushiw SENMAIN_D_CAB8
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_pusharg 11
   k_callx SENMAIN_F_AFDC, 4
@@ -2882,10 +2882,10 @@ SENMAIN_L_B5EB:
 SENMAIN_L_B5EF:
   k_pushib 26
   k_pushi 13
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusha $F458
   k_pushiw SENMAIN_D_CACC
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pusha $F458
   k_pusharg 11
   k_callx SENMAIN_F_B4D9, 4
@@ -3062,7 +3062,7 @@ SENMAIN_F_B6FF:
   k_callx syscall, 8  ; sys 48 color_math
   k_pushi 1
   k_pushiw SENMAIN_D_CAD9
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; sys: tilemap_write, color_math, window_off
 SENMAIN_F_B743:
@@ -3294,35 +3294,35 @@ SENMAIN_L_B8B1:
   k_callx RF_4E29, 8
   k_pushi 4
   k_pushi 14
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -4
   k_deref
   k_pushl
   k_callx RF_40DE, 2
   k_pushi 7
   k_pushi 14
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw SENMAIN_D_CAE4
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 8
   k_pushi 14
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -4
   k_addli 2
   k_derefb
   k_pushl
   k_pushiw SENMAIN_D_CAEB
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
 SENMAIN_L_B8EE:
   k_pushi 10
   k_pushi 7
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -12
   k_jumpf SENMAIN_L_B903
   k_pushi 10
   k_pushi 7
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_push -12
   k_callx $9773, 2
 SENMAIN_L_B903:
@@ -3337,14 +3337,14 @@ SENMAIN_L_B903:
 SENMAIN_L_B913:
   k_pushi 10
   k_pushi 15
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw SENMAIN_D_CAF5
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 SENMAIN_L_B921:
   k_pushi 11
   k_pushi 7
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_addli 6
   k_derefb
@@ -3356,22 +3356,22 @@ SENMAIN_L_B921:
   k_callx RF_40DE, 2
   k_pushi 13
   k_pushi 7
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_addli 4
   k_deref
   k_pushl
   k_pushiw SENMAIN_D_CB00
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushi 14
   k_pushi 7
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw SENMAIN_D_CB09
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 14
   k_pushi 13
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_addli 6
   k_derefb
@@ -3395,27 +3395,27 @@ SENMAIN_L_B921:
   k_derefb
   k_pushl
   k_pushiw SENMAIN_D_CB10
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
 SENMAIN_L_B982:
   k_pushib 16
   k_pushi 7
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_push -6
   k_callx SENMAIN_F_AE19, 2
   k_pushl
   k_pushiw SENMAIN_D_CB19
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushib 17
   k_pushi 7
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_derefb
   k_pushl
   k_pushiw SENMAIN_D_CB26
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushib 18
   k_pushi 7
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_inc
   k_derefb
@@ -3428,11 +3428,11 @@ SENMAIN_L_B982:
   k_inc
   k_pushl
   k_pushiw SENMAIN_D_CB35
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_call $9793
   k_pushi 1
   k_pushiw SENMAIN_D_CB47
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 SENMAIN_L_B9CD:
   k_pushi 0
   k_callx RF_362A, 2
@@ -3463,7 +3463,7 @@ SENMAIN_L_B9FA:
   k_call $97F5
   k_pushi 1
   k_pushiw SENMAIN_D_CB54
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_pusharg 11
   k_callx SENMAIN_F_AFDC, 4
@@ -3640,7 +3640,7 @@ SENMAIN_L_BB08:
   k_call $9793
   k_pushi 1
   k_pushiw SENMAIN_D_CB67
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -8
   k_return
 ; vars: g_fh_cbmap0 | calls 1

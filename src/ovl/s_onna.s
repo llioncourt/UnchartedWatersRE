@@ -239,7 +239,7 @@ S_ONNA_L_B935:
   k_deref
   k_pushl
   k_pushiw S_ONNA_D_C478
-  k_callx RF_3608, 10
+  k_callx text_printf, 10
   k_return
 ; calls 4
 S_ONNA_F_B952:
@@ -254,7 +254,7 @@ S_ONNA_F_B952:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_ONNA_D_C486
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -2
   k_addlib 16
   k_pushl
@@ -295,7 +295,7 @@ S_ONNA_L_B9A9:
   k_pushi 0
   k_pushiw S_ONNA_D_C493
 S_ONNA_L_B9AD:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -2
   k_shl1
   k_ldriw $1B24
@@ -310,7 +310,7 @@ S_ONNA_F_B9C2:
   k_func 0
   k_pushi 1
   k_pushiw S_ONNA_D_C49B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; vars: g_captains, g_port, g_fleets | calls 7
 S_ONNA_F_B9D0:
@@ -318,12 +318,12 @@ S_ONNA_F_B9D0:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_ONNA_D_C4C8
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusharg 11
   k_callx S_ONNA_F_B983, 2
   k_pushi 0
   k_pushiw S_ONNA_D_C4E2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -331,7 +331,7 @@ S_ONNA_F_B9D0:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_ONNA_D_C4E4
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 11
   k_dec
   k_ldrib 51
@@ -361,12 +361,12 @@ S_ONNA_L_BA2D:
   k_pushi 0
   k_pushiw S_ONNA_D_C51E
 S_ONNA_L_BA31:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_ONNA_L_BA77
 S_ONNA_L_BA38:
   k_pushi 0
   k_pushiw S_ONNA_D_C506
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_push -2
   k_callx S_ONNA_F_B952, 2
   k_jump S_ONNA_L_BA77
@@ -375,7 +375,7 @@ S_ONNA_L_BA48:
   k_jumpf S_ONNA_L_BA2D
   k_pushi 0
   k_pushiw S_ONNA_D_C541
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_push -2
   k_callx S_ONNA_F_B983, 2
   k_jump S_ONNA_L_BA77
@@ -388,7 +388,7 @@ S_ONNA_L_BA5C:
   k_stl -8
   k_pushi 0
   k_pushiw S_ONNA_D_C555
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -8
   k_inc
   k_derefb
@@ -416,7 +416,7 @@ S_ONNA_F_BA78:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_ONNA_D_C5CC
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_return
 S_ONNA_L_BAA4:
@@ -456,14 +456,14 @@ S_ONNA_L_BAC0:
   k_deref
   k_pushl
   k_pushiw S_ONNA_D_C5EB
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_call RF_472D
   k_return
 S_ONNA_L_BAE2:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_ONNA_D_C604
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_return
 ; vars: g_king_mission | calls 11
@@ -483,12 +483,12 @@ S_ONNA_L_BB11:
   k_jumpf S_ONNA_L_BB22
   k_pushi 1
   k_pushiw S_ONNA_D_C629
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_ONNA_L_BB39
 S_ONNA_L_BB22:
   k_pushi 0
   k_pushiw S_ONNA_D_C65F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission
   k_pushl
   k_callx S_ONNA_F_B952, 2
@@ -509,7 +509,7 @@ S_ONNA_L_BB3C:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_ONNA_D_C67F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission+3
   k_shl1
   k_ldriw $1B49
@@ -520,7 +520,7 @@ S_ONNA_L_BB3C:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_ONNA_D_C6A6
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -547,14 +547,14 @@ S_ONNA_L_BBB1:
   k_pushi 1
   k_pushiw S_ONNA_D_C6D8
 S_ONNA_L_BBB5:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_ONNA_L_BBE8
 S_ONNA_L_BBBC:
   k_call S_ONNA_F_B85A
   k_jumpt S_ONNA_L_BBB1
   k_pushi 0
   k_pushiw S_ONNA_D_C70E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission
   k_ldrib 19
   k_mul
@@ -564,7 +564,7 @@ S_ONNA_L_BBBC:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_ONNA_D_C72E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -585,12 +585,12 @@ S_ONNA_L_BC00:
   k_jumpf S_ONNA_L_BC11
   k_pushi 1
   k_pushiw S_ONNA_D_C73B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_ONNA_L_BC28
 S_ONNA_L_BC11:
   k_pushi 0
   k_pushiw S_ONNA_D_C75F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission
   k_pushl
   k_callx S_ONNA_F_B952, 2
@@ -619,7 +619,7 @@ S_ONNA_L_BC4E:
   k_pushi 0
   k_pushiw S_ONNA_D_C77F
 S_ONNA_L_BC52:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_ONNA_L_BFC4
 S_ONNA_L_BC59:
   k_ldla $EF52
@@ -674,12 +674,12 @@ S_ONNA_L_BCAC:
   k_callx RF_40C3, 2
   k_pushl
   k_pushiw S_ONNA_D_C7C9
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_call RF_472D
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_ONNA_D_C7E6
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_push -6
   k_callx RF_40DE, 2
   k_pushi 0
@@ -754,7 +754,7 @@ S_ONNA_L_BD1A:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_ONNA_D_C808
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission+8
   k_pushl
   k_callx S_ONNA_F_B983, 2
@@ -762,13 +762,13 @@ S_ONNA_L_BD1A:
   k_callx RF_40C3, 2
   k_pushl
   k_pushiw S_ONNA_D_C80A
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_jump S_ONNA_L_BDBC
 S_ONNA_L_BD6E:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_ONNA_D_C817
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 4
   k_swap
   k_ldlba g_princess
@@ -779,7 +779,7 @@ S_ONNA_L_BD85:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_ONNA_D_C860
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $EF52
   k_addli 2
   k_derefb
@@ -821,7 +821,7 @@ S_ONNA_L_BDD2:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_ONNA_D_C88D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldla $EF52
   k_addli 2
@@ -834,7 +834,7 @@ S_ONNA_L_BDD2:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_ONNA_D_C8B3
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission+8
   k_pushl
   k_callx S_ONNA_F_B983, 2
@@ -842,7 +842,7 @@ S_ONNA_L_BDD2:
   k_callx RF_40C3, 2
   k_pushl
   k_pushiw S_ONNA_D_C8B5
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_jump S_ONNA_L_BEBF
 S_ONNA_L_BE14:
   k_pushi 2
@@ -860,7 +860,7 @@ S_ONNA_L_BE14:
   k_call RF_60B2
   k_push -10
   k_pushiw S_ONNA_D_C8C2
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_call RF_3CFF
   k_jumpf S_ONNA_L_BE68
   k_call RF_60B2
@@ -871,7 +871,7 @@ S_ONNA_L_BE14:
   k_stla g_player_gold
   k_pushi 1
   k_pushiw S_ONNA_D_C8FB
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 4
   k_swap
   k_ldlba g_princess
@@ -888,7 +888,7 @@ S_ONNA_L_BE68:
   k_pushi 1
   k_pushiw S_ONNA_D_C915
 S_ONNA_L_BE6F:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_ONNA_L_BFCB
 S_ONNA_L_BE76:
   k_call RF_60B2
@@ -899,7 +899,7 @@ S_ONNA_L_BE80:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_ONNA_D_C94D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $EF52
   k_addli 2
   k_derefb
@@ -928,7 +928,7 @@ S_ONNA_L_BEB1:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_ONNA_D_C96A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 S_ONNA_L_BEBF:
   k_ldli 2
   k_swap
@@ -940,7 +940,7 @@ S_ONNA_L_BECB:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_ONNA_D_C977
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $EF52
   k_inc
   k_derefb
@@ -953,7 +953,7 @@ S_ONNA_L_BECB:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_ONNA_D_C979
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 2
   k_callx rand, 2
   k_jumpf S_ONNA_L_BF13
@@ -990,14 +990,14 @@ S_ONNA_L_BF2E:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_ONNA_D_C999
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_port
   k_ldr -2
   k_eq
   k_jumpf S_ONNA_L_BF64
   k_pushi 0
   k_pushiw S_ONNA_D_C9AB
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $EF52
   k_inc
   k_derefb
@@ -1009,7 +1009,7 @@ S_ONNA_L_BF2E:
   k_pushl
   k_callx RF_40DE, 2
   k_pushiw S_ONNA_D_C9AD
-  k_callx RF_3608, 2
+  k_callx text_printf, 2
   k_jump S_ONNA_L_BFC4
 S_ONNA_L_BF64:
   k_ldla $EF52
@@ -1024,7 +1024,7 @@ S_ONNA_L_BF64:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_ONNA_D_C9C2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $EF52
   k_inc
   k_derefb
@@ -1045,14 +1045,14 @@ S_ONNA_L_BF64:
   k_jumpf S_ONNA_L_BFA7
   k_pushi 0
   k_pushiw S_ONNA_D_C9D2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_push -12
   k_jump S_ONNA_L_BF0C
 S_ONNA_L_BFA7:
   k_pushi 0
   k_pushiw S_ONNA_D_C9E2
 S_ONNA_L_BFAB:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -12
   k_addlib 16
   k_pushl
@@ -1080,19 +1080,19 @@ S_ONNA_F_BFCF:
   k_jumpt S_ONNA_L_BFE8
   k_pushi 1
   k_pushiw S_ONNA_D_C9F4
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_ONNA_L_C017
 S_ONNA_L_BFE8:
   k_call S_ONNA_F_B85A
   k_jumpf S_ONNA_L_BFF9
   k_pushi 0
   k_pushiw S_ONNA_D_CA0E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_ONNA_L_C010
 S_ONNA_L_BFF9:
   k_pushi 0
   k_pushiw S_ONNA_D_CA3D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission
   k_ldrib 19
   k_mul
@@ -1154,14 +1154,14 @@ S_ONNA_L_C083:
   k_pushi 1
   k_pushiw S_ONNA_D_CA84
 S_ONNA_L_C087:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_ONNA_L_C0AB
 S_ONNA_L_C08E:
   k_call S_ONNA_F_B85A
   k_jumpt S_ONNA_L_C083
   k_pushi 0
   k_pushiw S_ONNA_D_CAAA
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission
   k_pushl
   k_callx S_ONNA_F_B952, 2
@@ -1196,7 +1196,7 @@ S_ONNA_L_C0D2:
   k_jumpt S_ONNA_L_C0F8
   k_pushi 1
   k_pushiw S_ONNA_D_CACA
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_ONNA_L_C12B
 S_ONNA_L_C0F8:
   k_call S_ONNA_F_B85A
@@ -1207,7 +1207,7 @@ S_ONNA_L_C0F8:
 S_ONNA_L_C105:
   k_pushi 0
   k_pushiw S_ONNA_D_CB16
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission
   k_ldrib 19
   k_mul
@@ -1218,7 +1218,7 @@ S_ONNA_L_C105:
   k_pushi 0
   k_pushiw S_ONNA_D_CB26
 S_ONNA_L_C120:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -1236,7 +1236,7 @@ S_ONNA_F_C12F:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_ONNA_D_CB44
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
 S_ONNA_L_C14E:
   k_call S_ONNA_F_B84F
@@ -1256,18 +1256,18 @@ S_ONNA_L_C14E:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_ONNA_D_CB7C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_ONNA_D_CBA3
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission+3
   k_pushl
   k_callx S_ONNA_F_B983, 2
   k_pushi 0
   k_pushiw S_ONNA_D_CBA5
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_ONNA_L_C1A4
 S_ONNA_L_C19C:
   k_ldlba g_king_mission+3
@@ -1288,7 +1288,7 @@ S_ONNA_L_C1AE:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_ONNA_D_CBAE
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
 S_ONNA_L_C1CE:
   k_return
@@ -1318,7 +1318,7 @@ S_ONNA_L_C1E9:
   k_jumpf S_ONNA_L_C236
   k_pushi 0
   k_pushiw S_ONNA_D_CBE5
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission+3
   k_shl1
   k_ldriw $1B24
@@ -1329,7 +1329,7 @@ S_ONNA_L_C1E9:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_ONNA_D_CC14
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -1337,7 +1337,7 @@ S_ONNA_L_C1E9:
 S_ONNA_L_C236:
   k_pushi 1
   k_pushiw S_ONNA_D_CC16
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 S_ONNA_L_C23E:
   k_call RF_472D
 S_ONNA_L_C241:
@@ -1350,7 +1350,7 @@ S_ONNA_L_C241:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_ONNA_D_CC4C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
 S_ONNA_L_C261:
   k_return
@@ -1411,7 +1411,7 @@ S_ONNA_L_C2C4:
   k_callx RF_609A, 2
   k_pushi 0
   k_pushiw S_ONNA_D_CDDB
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -2
   k_shl1
   k_ldriw $000C
@@ -1422,7 +1422,7 @@ S_ONNA_L_C2C4:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_ONNA_D_CDE6
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_callx RF_3DDF, 2
   k_ldla g_player_gold
@@ -1502,7 +1502,7 @@ S_ONNA_L_C36E:
   k_add
   k_deref
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_callx RF_3DDF, 2
   k_ldl -4
@@ -1552,7 +1552,7 @@ S_ONNA_L_C3C2:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_ONNA_D_CE70
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -10
   k_addlib 21
   k_ldri 7
@@ -1581,7 +1581,7 @@ S_ONNA_L_C3C2:
   k_deref
   k_pushl
   k_pushiw S_ONNA_D_CE79
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldl -10
   k_ldrib 51
   k_mul
@@ -1623,12 +1623,12 @@ S_ONNA_L_C436:
   k_deref
   k_pushl
   k_pushiw S_ONNA_D_CE80
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_jump S_ONNA_L_C45C
 S_ONNA_L_C447:
   k_pushi 0
   k_pushiw S_ONNA_D_CE95
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -10
   k_ldrib 19
   k_mul

@@ -2750,13 +2750,13 @@ UMINATO_F_A696:
   k_func 0
   k_pushi 1
   k_pushiw UMINATO_D_AD9E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_4A99
   k_call RF_4AC6
   k_call RF_4AF7
   k_pushi 1
   k_pushiw UMINATO_D_ADA2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; vars: g_port, g_port_flags
 UMINATO_F_A6B5:
@@ -3193,7 +3193,7 @@ UMINATO_L_A98F:
   k_call UMINATO_F_99B5
   k_pushi 1
   k_pushiw UMINATO_D_AEFA
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldliw $8000
   k_stla $F16B
   k_ldlba $EF65
@@ -3217,13 +3217,13 @@ UMINATO_L_A9FF:
   k_call UMINATO_F_A6B5
   k_pushi 1
   k_pushiw UMINATO_D_AF04
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_4A99
   k_call RF_4AC6
   k_call RF_4AF7
   k_pushi 1
   k_pushiw UMINATO_D_AF08
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 UMINATO_L_AA1B:
   k_ldliw $00FF
   k_stlba $F168
@@ -3262,7 +3262,7 @@ UMINATO_L_AA58:
   k_add
   k_deref
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 UMINATO_L_AA6C:
   k_ldla $F9AE
   k_jumpf UMINATO_L_AA76
@@ -3275,7 +3275,7 @@ UMINATO_L_AA76:
   k_callx UMINATO_F_9C39, 6
   k_pushi 1
   k_pushiw UMINATO_D_AF0C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_callx UMINATO_F_97CD, 2
   k_ldli 0
@@ -3367,7 +3367,7 @@ UMINATO_L_AB05:
   k_callx UMINATO_F_A774, 6
   k_pushi 1
   k_pushiw UMINATO_D_AF0F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_callx UMINATO_F_97CD, 2
 UMINATO_L_AB2D:

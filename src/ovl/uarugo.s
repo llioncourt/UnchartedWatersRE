@@ -2922,7 +2922,7 @@ UARUGO_L_A5EE:
   k_call RF_5C91
   k_pushi 0
   k_pushiw UARUGO_D_B332
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldln -7
   k_derefb
   k_pushl
@@ -2931,7 +2931,7 @@ UARUGO_L_A5EE:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw UARUGO_D_B34D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_5FDB
   k_ldln -15
   k_derefb
@@ -3049,14 +3049,14 @@ UARUGO_F_A6C5:
   k_call RF_5C3E
   k_pushi 0
   k_pushiw UARUGO_D_B352
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_push -2
   k_callx UARUGO_F_AC67, 2
   k_pushl
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw UARUGO_D_B371
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_5C3E
   k_pushiw UARUGO_D_B376
   k_callx RF_4B44, 2
@@ -3090,14 +3090,14 @@ UARUGO_F_A706:
   k_call RF_5C3E
   k_pushi 0
   k_pushiw UARUGO_D_B39B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_push -2
   k_callx UARUGO_F_AC67, 2
   k_pushl
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw UARUGO_D_B3A1
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_push -4
   k_callx UARUGO_F_A208, 2
   k_pushiw $00BF
@@ -3238,7 +3238,7 @@ UARUGO_L_A816:
   k_call RF_5C91
   k_pushi 0
   k_pushiw UARUGO_D_B451
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlbf 11
   k_pushl
   k_callx UARUGO_F_AC67, 2
@@ -3246,7 +3246,7 @@ UARUGO_L_A816:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw UARUGO_D_B457
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_5FDB
   k_ldl -4
   k_derefb
@@ -3901,12 +3901,12 @@ UARUGO_F_AC4C:
   k_func 0
   k_pushi 1
   k_pushiw UARUGO_D_B4D6
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusharg 13
   k_callx RF_40DE, 2
   k_pusharg 11
   k_pushiw UARUGO_D_B4DE
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_return
 ; calls 1
 UARUGO_F_AC67:
@@ -3929,7 +3929,7 @@ UARUGO_F_AC7C:
   k_call RF_5C91
   k_pushi 1
   k_pushiw UARUGO_D_B4E5
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_5FDB
   k_return
 ; calls 5
@@ -3938,7 +3938,7 @@ UARUGO_F_AC93:
   k_call RF_5C91
   k_pushi 0
   k_pushiw UARUGO_D_B50B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusharg 11
   k_callx UARUGO_F_AC67, 2
   k_pushl
@@ -3952,7 +3952,7 @@ UARUGO_L_ACB7:
 UARUGO_L_ACBA:
   k_pushl
   k_pushiw UARUGO_D_B511
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_return
 ; vars: g_fame, g_port, g_ports | calls 2
 UARUGO_F_ACC3:

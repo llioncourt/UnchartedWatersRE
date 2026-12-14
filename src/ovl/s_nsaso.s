@@ -118,13 +118,13 @@ S_NSASO_L_B8B0:
 S_NSASO_L_B8CE:
   k_pushi 1
   k_pushiw S_NSASO_D_BB13
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlbf -1
   k_shl1
   k_addli 8
   k_pushl
   k_pushi 13
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_leal -46
   k_pushl
   k_ldlbf -1
@@ -169,7 +169,7 @@ S_NSASO_L_B907:
   k_call RF_60EE
   k_pushi 1
   k_pushiw S_NSASO_D_BB17
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 0
   k_stln -64
   k_ldlbf -34

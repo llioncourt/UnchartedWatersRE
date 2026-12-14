@@ -25,31 +25,31 @@ ENDING_F_960C:
   k_callx syscall, 8  ; sys 4 tilemap_clear
   k_pushi 1
   k_pushiw ENDING_D_A7DE
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; vars: g_player_name_ptr | calls 6
 ENDING_F_962A:
   k_func 0
   k_pushi 0
   k_pushiw ENDING_D_A7E9
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_4AC6
   k_pushi 0
   k_pushiw ENDING_D_A7EE
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_4AF7
   k_pushi 0
   k_pushiw ENDING_D_A7F0
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_4A99
   k_pushi 0
   k_pushiw ENDING_D_A7F3
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusha g_player_name_ptr
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw ENDING_D_A7FF
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call ENDING_F_960C
   k_return
 ; sys: anim_control | vars: g_ending, g_player_name_ptr | calls 11
@@ -87,11 +87,11 @@ ENDING_L_96AD:
   k_call ENDING_F_962A
   k_pushi 1
   k_pushiw ENDING_D_A81C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call ENDING_F_960C
   k_pushi 1
   k_pushiw ENDING_D_A864
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call ENDING_F_960C
   k_pushi 1
   k_pushiw ENDING_D_A8AE
@@ -102,7 +102,7 @@ ENDING_L_96D2:
   k_call ENDING_F_962A
   k_pushi 1
   k_pushiw ENDING_D_A8FB
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call ENDING_F_960C
   k_pushi 1
   k_pushiw ENDING_D_A932
@@ -112,21 +112,21 @@ ENDING_L_96EC:
   k_callx RF_28CC, 2
   k_pushi 1
   k_pushiw ENDING_D_A97F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_pushiw ENDING_D_A983
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusha g_player_name_ptr
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw ENDING_D_A9B0
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call ENDING_F_960C
   k_call ENDING_F_962A
   k_pushi 1
   k_pushiw ENDING_D_A9C2
 ENDING_L_971A:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 ENDING_L_971E:
   k_pushi 0
   k_callx sound_play_gated, 2
@@ -155,7 +155,7 @@ ENDING_L_9743:
 ENDING_L_9751:
   k_pushi 1
   k_pushiw ENDING_D_B520
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump ENDING_L_97E9
 ENDING_L_975C:
   k_ldlarg 11
@@ -215,7 +215,7 @@ ENDING_L_97C9:
   k_pushi 1
   k_leal -7
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 7
   k_pushib 16
   k_callx syscall, 4  ; sys 16 wait_frames
@@ -396,7 +396,7 @@ ENDING_L_98CB:
   k_callx RF_50D1, 12
   k_pushib 21
   k_pushi 5
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldli 5
   k_stla $F18C
   k_jump ENDING_L_991F
@@ -418,7 +418,7 @@ ENDING_L_98FB:
   k_callx RF_50D1, 12
   k_pushi 12
   k_pushi 9
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldli 9
   k_stla $F18C
 ENDING_L_991F:
@@ -435,7 +435,7 @@ ENDING_L_991F:
   k_add
   k_deref
   k_pushl
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_jump ENDING_L_99DC
 ENDING_L_9939:
   k_ldl -2
@@ -1888,19 +1888,19 @@ ENDING_F_A2F5:
   k_callx RF_3DF1, 14
   k_pushi 1
   k_pushiw ENDING_D_C2B7
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 2
   k_pushib 16
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw ENDING_D_C2BB
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_4A99
   k_call RF_4AC6
   k_call RF_4AF7
   k_pushi 1
   k_pushiw ENDING_D_C2C2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusha g_fh_cbmap0
   k_pushiw $21C2
   k_pushi 15
@@ -1995,7 +1995,7 @@ ENDING_F_A42F:
   k_callx RF_4F65, 12
   k_pushiw $F302
   k_pusha ENDING_D_C2C6
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushiw $0168
   k_pushib 16
   k_callx syscall, 4  ; sys 16 wait_frames
@@ -2009,7 +2009,7 @@ ENDING_F_A42F:
   k_callx syscall, 14  ; sys 5 tilemap_write
   k_pushi 1
   k_pusha ENDING_D_C2C8
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushiw $0168
   k_pushib 16
   k_callx syscall, 4  ; sys 16 wait_frames
@@ -2208,7 +2208,7 @@ ENDING_F_A4B9:
 ENDING_L_A64F:
   k_pushi 1
   k_pushiw ENDING_D_C3FD
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -2
   k_shl1
   k_ldriw ENDING_D_C35E

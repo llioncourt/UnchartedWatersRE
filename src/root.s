@@ -582,7 +582,7 @@ RF_2401:
   k_call RF_4DD8
   k_pushi 1
   k_pushiw RD_8BB0
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_pusharg 13
   k_pusharg 11
@@ -621,10 +621,10 @@ RF_2401:
   k_ldlarg 11
   k_addli 14
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw RD_8BB4
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_push -2
   k_callx RF_40DE, 2
   k_ldlarg 13
@@ -633,22 +633,22 @@ RF_2401:
   k_ldlarg 11
   k_addli 14
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 15
   k_callx RF_23C0, 2
   k_pushl
   k_pushiw RD_8BBB
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldlarg 13
   k_addli 6
   k_pushl
   k_ldlarg 11
   k_addli 2
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw RD_8BCA
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 15
   k_ldrib 24
   k_mul
@@ -668,7 +668,7 @@ RF_2401:
   k_ldlarg 11
   k_addli 2
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 15
   k_callx RF_43F6, 2
   k_pushl
@@ -680,14 +680,14 @@ RF_2401:
   k_derefb
   k_pushl
   k_pushiw RD_8BD6
-  k_callx RF_3608, 6
+  k_callx text_printf, 6
   k_ldlarg 13
   k_addli 9
   k_pushl
   k_ldlarg 11
   k_addli 2
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 15
   k_callx RF_44AA, 2
   k_pushl
@@ -699,14 +699,14 @@ RF_2401:
   k_derefb
   k_pushl
   k_pushiw RD_8BF1
-  k_callx RF_3608, 6
+  k_callx text_printf, 6
   k_ldlarg 13
   k_addli 10
   k_pushl
   k_ldlarg 11
   k_addli 2
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 15
   k_callx RF_4439, 2
   k_pushl
@@ -718,14 +718,14 @@ RF_2401:
   k_derefb
   k_pushl
   k_pushiw RD_8C0C
-  k_callx RF_3608, 6
+  k_callx text_printf, 6
   k_ldlarg 13
   k_addli 11
   k_pushl
   k_ldlarg 11
   k_addli 2
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 15
   k_ldri 7
   k_mul
@@ -744,14 +744,14 @@ RF_2401:
   k_callx RF_45A5, 2
   k_pushl
   k_pushiw RD_8C27
-  k_callx RF_3608, 6
+  k_callx text_printf, 6
   k_ldlarg 13
   k_addli 12
   k_pushl
   k_ldlarg 11
   k_addli 2
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 15
   k_ldri 7
   k_mul
@@ -773,17 +773,17 @@ RF_2401:
   k_deref
   k_pushl
   k_pushiw RD_8C42
-  k_callx RF_3608, 6
+  k_callx text_printf, 6
   k_ldlarg 13
   k_addli 13
   k_pushl
   k_ldlarg 11
   k_addli 2
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw RD_8C5D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -4
   k_addli 6
   k_derefb
@@ -800,14 +800,14 @@ RF_2401:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw RD_8C64
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 13
   k_addli 13
   k_pushl
   k_ldlarg 11
   k_addlib 21
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_addlib 17
   k_pushl
@@ -818,14 +818,14 @@ RF_2401:
   k_derefb
   k_pushl
   k_pushiw RD_8C67
-  k_callx RF_3608, 6
+  k_callx text_printf, 6
   k_ldlarg 13
   k_addlib 18
   k_pushl
   k_ldlarg 11
   k_addli 13
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -6
   k_addlib 20
   k_deref
@@ -843,7 +843,7 @@ RF_2401:
   k_sdiv
   k_pushl
   k_pushiw RD_8C6F
-  k_callx RF_3608, 8
+  k_callx text_printf, 8
   k_pushi 0
   k_ldlarg 13
   k_addlib 17
@@ -871,7 +871,7 @@ RF_2401:
   k_call RF_2F18
   k_pushi 1
   k_pushiw RD_8C7F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; sys: vram_load_tiles | vars: g_fh_cbmap0 | calls 1
 RF_260E:
@@ -973,7 +973,7 @@ RF_2682:
   k_call RF_4DD8
   k_pushi 1
   k_pushiw RD_8CA2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_pusharg 13
   k_pusharg 11
@@ -1024,7 +1024,7 @@ RL_26DA:
   k_ldlarg 11
   k_addli 8
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 15
   k_jumpt RL_271B
   k_ldlba g_title
@@ -1049,7 +1049,7 @@ RL_26DA:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw RD_8CA6
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 RL_271B:
   k_ldl -2
   k_deref
@@ -1061,10 +1061,10 @@ RL_271B:
   k_ldlarg 11
   k_addli 8
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw RD_8CA8
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusharg 15
   k_callx RF_4190, 2
   k_pushl
@@ -1077,12 +1077,12 @@ RL_271B:
   k_ldlarg 11
   k_addlib 22
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -4
   k_derefb
   k_pushl
   k_pushiw RD_8CAF
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldlarg 15
   k_jumpt RL_2776
   k_ldlarg 13
@@ -1091,11 +1091,11 @@ RL_271B:
   k_ldlarg 11
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusha g_player_gold
   k_pusha g_fame
   k_pushiw RD_8CB8
-  k_callx RF_3608, 6
+  k_callx text_printf, 6
   k_jump RL_2790
 RL_2776:
   k_ldlarg 13
@@ -1104,7 +1104,7 @@ RL_2776:
   k_ldlarg 11
   k_addli 8
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 15
   k_dec
   k_shl1
@@ -1113,7 +1113,7 @@ RL_2776:
   k_derefb
   k_pushl
   k_pushiw RD_8CD0
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
 RL_2790:
   k_ldlarg 13
   k_addli 11
@@ -1121,7 +1121,7 @@ RL_2790:
   k_ldlarg 11
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_addli 2
   k_derefb
@@ -1131,14 +1131,14 @@ RL_2790:
   k_deref
   k_pushl
   k_pushiw RD_8CDD
-  k_callx RF_3608, 6
+  k_callx text_printf, 6
   k_ldlarg 13
   k_addli 13
   k_pushl
   k_ldlarg 11
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_addli 3
   k_derefb
@@ -1148,14 +1148,14 @@ RL_2790:
   k_deref
   k_pushl
   k_pushiw RD_8CF8
-  k_callx RF_3608, 6
+  k_callx text_printf, 6
   k_ldlarg 13
   k_addlib 16
   k_pushl
   k_ldlarg 11
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -4
   k_addli 2
   k_derefb
@@ -1165,14 +1165,14 @@ RL_2790:
   k_derefb
   k_pushl
   k_pushiw RD_8D13
-  k_callx RF_3608, 6
+  k_callx text_printf, 6
   k_ldlarg 13
   k_addlib 17
   k_pushl
   k_ldlarg 11
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -4
   k_addli 4
   k_derefb
@@ -1182,25 +1182,25 @@ RL_2790:
   k_derefb
   k_pushl
   k_pushiw RD_8D30
-  k_callx RF_3608, 6
+  k_callx text_printf, 6
   k_ldlarg 13
   k_addlib 18
   k_pushl
   k_ldlarg 11
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -4
   k_addli 3
   k_derefb
   k_pushl
   k_pushiw RD_8D4D
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_call RF_2F18
   k_call RF_4DD8
   k_pushi 1
   k_pushiw RD_8D5E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; sys: lz_decompress, vram_load_tiles, tilemap_write | vars: g_fh_cbmap0 | calls 1
 RF_281B:
@@ -1379,7 +1379,7 @@ RL_2935:
   k_callx RF_3DF1, 14
   k_pushi 1
   k_pushiw RD_8D82
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_pushi 0
   k_callx RF_3E7E, 4
@@ -1401,7 +1401,7 @@ RL_2935:
   k_callx RF_4F2A, 2
   k_pushi 1
   k_pushiw RD_8D8D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 RF_2980:
   k_func 0
@@ -1827,7 +1827,7 @@ RF_2B94:
   k_deref
   k_pushl
   k_pushiw RD_8DFA
-  k_callx RF_3619, 8
+  k_callx text_printf_mode1, 8
   k_return
 ; sys: anim_control, vram_load_obj_tiles, vram_load_tiles, palette_dma | vars: g_fh_cbmap0 | calls 8
 RF_2BB1:
@@ -1930,7 +1930,7 @@ RF_2C36:
   k_callx syscall, 12  ; sys 23 memcpy_long
   k_pushi 1
   k_pushiw RD_8E06
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlbf -4
   k_pushl
   k_ldlbf -3
@@ -1941,7 +1941,7 @@ RF_2C36:
 RL_2CA4:
   k_pushi 1
   k_pushiw RD_8E18
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf RL_2CEC
   k_ldlib 75
@@ -1969,7 +1969,7 @@ RL_2CE1:
 RL_2CE4:
   k_pushi 1
   k_pushiw RD_8E22
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 RL_2CEC:
   k_ldlba $EF6A
   k_jumpt RL_2CF8
@@ -1980,12 +1980,12 @@ RL_2CF8:
 RL_2CFB:
   k_pushi 1
   k_pushiw RD_8E32
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf RL_2D37
   k_pushi 1
   k_pushiw RD_8E3C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf RL_2D37
   k_ldlba $EF6A
@@ -2010,7 +2010,7 @@ RF_2D39:
   k_ldlba $EA8A
   k_pushl
   k_pushiw RD_8E4A
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushi 1
   k_pushi 10
   k_pushi 1
@@ -2079,7 +2079,7 @@ RL_2DB6:
 RL_2DB9:
   k_pushl
   k_pushiw RD_8E6B
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushi 1
   k_ldl -2
   k_jumpf RL_2DCC
@@ -2089,7 +2089,7 @@ RL_2DCC:
   k_ldliw RD_8E89
 RL_2DCF:
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_stl -4
   k_ldl -4
@@ -2189,7 +2189,7 @@ RL_2E6B:
 RL_2E73:
   k_push -6
   k_push -4
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_ldl -2
   k_shl1
@@ -2197,7 +2197,7 @@ RL_2E73:
   k_add
   k_deref
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 2
   k_swap
   k_ldl -6
@@ -2221,7 +2221,7 @@ RL_2EA2:
 RL_2EA5:
   k_pushi 1
   k_pushiw RD_8EA9
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_pushi 3
   k_pushi 2
@@ -2346,7 +2346,7 @@ RL_2F8B:
   k_stla $F18A
   k_return
 ; calls 1
-RF_2F8F:
+text_locate:
   k_func 0
   k_ldlarg 11
   k_ldri 0
@@ -2365,14 +2365,14 @@ RL_2FA8:
   k_call RF_2F49
   k_return
 ; calls 1
-RF_2FAC:
+text_row_set:
   k_func 0
   k_ldlarg 11
   k_stla $F18A
   k_call RF_2F49
   k_return
 ; sys: tilemap_copy, tilemap_write, tilemap_clear, memcpy_long | calls 3
-RF_2FB9:
+text_print:
   k_func 152
   k_ldla $F188
   k_ldrib 31
@@ -2819,7 +2819,7 @@ RL_3326:
   k_ldra $F18A
   k_add
   k_pushl
-  k_callx RF_2FAC, 2
+  k_callx text_row_set, 2
   k_ldli 0
   k_stlf -148
 RL_3333:
@@ -2916,7 +2916,7 @@ RL_33C4:
   k_callx syscall, 12  ; sys 23 memcpy_long
 RL_33DA:
   k_return
-RF_33DB:
+parse_decimal:
   k_func 4
   k_ldli 0
   k_stl -2
@@ -2983,7 +2983,7 @@ RL_3429:
   k_inc
   k_return
 ; calls 5
-RF_3453:
+text_vprintf:
   k_func 179
   k_leal -179
   k_stln -29
@@ -3043,7 +3043,7 @@ RL_34AE:
   k_jumpf RL_34CB
   k_leal -3
   k_pushl
-  k_callx RF_33DB, 2
+  k_callx parse_decimal, 2
   k_jump RL_34CC
 RL_34CB:
   k_ldli 0
@@ -3060,7 +3060,7 @@ RL_34CC:
   k_jumpf RL_34F5
   k_leal -3
   k_pushl
-  k_callx RF_33DB, 2
+  k_callx parse_decimal, 2
   k_stln -25
   k_ldli 1
   k_stln -17
@@ -3234,27 +3234,27 @@ RL_35FA:
   k_pusharg 15
   k_leal -179
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; calls 1
-RF_3608:
+text_printf:
   k_func 2
   k_leal 13
   k_stl -2
   k_pushi 0
   k_push -2
   k_pusharg 11
-  k_callx RF_3453, 6
+  k_callx text_vprintf, 6
   k_return
 ; calls 1
-RF_3619:
+text_printf_mode1:
   k_func 2
   k_leal 13
   k_stl -2
   k_pushi 1
   k_push -2
   k_pusharg 11
-  k_callx RF_3453, 6
+  k_callx text_vprintf, 6
   k_return
 ; sys: pad_read
 RF_362A:
@@ -3483,7 +3483,7 @@ RF_3787:
   k_stl -14
   k_pushi 1
   k_pusharg 11
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 RL_37A8:
   k_pusha g_fh_fdata
   k_pushiw $26CC
@@ -3920,7 +3920,7 @@ RL_3A88:
   k_pushi 1
   k_leal -6
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_pushiw $30E4
   k_ldlba $F28C
@@ -4166,11 +4166,11 @@ RF_3C4E:
   k_func 0
   k_pushi 1
   k_pusharg 11
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusharg 15
   k_pusharg 13
   k_pushiw RD_8EC6
-  k_callx RF_3619, 6
+  k_callx text_printf_mode1, 6
   k_ldlbf 17
   k_pushl
   k_pusharg 15
@@ -4264,7 +4264,7 @@ RF_3CFF:
   k_func 2
   k_pushi 1
   k_pushiw RD_8ECF
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 RL_3D0C:
   k_pushi 0
   k_callx RF_362A, 2
@@ -4283,7 +4283,7 @@ RL_3D14:
 RL_3D28:
   k_pushi 1
   k_pushiw RD_8ED6
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 RL_3D30:
   k_pushi 0
   k_callx RF_362A, 2
@@ -4302,7 +4302,7 @@ RL_3D3A:
 RL_3D4A:
   k_pushi 1
   k_pushiw RD_8ED8
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 RL_3D52:
   k_pushi 0
   k_callx RF_362A, 2
@@ -4689,7 +4689,7 @@ RF_3FE6:
   k_func 0
   k_pushi 4
   k_pushib 25
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 13
   k_ldlarg 13
   k_shl1
@@ -4699,14 +4699,14 @@ RF_3FE6:
   k_pushl
   k_pusharg 11
   k_pushiw RD_8F3D
-  k_callx RF_3608, 8
+  k_callx text_printf, 8
   k_return
 ; calls 4
 RF_4004:
   k_func 2
   k_pushi 2
   k_pushib 25
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 10
   k_pushi 0
   k_pushiw RD_8F46
@@ -4856,7 +4856,7 @@ RL_40F0:
   k_leal -15
   k_pushl
 RL_4114:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; vars: g_ships
 RF_4119:
@@ -6123,7 +6123,7 @@ RL_479B:
   k_ldlarg 11
   k_addli 2
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_shl1
   k_ldrarg 17
@@ -6201,7 +6201,7 @@ RL_47FE:
   k_add
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_ldl -6
   k_shl1
@@ -6209,7 +6209,7 @@ RL_47FE:
   k_add
   k_deref
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -6
   k_inc
 RL_4823:
@@ -6266,7 +6266,7 @@ RL_4858:
   k_ldr -4
   k_add
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_ldl -2
   k_shl1
@@ -6274,7 +6274,7 @@ RL_4858:
   k_add
   k_deref
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -2
   k_inc
 RL_487C:
@@ -6342,7 +6342,7 @@ RL_48C4:
   k_add
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_ldl -2
   k_shl1
@@ -6350,7 +6350,7 @@ RL_48C4:
   k_add
   k_deref
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -2
   k_inc
 RL_48E8:
@@ -6647,13 +6647,13 @@ RL_4AA9:
   k_jumpf RL_4AB7
   k_pushi 3
   k_pushi 11
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
 RL_4AB7:
   k_ldlba g_year
   k_addliw $05DC
   k_pushl
   k_pushiw RD_8F5C
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_return
 ; vars: g_month | calls 3
 RF_4AC6:
@@ -6670,7 +6670,7 @@ RL_4AD6:
   k_jumpf RL_4AE4
   k_pushi 3
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
 RL_4AE4:
   k_ldlba g_month
   k_shl1
@@ -6696,7 +6696,7 @@ RL_4B07:
   k_jumpf RL_4B1B
   k_pushi 3
   k_pushi 7
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldliw RD_8F60
   k_jump RL_4B1E
 RL_4B1B:
@@ -6707,7 +6707,7 @@ RL_4B1E:
   k_inc
   k_pushl
   k_push -2
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_return
 ; vars: g_fh_cbmap0 | calls 1
 RF_4B2A:
@@ -6731,7 +6731,7 @@ RF_4B44:
   k_func 0
   k_pushi 1
   k_pusharg 11
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_callx RF_3DDF, 2
   k_return
@@ -7635,7 +7635,7 @@ RL_5074:
   k_callx syscall, 8  ; sys 48 color_math
   k_pushi 1
   k_pushiw RD_8F76
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; vars: g_fh_cbmap0 | calls 1
 RF_50AB:
@@ -9440,10 +9440,10 @@ RL_5C29:
   k_inc
   k_pushl
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw RD_915A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; calls 2
 RF_5C3E:
@@ -9486,10 +9486,10 @@ RL_5C71:
   k_inc
   k_pushl
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw RD_9164
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; calls 2
 RF_5C91:
@@ -9710,20 +9710,20 @@ RL_5D8A:
   k_ldlarg 11
   k_addli 3
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushn -19
   k_pushiw RD_9196
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldlarg 13
   k_inc
   k_pushl
   k_ldlarg 11
   k_addli 3
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusha RD_918F
   k_pushiw RD_9199
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushi 0
   k_ldlarg 13
   k_addli 3
@@ -9736,20 +9736,20 @@ RL_5D8A:
   k_ldlarg 11
   k_addli 3
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushn -21
   k_pushiw RD_919C
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldlarg 13
   k_addli 4
   k_pushl
   k_ldlarg 11
   k_addli 3
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusha RD_918F
   k_pushiw RD_919F
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_return
 ; sys: tilemap_clear, tilemap_copy, tilemap_write | vars: g_days_at_sea, g_portrait | calls 9
 RF_5E4F:
@@ -9768,7 +9768,7 @@ RL_5E64:
   k_stl -4
   k_pushi 0
   k_pushiw RD_91A2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba $F28F
   k_jumpt RL_5E79
   k_push -4
@@ -9802,28 +9802,28 @@ RL_5E87:
   k_ldl -2
   k_addli 6
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_call RF_4AC6
   k_push -4
   k_ldl -2
   k_addli 10
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_call RF_4AF7
   k_push -4
   k_ldl -2
   k_addli 13
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_call RF_4A99
   k_push -4
   k_ldl -2
   k_addlib 19
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusha g_days_at_sea
   k_pushiw RD_91AC
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldl -4
   k_addli 2
   k_pushl
@@ -10081,7 +10081,7 @@ RF_6080:
   k_callx RF_50D1, 12
   k_pushi 1
   k_pushiw RD_91B4
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; calls 2
 RF_609A:
@@ -10091,10 +10091,10 @@ RF_609A:
   k_addlib 19
   k_pushl
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw RD_91BE
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; calls 2
 RF_60B2:
@@ -10146,10 +10146,10 @@ RF_6105:
   k_func 0
   k_pushib 24
   k_pushi 10
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw RD_91F5
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 RF_611A:
   k_func 10
@@ -10405,7 +10405,7 @@ RL_62B9:
   k_pushib 24
   k_pushi 13
 RL_62BC:
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldli 0
   k_jump RL_62E4
 RL_62C4:
@@ -10429,7 +10429,7 @@ RL_62D8:
 RL_62DA:
   k_pushl
   k_pushiw RD_91FA
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldl -2
   k_inc
 RL_62E4:
@@ -10473,10 +10473,10 @@ RF_6306:
   k_callx syscall, 14  ; sys 5 tilemap_write
   k_pushib 25
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw RD_9201
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_stl -2
   k_jumpf RL_6332
@@ -10911,10 +10911,10 @@ RF_65BE:
   k_addlib 19
   k_pushl
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw RD_920A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; calls 2
 RF_65D6:
@@ -10928,7 +10928,7 @@ RF_65D6:
   k_callx RF_50D1, 12
   k_pushi 1
   k_pushiw RD_9214
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; calls 4
 RF_65F0:
@@ -11112,7 +11112,7 @@ RF_6701:
 RL_6721:
   k_pushi 1
   k_pushiw RD_9224
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_pushi 0
   k_pushi 14
@@ -11138,10 +11138,10 @@ RL_6721:
   k_ldlarg 13
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw RD_922E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusha g_fh_cbmap0
   k_pushiw $45EE
   k_pushi 2
@@ -11236,7 +11236,7 @@ RL_6782:
   k_ldlarg 13
   k_addli 2
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldln -30
   k_addli 6
   k_derefb
@@ -11255,7 +11255,7 @@ RL_6782:
   k_ldlarg 13
   k_addli 9
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_push -2
   k_ldlarg 11
   k_shl1
@@ -11265,7 +11265,7 @@ RL_6782:
   k_callptrn 2
   k_pushl
   k_pushiw RD_9233
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldl -4
   k_shl1
   k_ldrarg 15
@@ -11275,7 +11275,7 @@ RL_6782:
   k_ldlarg 13
   k_addli 13
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_leal -14
   k_pushl
   k_ldl -4
@@ -11293,7 +11293,7 @@ RL_6782:
   k_deref
   k_pushl
   k_pushiw RD_9237
-  k_callx RF_3619, 6
+  k_callx text_printf_mode1, 6
   k_ldl -4
   k_inc
   k_stl -4
@@ -11312,29 +11312,29 @@ RL_6842:
   k_ldlarg 13
   k_addlib 21
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushiw RD_923F
-  k_callx RF_3619, 2
+  k_callx text_printf_mode1, 2
   k_ldlarg 15
   k_addli 11
   k_pushl
   k_ldlarg 13
   k_addlib 23
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushn -28
   k_pushiw RD_9245
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldlarg 15
   k_addli 12
   k_pushl
   k_ldlarg 13
   k_addlib 24
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushn -26
   k_pushiw RD_9248
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_return
 ; vars: g_ships | calls 5
 RF_6883:
@@ -11393,7 +11393,7 @@ RL_68C3:
   k_jumpt RL_6890
   k_pushi 1
   k_pushiw RD_9253
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 15
   k_shl1
   k_ldrn 19
@@ -11403,7 +11403,7 @@ RL_68C3:
   k_ldlarg 17
   k_addli 9
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 13
   k_ldlarg 11
   k_shl1
@@ -11413,7 +11413,7 @@ RL_68C3:
   k_callptrn 2
   k_pushl
   k_pushiw RD_925D
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldlarg 15
   k_shl1
   k_ldrn 19
@@ -11423,7 +11423,7 @@ RL_68C3:
   k_ldlarg 17
   k_addli 13
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_leal -14
   k_pushl
   k_ldlarg 15
@@ -11433,17 +11433,17 @@ RL_68C3:
   k_deref
   k_pushl
   k_pushiw RD_9261
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldln 19
   k_addli 11
   k_pushl
   k_ldlarg 17
   k_addlib 23
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_push -16
   k_pushiw RD_9265
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_return
 ; calls 7
 RF_6925:
@@ -11535,7 +11535,7 @@ RL_69A5:
   k_stl -8
   k_pushi 1
   k_pushiw RD_9288
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusharg 11
   k_pushi 2
   k_ldlarg 17
@@ -11609,7 +11609,7 @@ RF_6A0E:
   k_deref
   k_pushl
   k_pushiw RD_929C
-  k_callx RF_3619, 6
+  k_callx text_printf_mode1, 6
   k_return
 ; vars: g_cargo, g_fleets | calls 9
 RF_6A2A:
@@ -11781,7 +11781,7 @@ RL_6B32:
   k_popstore
   k_pushi 1
   k_pushiw RD_92B2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 15
   k_shl1
   k_ldrn 21
@@ -11790,7 +11790,7 @@ RL_6B32:
   k_ldln 19
   k_addli 8
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 17
   k_callx RF_6A0E, 2
   k_ldlba g_fleets+15
@@ -11810,12 +11810,12 @@ RL_6B6C:
   k_ldln 19
   k_addli 5
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 11
   k_deref
   k_pushl
   k_pushiw RD_92B6
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_return
 ; vars: g_fleets | calls 6
 RF_6B80:
@@ -11865,7 +11865,7 @@ RL_6BB8:
   k_ldln 19
   k_addli 8
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 13
   k_ldr -2
   k_add
@@ -11898,7 +11898,7 @@ RL_6BB8:
   k_inc
   k_pushl
   k_pushn 19
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_shl1
   k_ldrarg 15
@@ -11922,10 +11922,10 @@ RL_6C00:
   k_ldln 19
   k_addli 5
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 17
   k_pushiw RD_92BF
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_return
 ; calls 11
 RF_6C1E:
@@ -11997,7 +11997,7 @@ RL_6C84:
   k_stln -45
   k_pushi 1
   k_pushiw RD_92C8
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushn -21
   k_pushi 2
   k_ldlarg 15
@@ -12039,7 +12039,7 @@ RL_6CCC:
   k_callx RF_666D, 4
   k_pushi 1
   k_pushiw RD_92D4
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba $F28C
   k_jumpt RL_6CEF
   k_ldlib 21
@@ -12057,10 +12057,10 @@ RL_6CFD:
   k_stln -23
   k_pushn -23
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw RD_92F0
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_pushi 1
   k_pushi 1
@@ -12107,7 +12107,7 @@ RL_6D56:
   k_callx RF_666D, 4
   k_pushi 1
   k_pushiw RD_92FE
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf RL_6D52
   k_ldliw $00FF
@@ -12238,7 +12238,7 @@ RL_6E15:
   k_inc
   k_pushl
   k_push -16
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_leal -14
   k_pushl
   k_ldl -2
@@ -12272,7 +12272,7 @@ RL_6E44:
   k_callx RF_669A, 2
   k_pushi 1
   k_pushiw RD_931F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -4
   k_inc
   k_pushl
@@ -12294,7 +12294,7 @@ RL_6E44:
   k_callx RF_65BE, 2
   k_pushi 0
   k_pushiw RD_932F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_leal -14
   k_pushl
   k_ldl -6
@@ -12314,7 +12314,7 @@ RL_6E44:
   k_callx RF_40DE, 2
   k_pushib 25
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_call RF_3CFF
   k_stl -8
   k_ldl -8
@@ -12478,7 +12478,7 @@ RF_6F5B:
   k_callx RF_6DB5, 2
   k_pushl
   k_pushiw RD_934B
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_return
 ; calls 6
 RF_6F74:
@@ -12487,7 +12487,7 @@ RF_6F74:
   k_stl -10
   k_pushi 1
   k_pushiw RD_935C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 0
   k_stl -2
   k_jump RL_6FE9
@@ -12508,7 +12508,7 @@ RL_6F88:
   k_addli 3
   k_pushl
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_ldl -4
   k_shl1
@@ -12516,7 +12516,7 @@ RL_6F88:
   k_add
   k_deref
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump RL_6FCE
 RL_6FB2:
   k_ldl -2
@@ -12524,7 +12524,7 @@ RL_6FB2:
   k_addli 4
   k_pushl
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 13
   k_ldr -4
   k_add
@@ -12542,7 +12542,7 @@ RL_6FCE:
   k_addli 3
   k_pushl
   k_pushi 12
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -4
   k_shl1
   k_ldrarg 17
@@ -12550,7 +12550,7 @@ RL_6FCE:
   k_deref
   k_pushl
   k_pushiw RD_9360
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldl -2
   k_inc
   k_stl -2
@@ -12606,10 +12606,10 @@ RL_7016:
   k_addli 3
   k_pushl
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw RD_9364
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -2
   k_inc
   k_stl -2
@@ -12637,10 +12637,10 @@ RL_7049:
   k_addli 3
   k_pushl
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw RD_9372
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -4
   k_inc
 RL_705C:
@@ -12958,7 +12958,7 @@ RF_71D3:
   k_stl -4
   k_pushi 1
   k_pushiw RD_9379
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 0
   k_jump RL_7242
 RL_71E6:
@@ -12971,7 +12971,7 @@ RL_71E6:
   k_addli 3
   k_pushl
   k_pushib 17
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_ldl -2
   k_shl1
@@ -12979,7 +12979,7 @@ RL_71E6:
   k_add
   k_deref
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump RL_7223
 RL_7206:
   k_ldl -4
@@ -12987,7 +12987,7 @@ RL_7206:
   k_addli 4
   k_pushl
   k_pushib 17
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 11
   k_ldr -2
   k_add
@@ -13005,7 +13005,7 @@ RL_7223:
   k_addli 3
   k_pushl
   k_pushib 26
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 11
   k_ldr -2
   k_add
@@ -13016,7 +13016,7 @@ RL_7223:
   k_deref
   k_pushl
   k_pushiw RD_937D
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldl -4
   k_inc
   k_stl -4
@@ -13045,7 +13045,7 @@ RF_7255:
   k_callx RF_6DE0, 4
   k_pushi 1
   k_pushiw RD_9381
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 0
   k_stl -6
   k_ldlarg 11
@@ -13077,7 +13077,7 @@ RL_727F:
   k_jumpf RL_7295
   k_pushi 1
   k_pushiw RD_9385
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 RL_7295:
   k_ldl -4
   k_inc
@@ -13098,7 +13098,7 @@ RL_72A5:
   k_addli 4
   k_pushl
   k_pushib 17
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 15
   k_ldr -2
   k_add
@@ -13115,7 +13115,7 @@ RL_72A5:
   k_addli 3
   k_pushl
   k_pushib 26
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 15
   k_ldr -2
   k_add
@@ -13126,7 +13126,7 @@ RL_72A5:
   k_deref
   k_pushl
   k_pushiw RD_9389
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldl -6
   k_inc
   k_stl -6
@@ -13151,7 +13151,7 @@ RF_72F1:
   k_func 2
   k_pushi 1
   k_pushiw RD_938D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 0
   k_stl -2
 RL_7300:
@@ -13172,7 +13172,7 @@ RL_7300:
   k_addli 3
   k_pushl
   k_pushib 26
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 15
   k_ldrarg 11
   k_add
@@ -13183,7 +13183,7 @@ RL_7300:
   k_deref
   k_pushl
   k_pushiw RD_9391
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
 RL_7328:
   k_ldl -2
   k_inc
@@ -13475,14 +13475,14 @@ RL_74C6:
   k_jumpf RL_7521
   k_pushi 1
   k_pushiw RD_9395
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -20
   k_inc
   k_shl1
   k_addli 4
   k_pushl
   k_pushib 17
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 15
   k_ldrn -95
   k_add
@@ -13500,7 +13500,7 @@ RL_74C6:
   k_addli 3
   k_pushl
   k_pushib 26
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 15
   k_ldrn -95
   k_add
@@ -13511,7 +13511,7 @@ RL_74C6:
   k_deref
   k_pushl
   k_pushiw RD_9399
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_leal -56
   k_pushl
   k_ldl -20
@@ -13533,7 +13533,7 @@ RL_7521:
 RL_7523:
   k_pushi 1
   k_pushiw RD_939D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusharg 17
   k_pusharg 15
   k_leal -57
@@ -13547,7 +13547,7 @@ RL_7523:
   k_dec
   k_pushl
   k_pushi 12
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldln -95
   k_shl1
   k_ldrn 19
@@ -13555,16 +13555,16 @@ RL_7523:
   k_deref
   k_pushl
   k_pushiw RD_93A1
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushi 1
   k_pushiw RD_93A5
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushib 25
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushn -93
   k_pushiw RD_93A9
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldli 1
   k_stl -6
   k_ldln -95
@@ -13584,7 +13584,7 @@ RL_7523:
   k_callx RF_666D, 4
   k_pushi 1
   k_pushiw RD_93AD
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_pushi 0
   k_callx RF_669A, 2
@@ -13842,7 +13842,7 @@ RL_76E9:
   k_dec
   k_pushl
   k_pushi 12
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldln -95
   k_shl1
   k_ldrn 19
@@ -13850,13 +13850,13 @@ RL_76E9:
   k_deref
   k_pushl
   k_pushiw RD_93C3
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushib 25
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushn -93
   k_pushiw RD_93CA
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldli 1
   k_stl -6
   k_pushi 1
@@ -13890,7 +13890,7 @@ RL_773F:
   k_callx RF_66BF, 2
   k_pushi 1
   k_pushiw RD_93D1
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_pushi 3
   k_callx RF_66BF, 2
@@ -14116,7 +14116,7 @@ RL_78BB:
   k_callx RF_66BF, 2
   k_pushi 1
   k_pushiw RD_93F6
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldli 1
   k_stl -16
@@ -14152,7 +14152,7 @@ RL_78E0:
   k_stl -14
   k_pushi 1
   k_pushiw RD_940B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -24
   k_ldri 3
   k_shl
@@ -14164,7 +14164,7 @@ RL_78E0:
   k_addli 4
   k_pushl
   k_pushib 17
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_leal -86
   k_pushl
   k_ldln -97
@@ -14189,7 +14189,7 @@ RL_78E0:
   k_addli 3
   k_pushl
   k_pushib 26
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_leal -86
   k_pushl
   k_ldln -97
@@ -14205,10 +14205,10 @@ RL_78E0:
   k_popstore
   k_pushl
   k_pushiw RD_940F
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushi 1
   k_pushiw RD_9413
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 11
   k_inc
   k_stlarg 11
@@ -14241,7 +14241,7 @@ RL_78E0:
   k_addli 4
   k_pushl
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushiw $2000
   k_pushi 1
   k_pushi 9
@@ -14269,7 +14269,7 @@ RL_78E0:
   k_addli 3
   k_pushl
   k_pushi 12
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 11
   k_shl1
   k_ldrn 19
@@ -14280,7 +14280,7 @@ RL_78E0:
   k_popstore
   k_pushl
   k_pushiw RD_9417
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldlarg 11
   k_ldri 7
   k_ult
@@ -14295,10 +14295,10 @@ RL_78E0:
   k_addli 3
   k_pushl
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw RD_941B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldln -28
   k_dec
   k_stln -28
@@ -14318,10 +14318,10 @@ RL_79F3:
   k_stln -93
   k_pushib 25
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushn -93
   k_pushiw RD_9429
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_jump RL_7A42
 RL_7A1D:
   k_ldl -16
@@ -14333,7 +14333,7 @@ RL_7A1D:
   k_callx RF_666D, 4
   k_pushi 1
   k_pushiw RD_9430
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_pushi 3
   k_callx RF_66BF, 2
@@ -14452,10 +14452,10 @@ RF_7B11:
   k_func 2
   k_pushi 2
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw RD_945D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 0
   k_stl -2
 RL_7B26:
@@ -14465,10 +14465,10 @@ RL_7B26:
   k_mul
   k_addli 12
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw RD_9463
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -2
   k_inc
   k_stl -2
@@ -14478,10 +14478,10 @@ RL_7B26:
   k_jumpt RL_7B26
   k_pushi 2
   k_pushib 17
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw RD_9467
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; sys: memset_long, tilemap_write, oam_hide_all | vars: g_fleets | calls 12
 RF_7B51:
@@ -14552,7 +14552,7 @@ RL_7BAE:
   k_callx RF_6DE0, 4
   k_pushi 1
   k_pushiw RD_946F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_6DFD
   k_stl -2
   k_ldl -2
@@ -14594,7 +14594,7 @@ RL_7C05:
   k_pushi 1
   k_pushiw RD_9491
 RL_7C09:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpt RL_7C15
   k_ldli 0
@@ -14606,7 +14606,7 @@ RL_7C15:
 RL_7C1A:
   k_pushi 1
   k_pushiw RD_949A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_7B11
   k_pusharg 11
   k_push -2

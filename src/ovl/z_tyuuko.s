@@ -51,7 +51,7 @@ Z_TYUUKO_F_D015:
   k_addli 5
   k_pushl
   k_push -2
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_push -6
   k_callx RF_40DE, 2
   k_return
@@ -317,7 +317,7 @@ Z_TYUUKO_F_D1DE:
   k_callx RF_2380, 8
   k_pushi 8
   k_pushi 11
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlbf 11
   k_addlib -5
   k_shl1
@@ -326,79 +326,79 @@ Z_TYUUKO_F_D1DE:
   k_deref
   k_pushl
   k_pushiw Z_TYUUKO_D_D778
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushi 14
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlbf 11
   k_pushl
   k_callx Z_TYUUKO_F_D1B5, 2
   k_pushl
   k_pushiw Z_TYUUKO_D_D77B
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushib 16
   k_pushi 14
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlbf 11
   k_pushl
   k_callx Z_TYUUKO_F_D159, 2
   k_pushl
   k_pushiw Z_TYUUKO_D_D785
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushi 12
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlbf 11
   k_pushl
   k_callx Z_TYUUKO_F_D1A0, 2
   k_pushl
   k_pushiw Z_TYUUKO_D_D794
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushi 12
   k_pushi 14
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlbf 11
   k_pushl
   k_callx Z_TYUUKO_F_D0F9, 2
   k_pushl
   k_pushiw Z_TYUUKO_D_D79E
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushi 14
   k_pushi 14
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlbf 11
   k_pushl
   k_callx Z_TYUUKO_F_D09D, 2
   k_pushl
   k_pushiw Z_TYUUKO_D_D7AE
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushi 10
   k_pushi 14
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlbf 11
   k_pushl
   k_callx Z_TYUUKO_F_D06E, 2
   k_pushl
   k_pushiw Z_TYUUKO_D_D7BE
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushib 16
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlbf 11
   k_pushl
   k_callx Z_TYUUKO_F_D1C9, 2
   k_pushl
   k_pushiw Z_TYUUKO_D_D7CE
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushib 18
   k_pushib 19
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw Z_TYUUKO_D_D7D8
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusha g_player_gold
   k_pushiw Z_TYUUKO_D_D7DE
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_return
 ; sys: memset_long, wait_frames | vars: g_ships, g_cargo, g_player_gold | calls 16
 Z_TYUUKO_F_D2C4:
@@ -656,13 +656,13 @@ Z_TYUUKO_L_D3AD:
 Z_TYUUKO_L_D45A:
   k_pushib 25
   k_pushi 6
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw Z_TYUUKO_D_D808
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_pushiw Z_TYUUKO_D_D81F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 Z_TYUUKO_L_D471:
   k_pushi 1
   k_pushn -19
@@ -671,10 +671,10 @@ Z_TYUUKO_L_D471:
   k_jumpf Z_TYUUKO_L_D471
   k_pushib 25
   k_pushi 6
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw Z_TYUUKO_D_D823
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf Z_TYUUKO_L_D49C
   k_pushib 30
@@ -706,7 +706,7 @@ Z_TYUUKO_F_D4B2:
   k_callx RF_609A, 2
   k_pushi 0
   k_pushiw Z_TYUUKO_D_D9B7
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlbf 11
   k_addli 5
   k_pushl
@@ -720,7 +720,7 @@ Z_TYUUKO_F_D4B2:
   k_deref
   k_pushl
   k_pushiw Z_TYUUKO_D_D9BB
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -728,7 +728,7 @@ Z_TYUUKO_F_D4B2:
   k_call RF_60B2
   k_pushi 1
   k_pushiw Z_TYUUKO_D_D9C4
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf Z_TYUUKO_L_D5C7
   k_ldlbf 11
@@ -818,7 +818,7 @@ Z_TYUUKO_F_D4B2:
   k_stln -7
   k_pushn -7
   k_pushiw Z_TYUUKO_D_D9D9
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldla g_player_gold
   k_stln -15
   k_call RF_3CFF
@@ -981,7 +981,7 @@ Z_TYUUKO_L_D6D5:
   k_call RF_60B2
   k_pushi 1
   k_pushiw Z_TYUUKO_D_DA9B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlbf -2
   k_inc
   k_pushl

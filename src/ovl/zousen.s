@@ -130,7 +130,7 @@ ZOUSEN_F_B0AA:
   k_addli 11
   k_pushl
   k_push -2
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlbf 13
   k_ldri 7
   k_mul
@@ -181,7 +181,7 @@ ZOUSEN_F_B136:
   k_func 0
   k_pushi 12
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 11
   k_callx RF_43F6, 2
   k_pushl
@@ -193,14 +193,14 @@ ZOUSEN_F_B136:
   k_derefb
   k_pushl
   k_pushiw ZOUSEN_D_C458
-  k_callx RF_3608, 6
+  k_callx text_printf, 6
   k_return
 ; calls 3
 ZOUSEN_F_B158:
   k_func 0
   k_pushi 14
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 11
   k_callx RF_4439, 2
   k_pushl
@@ -212,14 +212,14 @@ ZOUSEN_F_B158:
   k_derefb
   k_pushl
   k_pushiw ZOUSEN_D_C473
-  k_callx RF_3608, 6
+  k_callx text_printf, 6
   k_return
 ; calls 3
 ZOUSEN_F_B17A:
   k_func 0
   k_pushi 13
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 11
   k_callx RF_44AA, 2
   k_pushl
@@ -231,14 +231,14 @@ ZOUSEN_F_B17A:
   k_derefb
   k_pushl
   k_pushiw ZOUSEN_D_C48E
-  k_callx RF_3608, 6
+  k_callx text_printf, 6
   k_return
 ; calls 5
 ZOUSEN_F_B19C:
   k_func 0
   k_pushi 15
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 11
   k_ldri 7
   k_mul
@@ -257,14 +257,14 @@ ZOUSEN_F_B19C:
   k_callx RF_45A5, 2
   k_pushl
   k_pushiw ZOUSEN_D_C4A9
-  k_callx RF_3608, 6
+  k_callx text_printf, 6
   k_return
 ; calls 4
 ZOUSEN_F_B1CC:
   k_func 0
   k_pushib 18
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 11
   k_callx RF_4523, 2
   k_pushl
@@ -272,17 +272,17 @@ ZOUSEN_F_B1CC:
   k_callx RF_45E5, 2
   k_pushl
   k_pushiw ZOUSEN_D_C4C4
-  k_callx RF_3608, 6
+  k_callx text_printf, 6
   k_return
 ; calls 4
 ZOUSEN_F_B1EC:
   k_func 0
   k_pushib 16
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw ZOUSEN_D_C4DD
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 11
   k_ldri 7
   k_mul
@@ -291,7 +291,7 @@ ZOUSEN_F_B1EC:
   k_deref
   k_pushl
   k_pushiw ZOUSEN_D_C4F1
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldlarg 11
   k_ldri 7
   k_mul
@@ -306,7 +306,7 @@ ZOUSEN_F_B1EC:
   k_deref
   k_pushl
   k_pushiw ZOUSEN_D_C4F6
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_return
 ; vars: g_cargo, g_ships, g_player_name_ptr | calls 17
 ZOUSEN_F_B22A:
@@ -346,19 +346,19 @@ ZOUSEN_F_B22A:
   k_callx RF_2380, 8
   k_pushi 7
   k_pushi 15
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_push -2
   k_pushiw ZOUSEN_D_C4FA
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushi 9
   k_pushi 15
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw ZOUSEN_D_C503
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 10
   k_pushi 15
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 11
   k_ldrib 24
   k_mul
@@ -394,10 +394,10 @@ ZOUSEN_F_B22A:
   k_callx ZOUSEN_F_B1EC, 2
   k_pushib 17
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw ZOUSEN_D_C50E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -4
   k_addli 6
   k_derefb
@@ -414,10 +414,10 @@ ZOUSEN_F_B22A:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw ZOUSEN_D_C515
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushib 17
   k_pushib 22
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_addlib 17
   k_pushl
@@ -428,7 +428,7 @@ ZOUSEN_F_B22A:
   k_derefb
   k_pushl
   k_pushiw ZOUSEN_D_C518
-  k_callx RF_3608, 6
+  k_callx text_printf, 6
   k_pusharg 11
   k_callx ZOUSEN_F_B1CC, 2
   k_return
@@ -445,7 +445,7 @@ ZOUSEN_L_B317:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw ZOUSEN_D_C550
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 2
   k_pushi 5
   k_pushiw ZOUSEN_D_C520
@@ -503,7 +503,7 @@ ZOUSEN_L_B383:
   k_call RF_60B2
   k_pushi 1
   k_pushiw ZOUSEN_D_C5A9
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlbf -11
   k_pushl
   k_callx $968B, 2
@@ -530,7 +530,7 @@ ZOUSEN_L_B3BD:
   k_call RF_60B2
   k_pushi 1
   k_pushiw ZOUSEN_D_C5D2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_stl -14
   k_ldl -14
@@ -552,13 +552,13 @@ ZOUSEN_L_B3E9:
 ZOUSEN_L_B404:
   k_pushib 25
   k_pushi 6
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw ZOUSEN_D_C619
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_pushiw ZOUSEN_D_C630
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 ZOUSEN_L_B41B:
   k_pushi 1
   k_leal -10
@@ -575,10 +575,10 @@ ZOUSEN_L_B41B:
   k_jumpf ZOUSEN_L_B41B
   k_pushib 25
   k_pushi 6
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw ZOUSEN_D_C634
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf ZOUSEN_L_B454
   k_pushib 30
@@ -616,7 +616,7 @@ ZOUSEN_L_B47E:
   k_call RF_60B2
   k_pushi 1
   k_pushiw ZOUSEN_D_C660
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlbf -10
   k_pushl
   k_callx $968B, 2
@@ -666,7 +666,7 @@ ZOUSEN_L_B4EB:
   k_call RF_60B2
   k_pushi 1
   k_pushiw ZOUSEN_D_C691
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf ZOUSEN_L_B715
   k_jump ZOUSEN_L_B6F9
@@ -677,7 +677,7 @@ ZOUSEN_L_B4FF:
   k_call RF_60B2
   k_pushi 1
   k_pushiw ZOUSEN_D_C6A2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 2
   k_pushi 3
   k_pushiw ZOUSEN_D_C644
@@ -737,7 +737,7 @@ ZOUSEN_L_B56D:
   k_call RF_60B2
   k_pushi 0
   k_pushiw ZOUSEN_D_C6B5
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_push -2
   k_ldlbf -21
   k_inc
@@ -750,7 +750,7 @@ ZOUSEN_L_B56D:
   k_callx RF_40DE, 2
   k_push -2
   k_pushiw ZOUSEN_D_C6B7
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -758,10 +758,10 @@ ZOUSEN_L_B56D:
   k_call RF_60B2
   k_pushib 25
   k_pushi 12
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusha g_player_gold
   k_pushiw ZOUSEN_D_C6D3
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushi 1
   k_callx RF_609A, 2
   k_ldlbf -9
@@ -815,7 +815,7 @@ ZOUSEN_L_B616:
   k_pushl
   k_push -4
   k_pushiw ZOUSEN_D_C70B
-  k_callx RF_3619, 6
+  k_callx text_printf_mode1, 6
   k_ldl -4
   k_pushl
   k_ldl -24
@@ -833,7 +833,7 @@ ZOUSEN_L_B62A:
   k_call RF_60B2
   k_pushi 0
   k_pushiw ZOUSEN_D_C731
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlbf -21
   k_inc
   k_shl1
@@ -845,7 +845,7 @@ ZOUSEN_L_B62A:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw ZOUSEN_D_C733
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -24
   k_addli 3
   k_derefb
@@ -893,7 +893,7 @@ ZOUSEN_L_B69F:
   k_call RF_60B2
   k_pushi 0
   k_pushiw ZOUSEN_D_C76A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlbf -21
   k_inc
   k_shl1
@@ -905,7 +905,7 @@ ZOUSEN_L_B69F:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw ZOUSEN_D_C783
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 ZOUSEN_L_B6C5:
   k_ldl -24
   k_addli 3
@@ -975,7 +975,7 @@ ZOUSEN_L_B727:
   k_call RF_60B2
   k_pushi 1
   k_pushiw ZOUSEN_D_C7D0
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlbf -15
   k_pushl
   k_callx $968B, 2
@@ -1002,7 +1002,7 @@ ZOUSEN_L_B767:
   k_call RF_60B2
   k_pushi 1
   k_pushiw ZOUSEN_D_C7FF
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_stl -2
   k_ldl -2
@@ -1045,10 +1045,10 @@ ZOUSEN_L_B793:
   k_stl -18
   k_pushib 25
   k_pushi 12
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusha g_player_gold
   k_pushiw ZOUSEN_D_C82B
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushi 1
   k_callx RF_609A, 2
   k_leal -14
@@ -1077,7 +1077,7 @@ ZOUSEN_L_B803:
 ZOUSEN_L_B806:
   k_pushl
   k_pushiw ZOUSEN_D_C83B
-  k_callx RF_3619, 6
+  k_callx text_printf_mode1, 6
   k_call RF_3CFF
   k_stl -2
   k_ldl -2
@@ -1351,14 +1351,14 @@ ZOUSEN_L_B9AE:
   k_jumpf ZOUSEN_L_B9CC
   k_pushi 1
   k_pushiw ZOUSEN_D_C8DE
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 0
   k_stl -4
   k_jump ZOUSEN_L_B9D4
 ZOUSEN_L_B9CC:
   k_pushi 1
   k_pushiw ZOUSEN_D_C91D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 ZOUSEN_L_B9D4:
   k_leal -14
   k_pushl
@@ -1390,7 +1390,7 @@ ZOUSEN_L_BA03:
   k_call RF_60B2
   k_pushi 1
   k_pushiw ZOUSEN_D_C947
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_stl -2
   k_ldl -2
@@ -1427,7 +1427,7 @@ ZOUSEN_L_BA2F:
   k_call RF_60B2
   k_push -20
   k_pushiw ZOUSEN_D_C96E
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_call RF_3CFF
   k_jumpf ZOUSEN_L_BA9D
   k_ldl -20
@@ -1499,14 +1499,14 @@ ZOUSEN_L_BAD0:
   k_jumpf ZOUSEN_L_BB3F
   k_pushi 1
   k_pushiw ZOUSEN_D_C9D8
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlbf -18
   k_ldri 2
   k_eq
   k_jumpf ZOUSEN_L_BB0C
   k_pushi 1
   k_pushiw ZOUSEN_D_C9E6
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 ZOUSEN_L_BB0C:
   k_ldlbf -18
   k_ldri 7
@@ -1522,20 +1522,20 @@ ZOUSEN_L_BB0C:
   k_deref
   k_pushl
   k_pushiw ZOUSEN_D_C9E8
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_jump ZOUSEN_L_BB37
 ZOUSEN_L_BB2F:
   k_pushi 1
   k_pushiw ZOUSEN_D_C9EC
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 ZOUSEN_L_BB37:
   k_pushi 1
   k_pushiw ZOUSEN_D_C9F3
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 ZOUSEN_L_BB3F:
   k_pushi 1
   k_pushiw ZOUSEN_D_CA01
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 15
   k_pushi 10
   k_pushi 6
@@ -1565,15 +1565,15 @@ ZOUSEN_L_BB3F:
   k_stl -20
   k_pushib 25
   k_pushi 12
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusha g_player_gold
   k_pushiw ZOUSEN_D_CA17
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushi 1
   k_callx RF_609A, 2
   k_push -20
   k_pushiw ZOUSEN_D_CA27
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_call RF_3CFF
   k_jumpf ZOUSEN_L_BAD0
   k_ldla g_player_gold
@@ -1634,7 +1634,7 @@ ZOUSEN_L_BC03:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw ZOUSEN_D_CAB2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 2
   k_pushi 4
   k_pushiw ZOUSEN_D_CA80
@@ -1789,7 +1789,7 @@ ZOUSEN_L_BD1B:
 ZOUSEN_L_BD1E:
   k_pushl
   k_pushiw ZOUSEN_D_CADB
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldli 0
   k_return
 ZOUSEN_L_BD28:
@@ -1841,7 +1841,7 @@ ZOUSEN_L_BD78:
   k_push -2
   k_pusha g_player_gold
   k_pushiw ZOUSEN_D_CB86
-  k_callx RF_3619, 6
+  k_callx text_printf_mode1, 6
   k_push -2
   k_pushi 1
   k_pushiw ZOUSEN_D_CBB2
@@ -1914,7 +1914,7 @@ ZOUSEN_L_BDFC:
   k_pushi 1
   k_pushiw ZOUSEN_D_CBF5
 ZOUSEN_L_BE08:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_callx RF_3DDF, 2
   k_ldlba g_port
@@ -2185,7 +2185,7 @@ ZOUSEN_L_BF78:
   k_call RF_60B2
   k_push -2
   k_pushiw ZOUSEN_D_CC27
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_call RF_3CFF
   k_jumpf ZOUSEN_L_BFB3
   k_ldla g_player_gold
@@ -2318,7 +2318,7 @@ ZOUSEN_L_C051:
   k_call RF_60B2
   k_pushi 1
   k_pushiw ZOUSEN_D_CCA2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlbf -8
   k_pushl
   k_callx $968B, 2
@@ -2395,7 +2395,7 @@ ZOUSEN_L_C0F4:
   k_call RF_60B2
   k_pushi 1
   k_pushiw ZOUSEN_D_CCE3
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_push -20
   k_callx $968B, 2
   k_stlbf -2
@@ -2485,7 +2485,7 @@ ZOUSEN_L_C169:
   k_call RF_60B2
   k_pushi 1
   k_pushiw ZOUSEN_D_CD4F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf ZOUSEN_L_C2E2
 ZOUSEN_L_C1B2:
@@ -2588,12 +2588,12 @@ ZOUSEN_L_C1B2:
   k_call RF_60B2
   k_pushi 1
   k_pushiw ZOUSEN_D_CD81
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call RF_60B2
   k_push -12
   k_pushiw ZOUSEN_D_CDA4
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_call RF_3CFF
   k_jumpf ZOUSEN_L_C269
   k_ldli 1
@@ -2616,7 +2616,7 @@ ZOUSEN_L_C269:
   k_callx RF_609A, 2
   k_push -12
   k_pushiw ZOUSEN_D_CDC1
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_call RF_3CFF
 ZOUSEN_L_C28F:
   k_stl -18
@@ -2760,7 +2760,7 @@ ZOUSEN_L_C395:
   k_call RF_60B2
   k_pushi 1
   k_pushiw ZOUSEN_D_CEC1
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 2
   k_pushi 2
   k_pushiw ZOUSEN_D_CE46
@@ -2826,7 +2826,7 @@ ZOUSEN_L_C3FE:
   k_call RF_60B2
   k_pushi 0
   k_pushiw ZOUSEN_D_CED5
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldln -25
   k_addli 6
   k_derefb
@@ -2838,7 +2838,7 @@ ZOUSEN_L_C3FE:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw ZOUSEN_D_CEF1
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -2
   k_ldrib 24
   k_mul

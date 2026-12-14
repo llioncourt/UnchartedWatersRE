@@ -87,13 +87,13 @@ KOUEKI_F_B065:
   k_func 0
   k_pushi 1
   k_pushiw KOUEKI_D_C57A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 11
   k_shl1
   k_addli 7
   k_pushl
   k_pushib 18
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 13
   k_callx RF_40A5, 2
   k_addlib 18
@@ -104,13 +104,13 @@ KOUEKI_F_B065:
   k_callx RF_4565, 2
   k_pushl
   k_pushiw KOUEKI_D_C57E
-  k_callx RF_3619, 6
+  k_callx text_printf_mode1, 6
   k_pushib 17
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusha g_player_gold
   k_pushiw KOUEKI_D_C586
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_return
 ; calls 7
 KOUEKI_F_B0A8:
@@ -143,10 +143,10 @@ KOUEKI_L_B0CF:
   k_callx $960C, 12
   k_pushi 4
   k_pushi 7
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw KOUEKI_D_C596
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 0
   k_jump KOUEKI_L_B12D
 KOUEKI_L_B0EE:
@@ -183,7 +183,7 @@ KOUEKI_L_B0EE:
   k_addli 8
   k_pushl
   k_pushi 7
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_leal -10
   k_pushl
   k_ldl -12
@@ -279,13 +279,13 @@ KOUEKI_L_B170:
 KOUEKI_L_B1B6:
   k_pushi 1
   k_pushiw KOUEKI_D_C696
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -6
   k_shl1
   k_addli 7
   k_pushl
   k_pushi 7
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -8
   k_derefb
   k_shl1
@@ -374,27 +374,27 @@ KOUEKI_L_B223:
   k_deref
   k_pushl
   k_pushiw KOUEKI_D_C69A
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldl -6
   k_shl1
   k_addli 7
   k_pushl
   k_pushib 18
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldln -15
   k_deref
   k_pushl
   k_pushiw KOUEKI_D_C69D
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldl -6
   k_shl1
   k_addli 7
   k_pushl
   k_pushib 22
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushn -13
   k_pushiw KOUEKI_D_C6A1
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldl -6
   k_inc
   k_stl -6
@@ -450,13 +450,13 @@ KOUEKI_L_B2C9:
   k_callx RF_604A, 12
   k_pushi 1
   k_pushiw KOUEKI_D_C6F3
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 4
   k_pushi 7
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw KOUEKI_D_C6F7
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushiw $20F9
   k_pushi 1
   k_pushib 20
@@ -466,17 +466,17 @@ KOUEKI_L_B2C9:
   k_callx $960C, 12
   k_pushib 17
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusha g_player_gold
   k_pushiw KOUEKI_D_C70B
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldli 1
   k_stln -47
 KOUEKI_L_B310:
   k_call RF_60B2
   k_pushi 1
   k_pushiw KOUEKI_D_C71B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldln -47
   k_jumpf KOUEKI_L_B336
   k_leal -19
@@ -584,7 +584,7 @@ KOUEKI_L_B3B5:
   k_deref
   k_pushl
   k_pushiw KOUEKI_D_C730
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushn -41
   k_pushi 1
   k_pushiw KOUEKI_D_C74A
@@ -639,13 +639,13 @@ KOUEKI_L_B3B5:
 KOUEKI_L_B421:
   k_pushi 1
   k_pushiw KOUEKI_D_C74B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushib 17
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusha g_player_gold
   k_pushiw KOUEKI_D_C74F
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_leal -29
   k_pushl
   k_ldl -4
@@ -801,7 +801,7 @@ KOUEKI_L_B543:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw KOUEKI_D_C7D6
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldln -29
   k_jumpf KOUEKI_L_B56D
   k_pushn -31
@@ -1227,42 +1227,42 @@ KOUEKI_F_B7BC:
   k_func 4
   k_pushi 1
   k_pushiw KOUEKI_D_C7F6
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushib 16
   k_pushib 22
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw KOUEKI_D_C7FA
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushib 17
   k_pushib 22
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusha g_player_gold
   k_pushiw KOUEKI_D_C800
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushi 8
   k_pushib 22
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw KOUEKI_D_C804
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 9
   k_pushib 22
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 17
   k_callx KOUEKI_F_B5FA, 2
   k_pushl
   k_pushiw KOUEKI_D_C80D
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushi 12
   k_pushib 22
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw KOUEKI_D_C817
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 13
   k_pushib 22
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 17
   k_callx KOUEKI_F_B038, 2
   k_pushl
@@ -1283,7 +1283,7 @@ KOUEKI_F_B7BC:
   k_sub
   k_pushl
   k_pushiw KOUEKI_D_C81D
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldln 19
   k_ldri 6
   k_mul
@@ -1294,7 +1294,7 @@ KOUEKI_L_B851:
   k_addli 8
   k_pushl
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 17
   k_callx KOUEKI_F_B5FA, 2
   k_ldri 5
@@ -1338,7 +1338,7 @@ KOUEKI_L_B87B:
   k_addli 7
   k_pushl
   k_pushi 13
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldln 19
   k_ldri 6
   k_mul
@@ -1352,13 +1352,13 @@ KOUEKI_L_B87B:
   k_callx KOUEKI_F_B760, 4
   k_pushl
   k_pushiw KOUEKI_D_C826
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldl -2
   k_shl1
   k_addli 7
   k_pushl
   k_pushib 17
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldln 19
   k_ldri 6
   k_mul
@@ -1370,7 +1370,7 @@ KOUEKI_L_B87B:
   k_deref
   k_pushl
   k_pushiw KOUEKI_D_C82A
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldl -2
   k_inc
 KOUEKI_L_B8D2:
@@ -1732,7 +1732,7 @@ KOUEKI_L_BAE4:
   k_stl -10
   k_pushi 0
   k_pushiw KOUEKI_D_C84D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 13
   k_ldrarg 11
   k_add
@@ -1746,13 +1746,13 @@ KOUEKI_L_BAE4:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw KOUEKI_D_C84F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushib 23
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_push -10
   k_pushiw KOUEKI_D_C85D
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldla g_player_gold
   k_stl -6
   k_call RF_3CFF
@@ -1872,7 +1872,7 @@ KOUEKI_L_BBBA:
   k_call RF_60B2
   k_pushi 0
   k_pushiw KOUEKI_D_C904
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 13
   k_ldrarg 11
   k_add
@@ -1886,10 +1886,10 @@ KOUEKI_L_BBBA:
   k_callx RF_40DE, 2
   k_pushib 23
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw KOUEKI_D_C90F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_push -4
   k_pushi 1
@@ -2130,10 +2130,10 @@ KOUEKI_L_BD7E:
   k_callx $960C, 12
   k_pushi 4
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw KOUEKI_D_C95C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 1
   k_stln -40
 KOUEKI_L_BDB8:
@@ -2156,7 +2156,7 @@ KOUEKI_L_BDCD:
   k_call RF_60B2
   k_pushi 1
   k_pushiw KOUEKI_D_C972
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_push -16
   k_pusharg 11
   k_leal -36
@@ -2340,7 +2340,7 @@ KOUEKI_L_BF16:
   k_call RF_60B2
   k_pushi 1
   k_pushiw KOUEKI_D_C9E8
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -24
   k_jumpt KOUEKI_L_BF4E
   k_call $9675
@@ -2532,16 +2532,16 @@ KOUEKI_F_C002:
   k_callx RF_4F65, 12
   k_pushi 4
   k_pushi 6
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw KOUEKI_D_CA58
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 5
   k_pushi 6
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw KOUEKI_D_CA6D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushiw $20F9
   k_pushi 1
   k_pushib 20
@@ -2564,13 +2564,13 @@ KOUEKI_L_C0A0:
 KOUEKI_L_C0A4:
   k_pushi 1
   k_pushiw KOUEKI_D_CA82
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -12
   k_shl1
   k_addli 8
   k_pushl
   k_pushi 6
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 11
   k_ldriw KOUEKI_D_CA15
   k_add
@@ -2599,7 +2599,7 @@ KOUEKI_L_C0A4:
   k_addli 7
   k_pushl
   k_pushib 16
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -8
   k_ldr -14
   k_add
@@ -2634,7 +2634,7 @@ KOUEKI_L_C0A4:
   k_pushl
   k_pushiw KOUEKI_D_CA86
 KOUEKI_L_C124:
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_jump KOUEKI_L_C177
 KOUEKI_L_C12B:
   k_ldl -16
@@ -2677,14 +2677,14 @@ KOUEKI_L_C16F:
   k_pushi 1
   k_pushiw KOUEKI_D_CA93
 KOUEKI_L_C173:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 KOUEKI_L_C177:
   k_ldl -12
   k_shl1
   k_addli 7
   k_pushl
   k_pushib 22
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -24
   k_long $25
   k_long $14
@@ -2738,7 +2738,7 @@ KOUEKI_L_C177:
 KOUEKI_L_C1DB:
   k_pushn -26
   k_pushiw KOUEKI_D_CA98
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldl -12
   k_inc
 KOUEKI_L_C1E6:
@@ -2754,7 +2754,7 @@ KOUEKI_L_C1E6:
   k_jumpt KOUEKI_L_C0A4
   k_pushib 17
   k_pushi 12
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 11
   k_shl1
   k_ldriw KOUEKI_D_CA09
@@ -2762,13 +2762,13 @@ KOUEKI_L_C1E6:
   k_deref
   k_pushl
   k_pushiw KOUEKI_D_CA9C
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldlarg 11
   k_ldri 5
   k_ult
   k_jumpf KOUEKI_L_C217
   k_pushiw KOUEKI_D_CA9F
-  k_callx RF_3619, 2
+  k_callx text_printf_mode1, 2
 KOUEKI_L_C217:
   k_return
 ; calls 3
@@ -2798,7 +2798,7 @@ KOUEKI_L_C229:
   k_ldr -4
   k_add
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_ldl -2
   k_shl1
@@ -2806,7 +2806,7 @@ KOUEKI_L_C229:
   k_add
   k_deref
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -2
   k_inc
 KOUEKI_L_C24D:
@@ -2856,7 +2856,7 @@ KOUEKI_L_C281:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw KOUEKI_D_CAD8
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 KOUEKI_L_C298:
   k_push -6
   k_pushi 2
@@ -3016,7 +3016,7 @@ KOUEKI_L_C397:
 KOUEKI_L_C39A:
   k_pushl
   k_pushiw KOUEKI_D_CAF6
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldli 0
   k_return
 KOUEKI_L_C3A4:
@@ -3151,7 +3151,7 @@ KOUEKI_L_C484:
   k_pushi 1
   k_pushiw KOUEKI_D_CBF4
 KOUEKI_L_C48F:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_callx RF_3DDF, 2
   k_ldlba g_port
@@ -3262,7 +3262,7 @@ KOUEKI_L_C532:
   k_call RF_60B2
   k_pushi 1
   k_pushiw KOUEKI_D_CC34
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 2
   k_pushi 4
   k_pushiw KOUEKI_D_CC08

@@ -189,6 +189,13 @@ Gerado de `tools_snes/names.py`. O que não tem nome aqui mantém o rótulo de e
 | root | $2265 | `sound_play_gated` |
 | root | $2281 | `sound_stop_gated` |
 | root | $22A8 | `face_block_load` |
+| root | $2F8F | `text_locate` |
+| root | $2FAC | `text_row_set` |
+| root | $2FB9 | `text_print` |
+| root | $33DB | `parse_decimal` |
+| root | $3453 | `text_vprintf` |
+| root | $3608 | `text_printf` |
+| root | $3619 | `text_printf_mode1` |
 | root | $3654 | `delay_frames` |
 | root | $3F31 | `rng_seed` |
 | root | $3F4F | `map_rom_read` |

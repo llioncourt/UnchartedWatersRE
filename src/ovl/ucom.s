@@ -149,7 +149,7 @@ UCOM_F_96C6:
   k_jumpf UCOM_L_9716
   k_pushi 1
   k_pushiw UCOM_D_C006
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_49B5
   k_stl -2
   k_ldlba g_fleets+8
@@ -174,7 +174,7 @@ UCOM_F_96C6:
   k_deref
   k_pushl
   k_pushiw UCOM_D_C01E
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
 UCOM_L_9714:
   k_ldl -2
   k_return
@@ -585,7 +585,7 @@ UCOM_L_995F:
 UCOM_L_996C:
   k_pushi 0
   k_pushiw UCOM_D_C0B0
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldln -19
   k_derefb
   k_jumpf UCOM_L_9990
@@ -605,10 +605,10 @@ UCOM_L_9990:
   k_pushi 0
   k_pushiw UCOM_D_C0B5
 UCOM_L_9994:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_pushiw UCOM_D_C0C1
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -6
   k_pushl
   k_ldln -23
@@ -773,7 +773,7 @@ UCOM_L_9A89:
 UCOM_L_9A9E:
   k_pushi 0
   k_pushiw UCOM_D_C0F6
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldln -74
   k_ldrib 19
   k_mul
@@ -783,7 +783,7 @@ UCOM_L_9A9E:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw UCOM_D_C107
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf UCOM_L_9B50
   k_call UCOM_F_9874
@@ -1173,7 +1173,7 @@ UCOM_F_9D00:
   k_call RF_5C91
   k_pushi 1
   k_pushiw UCOM_D_C109
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_leal -2
   k_pushl
   k_leal -1
@@ -1185,7 +1185,7 @@ UCOM_F_9D00:
   k_call RF_5C3E
   k_pushi 1
   k_pushiw UCOM_D_C120
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf UCOM_L_9DB3
   k_pushi 0
@@ -1599,7 +1599,7 @@ UCOM_L_9F74:
   k_jumpf UCOM_L_9FA5
   k_pusharg 11
   k_pushiw UCOM_D_C169
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pusharg 11
   k_pushiw UCOM_D_C185
   k_callx RF_3C7B, 4
@@ -1772,7 +1772,7 @@ UCOM_L_A06D:
   k_deref
   k_pushl
   k_pushiw UCOM_D_C1D6
-  k_callx RF_3619, 10
+  k_callx text_printf_mode1, 10
   k_call RF_472D
   k_ldli 1
   k_return
@@ -1856,7 +1856,7 @@ UCOM_F_A0C4:
   k_ldln -19
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 11
   k_dec
   k_ldri 5
@@ -1869,7 +1869,7 @@ UCOM_F_A0C4:
   k_deref
   k_pushl
   k_pushiw UCOM_D_C2B9
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldln -13
   k_inc
   k_stln -13
@@ -1877,7 +1877,7 @@ UCOM_F_A0C4:
   k_ldln -19
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 11
   k_dec
   k_ldri 5
@@ -1890,7 +1890,7 @@ UCOM_F_A0C4:
   k_deref
   k_pushl
   k_pushiw UCOM_D_C2C2
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldln -13
   k_inc
   k_stln -13
@@ -1898,12 +1898,12 @@ UCOM_F_A0C4:
   k_ldln -19
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 11
   k_callx RF_2AE0, 2
   k_pushl
   k_pushiw UCOM_D_C2C5
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldli 2
   k_swap
   k_ldln -13
@@ -1913,7 +1913,7 @@ UCOM_F_A0C4:
   k_ldln -19
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldln -27
   k_addli 8
   k_derefb
@@ -1925,7 +1925,7 @@ UCOM_F_A0C4:
   k_deref
   k_pushl
   k_pushiw UCOM_D_C2CF
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldli 2
   k_swap
   k_ldln -13
@@ -1935,10 +1935,10 @@ UCOM_F_A0C4:
   k_ldln -19
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw UCOM_D_C2DA
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_leal -9
   k_stl -2
   k_ldrn -15
@@ -1967,7 +1967,7 @@ UCOM_L_A1BD:
   k_ldln -19
   k_addli 2
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushn -11
   k_callx RF_40DE, 2
   k_ldli 2
@@ -2025,7 +2025,7 @@ UCOM_L_A217:
   k_jumpf UCOM_L_A27D
   k_pushi 0
   k_pushiw UCOM_D_C2E0
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 11
   k_addlib 20
   k_ldri 7
@@ -2037,7 +2037,7 @@ UCOM_L_A217:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw UCOM_D_C2EF
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 1
   k_swap
   k_ldla $F18A
@@ -2051,7 +2051,7 @@ UCOM_L_A217:
   k_call RF_5C3E
   k_pushi 1
   k_pushiw UCOM_D_C2FA
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump UCOM_L_A291
 UCOM_L_A27D:
   k_ldln -27
@@ -2065,7 +2065,7 @@ UCOM_L_A27D:
   k_deref
   k_pushl
   k_pushiw UCOM_D_C315
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
 UCOM_L_A291:
   k_call RF_472D
 UCOM_L_A294:
@@ -2479,7 +2479,7 @@ UCOM_L_A534:
   k_callptr
   k_pushi 0
   k_pushiw UCOM_D_C35D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -2
   k_dec
   k_ldrib 19
@@ -2490,7 +2490,7 @@ UCOM_L_A534:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw UCOM_D_C37B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 UCOM_L_A55B:
   k_ldli 1
   k_stl -8
@@ -2814,7 +2814,7 @@ UCOM_L_A724:
   k_call RF_5C3E
   k_pushi 0
   k_pushiw UCOM_D_C39F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldln -29
   k_shl1
   k_ldriw $1B49
@@ -2843,10 +2843,10 @@ UCOM_L_A78C:
   k_pushi 0
   k_pushiw UCOM_D_C3A6
 UCOM_L_A790:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_pushiw UCOM_D_C3AA
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldln -31
   k_ldrib 19
   k_mul
@@ -2870,7 +2870,7 @@ UCOM_L_A7B9:
   k_call RF_5C3E
   k_pushi 0
   k_pushiw UCOM_D_C3D6
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldln -31
   k_ldrib 19
   k_mul
@@ -2880,7 +2880,7 @@ UCOM_L_A7B9:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw UCOM_D_C3E0
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushiw UCOM_D_C3FD
   k_jump UCOM_L_A7F4
 UCOM_L_A7EE:
@@ -2927,7 +2927,7 @@ UCOM_F_A818:
   k_call RF_5C3E
   k_pushi 0
   k_pushiw UCOM_D_C411
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushiw UCOM_D_C44B
   k_callx RF_4B44, 2
   k_jump UCOM_L_A847
@@ -3345,7 +3345,7 @@ UCOM_L_AA89:
   k_stln -43
   k_pushi 1
   k_pushiw UCOM_D_C543
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldln -43
   k_ldri 3
   k_eq
@@ -3369,7 +3369,7 @@ UCOM_L_AB30:
   k_deref
   k_pushl
 UCOM_L_AB43:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf UCOM_L_AB61
   k_ldln -31
@@ -3483,7 +3483,7 @@ UCOM_L_ABF4:
   k_ldlarg 11
   k_addli 2
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -4
   k_shl1
   k_ldrarg 17
@@ -3512,7 +3512,7 @@ UCOM_L_AC17:
   k_ldlarg 11
   k_addli 14
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -4
   k_shl1
   k_ldrarg 17
@@ -3614,7 +3614,7 @@ UCOM_L_ACA8:
 UCOM_L_ACBA:
   k_pushi 1
   k_pushiw UCOM_D_C57D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_leal -22
   k_pushl
   k_push -24
@@ -3666,7 +3666,7 @@ UCOM_L_AD05:
   k_ldlarg 11
   k_addli 2
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_shl1
   k_ldrarg 17
@@ -3881,7 +3881,7 @@ UCOM_L_AE6B:
   k_call RF_5C91
   k_pushi 1
   k_pushiw UCOM_D_C59C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_leal -12
   k_pushl
   k_pushn -27
@@ -4038,7 +4038,7 @@ UCOM_L_AF70:
   k_ldlarg 11
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -12
   k_ldr -2
   k_add
@@ -4055,7 +4055,7 @@ UCOM_L_AF70:
   k_ldlarg 11
   k_addli 10
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -2
   k_shl1
   k_ldr -12
@@ -4064,7 +4064,7 @@ UCOM_L_AF70:
   k_deref
   k_pushl
   k_pushiw UCOM_D_C5BE
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldli 2
   k_swap
   k_ldl -6
@@ -4085,7 +4085,7 @@ UCOM_L_AFB1:
   k_call RF_5C91
   k_pushi 0
   k_pushiw UCOM_D_C5C2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusharg 15
   k_callx RF_40A5, 2
   k_pushl
@@ -4234,16 +4234,16 @@ UCOM_L_B09A:
   k_stl -8
   k_pushi 1
   k_pushiw UCOM_D_C5F7
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -8
   k_jumpf UCOM_L_B0B3
   k_pushi 1
   k_pushiw UCOM_D_C60D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 UCOM_L_B0B3:
   k_pushi 1
   k_pushiw UCOM_D_C615
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call UCOM_F_B065
   k_stl -14
   k_call UCOM_F_B052
@@ -4307,7 +4307,7 @@ UCOM_L_B0F7:
   k_add
   k_pushl
   k_push -14
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_leal -50
   k_pushl
   k_ldl -4
@@ -4708,7 +4708,7 @@ UCOM_F_B374:
   k_callx syscall, 14  ; sys 5 tilemap_write
   k_pushib 27
   k_pushi 2
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_return
 ; vars: g_princess | calls 1
 UCOM_F_B38E:
@@ -5046,10 +5046,10 @@ UCOM_L_B557:
   k_stl -10
   k_push -12
   k_push -10
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw UCOM_D_C6F2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba $E99A
   k_stl -2
   k_ldlba $E99B
@@ -5072,31 +5072,31 @@ UCOM_L_B557:
   k_ldl -10
   k_addli 2
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_push -2
   k_pushiw UCOM_D_C700
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldl -12
   k_addli 6
   k_pushl
   k_ldl -10
   k_addli 2
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_push -4
   k_pushiw UCOM_D_C706
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_call RF_5C91
   k_pushi 1
   k_pushiw UCOM_D_C70C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -12
   k_addli 2
   k_pushl
   k_ldl -10
   k_addli 6
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushib 99
   k_pushi 1
@@ -5112,10 +5112,10 @@ UCOM_L_B557:
   k_ldl -10
   k_addli 6
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_push -2
   k_pushiw UCOM_D_C736
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_jump UCOM_L_B5FB
 UCOM_L_B5F5:
   k_ldl -6
@@ -5129,7 +5129,7 @@ UCOM_L_B5FB:
   k_ldl -10
   k_addli 6
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushib 99
   k_pushi 1
@@ -5145,10 +5145,10 @@ UCOM_L_B5FB:
   k_ldl -10
   k_addli 6
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_push -4
   k_pushiw UCOM_D_C73A
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_jump UCOM_L_B630
 UCOM_L_B62A:
   k_ldl -6
@@ -5356,14 +5356,14 @@ UCOM_F_B73F:
   k_stl -2
   k_pushi 13
   k_push -2
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -12
   k_deref
   k_pushl
   k_callx RF_40DE, 2
   k_pushi 15
   k_push -2
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 11
   k_dec
   k_shl1
@@ -5372,7 +5372,7 @@ UCOM_F_B73F:
   k_derefb
   k_pushl
   k_pushiw UCOM_D_C753
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldla g_player_gold
   k_stl -4
   k_ldl -4
@@ -5388,7 +5388,7 @@ UCOM_L_B79D:
   k_call RF_5C3E
   k_push -4
   k_pushiw UCOM_D_C75F
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushi 1
   k_push -8
   k_pushi 1
@@ -5409,7 +5409,7 @@ UCOM_L_B79D:
   k_callx UCOM_F_B651, 4
   k_pushi 15
   k_push -2
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 11
   k_dec
   k_shl1
@@ -5418,7 +5418,7 @@ UCOM_L_B79D:
   k_derefb
   k_pushl
   k_pushiw UCOM_D_C778
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldli 1
   k_stl -10
 UCOM_L_B7E2:
@@ -5496,27 +5496,27 @@ UCOM_F_B843:
   k_ldlarg 11
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw UCOM_D_C7BD
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 13
   k_addlib 17
   k_pushl
   k_ldlarg 11
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw UCOM_D_C7C5
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 13
   k_addlib 18
   k_pushl
   k_ldlarg 11
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw UCOM_D_C7CD
   k_jump UCOM_L_B8C9
@@ -5527,31 +5527,31 @@ UCOM_L_B894:
   k_ldlarg 11
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw UCOM_D_C7D5
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 13
   k_addlib 17
   k_pushl
   k_ldlarg 11
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw UCOM_D_C7DD
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 13
   k_addlib 18
   k_pushl
   k_ldlarg 11
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw UCOM_D_C7E5
 UCOM_L_B8C9:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 UCOM_L_B8CD:
   k_ldl -10
   k_ldri 10
@@ -5766,13 +5766,13 @@ UCOM_L_BA05:
   k_inc
   k_pushl
   k_pusharg 11
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 17
   k_derefb
   k_jumpt UCOM_L_BA1A
   k_pushi 1
   k_pushiw UCOM_D_C7ED
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 UCOM_L_BA1A:
   k_ldlarg 17
   k_derefb
@@ -5788,7 +5788,7 @@ UCOM_L_BA1A:
   k_jumpt UCOM_L_BA35
   k_pushi 1
   k_pushiw UCOM_D_C7F1
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 UCOM_L_BA35:
   k_ldlarg 11
   k_addli 6
@@ -5832,7 +5832,7 @@ UCOM_F_BA6A:
   k_func 0
   k_pushi 1
   k_pusharg 11
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; calls 3
 UCOM_F_BA76:
@@ -5858,7 +5858,7 @@ UCOM_L_BA82:
   k_stl -4
   k_pusharg 13
   k_pusharg 11
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_push -4
   k_callx UCOM_F_BA6A, 2
   k_ldli 2
@@ -5892,16 +5892,16 @@ UCOM_F_BAAE:
   k_callx RF_4F65, 12
   k_push -12
   k_pushi 9
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw UCOM_D_C7F5
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_push -12
   k_pushib 18
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw UCOM_D_C7FA
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushiw $20F9
   k_pushi 1
   k_pushib 21
@@ -5916,42 +5916,42 @@ UCOM_F_BAAE:
   k_addli 12
   k_pushl
   k_pushib 18
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw UCOM_D_C804
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -12
   k_addli 13
   k_pushl
   k_pushi 11
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw UCOM_D_C80C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -12
   k_addlib 20
   k_pushl
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw UCOM_D_C811
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -12
   k_addlib 21
   k_pushl
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw UCOM_D_C81B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -12
   k_addlib 22
   k_pushl
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw UCOM_D_C824
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusharg 13
   k_pusharg 11
   k_ldl -12
@@ -6351,7 +6351,7 @@ UCOM_L_BDC1:
   k_call RF_5C91
   k_pushi 1
   k_pushiw UCOM_D_C85E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_callx RF_4190, 2
   k_stln -15
@@ -6362,7 +6362,7 @@ UCOM_L_BDC1:
   k_callx UCOM_F_BA6A, 2
   k_pushi 1
   k_pushiw UCOM_D_C873
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_5FDB
   k_ldln -11
   k_return
@@ -6472,7 +6472,7 @@ UCOM_L_BEAF:
   k_jumpt UCOM_L_BE8E
   k_pushi 1
   k_pushiw UCOM_D_C89B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_leal -10
   k_pushl
   k_pushn -30
@@ -6498,7 +6498,7 @@ UCOM_L_BEAF:
   k_deref
   k_pushl
   k_pushiw UCOM_D_C8B4
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_call RF_3CFF
   k_stln -34
   k_ldln -34

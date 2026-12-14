@@ -60,10 +60,10 @@ UMINATO2_F_B042:
   k_callx RF_4F65, 12
   k_pushi 7
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw UMINATO2_D_B8D2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call UMINATO2_F_B030
   k_pushi 1
   k_pushi 7
@@ -140,7 +140,7 @@ UMINATO2_L_B0D0:
   k_addli 10
   k_pushl
   k_pushi 7
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_leal -15
   k_pushl
   k_ldln -21
@@ -155,7 +155,7 @@ UMINATO2_L_B0D0:
   k_addli 9
   k_pushl
   k_pushi 14
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldln -41
   k_addlib 18
   k_deref
@@ -170,13 +170,13 @@ UMINATO2_L_B0D0:
   k_sdiv
   k_pushl
   k_pushiw UMINATO2_D_B8CE
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldln -21
   k_shl1
   k_addli 9
   k_pushl
   k_pushib 18
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldln -41
   k_addlib 16
   k_deref
@@ -191,13 +191,13 @@ UMINATO2_L_B0D0:
   k_sdiv
   k_pushl
   k_pushiw UMINATO2_D_B8CE
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldln -21
   k_shl1
   k_addli 9
   k_pushl
   k_pushib 22
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_leal -5
   k_pushl
   k_ldln -21
@@ -228,7 +228,7 @@ UMINATO2_L_B17D:
   k_pushn -27
   k_pushiw UMINATO2_D_B8CE
 UMINATO2_L_B182:
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldln -21
   k_inc
 UMINATO2_L_B189:
@@ -289,7 +289,7 @@ UMINATO2_F_B1C8:
   k_jumpt UMINATO2_L_B1FB
   k_pushi 1
   k_pushiw UMINATO2_D_B8E2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump UMINATO2_L_B229
 UMINATO2_L_B1FB:
   k_ldl -2
@@ -315,7 +315,7 @@ UMINATO2_L_B220:
   k_pushl
   k_push -2
   k_pushiw UMINATO2_D_B95F
-  k_callx RF_3619, 6
+  k_callx text_printf_mode1, 6
 UMINATO2_L_B229:
   k_call RF_3CFF
   k_jumpf UMINATO2_L_B244
@@ -450,7 +450,7 @@ UMINATO2_L_B31F:
   k_call RF_60B2
   k_pusharg 15
   k_pushiw UMINATO2_D_B9DA
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushi 1
   k_push -2
   k_pushi 0
@@ -474,7 +474,7 @@ UMINATO2_L_B342:
   k_stl -6
   k_push -6
   k_pushiw UMINATO2_D_B9FB
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_call RF_3CFF
   k_jumpt UMINATO2_L_B35A
   k_ldli 0
@@ -497,18 +497,18 @@ UMINATO2_L_B35A:
   k_stla g_player_gold
   k_pushi 1
   k_pushiw UMINATO2_D_BA2A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 12
   k_pushib 22
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushiw UMINATO2_D_BA2E
-  k_callx RF_3619, 2
+  k_callx text_printf_mode1, 2
   k_pushi 14
   k_pushib 25
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusha g_player_gold
   k_pushiw UMINATO2_D_BA34
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldli 1
   k_return
 ; sys: oam_hide_all | vars: g_player_gold | calls 14
@@ -524,7 +524,7 @@ UMINATO2_F_B39B:
   k_pusharg 13
   k_pusharg 15
   k_pushiw UMINATO2_D_BA38
-  k_callx RF_3619, 8
+  k_callx text_printf_mode1, 8
   k_pushi 1
   k_callx RF_3DDF, 2
   k_ldla g_player_gold
@@ -555,42 +555,42 @@ UMINATO2_L_B3D4:
   k_callx RF_6701, 6
   k_pushi 1
   k_pushiw UMINATO2_D_BA73
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 9
   k_pushib 22
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw UMINATO2_D_BA77
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 10
   k_pushib 22
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 13
   k_pushiw UMINATO2_D_BA7E
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushi 11
   k_pushib 22
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 17
   k_pushiw UMINATO2_D_BA85
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pushi 13
   k_pushib 22
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushiw UMINATO2_D_BA88
-  k_callx RF_3608, 2
+  k_callx text_printf, 2
   k_pushi 14
   k_pushib 25
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusha g_player_gold
   k_pushiw UMINATO2_D_BA8E
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
 UMINATO2_L_B447:
   k_call UMINATO2_F_B036
   k_call RF_60B2
   k_pushi 1
   k_pushiw UMINATO2_D_BA92
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushn -21
   k_pushi 2
   k_pushi 10
@@ -872,7 +872,7 @@ UMINATO2_L_B61F:
   k_call RF_60B2
   k_pushi 1
   k_pushiw UMINATO2_D_BB0A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 2
   k_pushi 3
   k_pushiw UMINATO2_D_BAD8
@@ -912,7 +912,7 @@ UMINATO2_F_B665:
   k_call RF_60EE
   k_pushi 1
   k_pushiw UMINATO2_D_BB31
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_pushi 2
   k_pushiw UMINATO2_D_BB20
@@ -994,7 +994,7 @@ UMINATO2_L_B705:
   k_call RF_60B2
   k_pushi 1
   k_pushiw UMINATO2_D_BB6A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 2
   k_pushi 3
   k_pushiw UMINATO2_D_BB48
@@ -1060,7 +1060,7 @@ UMINATO2_F_B776:
   k_func 0
   k_pusharg 11
   k_pushiw UMINATO2_D_BB8D
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_return
 ; vars: g_portrait, g_player_items, g_player_gold, g_princess, g_port | calls 6
 UMINATO2_F_B784:
@@ -1214,7 +1214,7 @@ UMINATO2_L_B8C0:
   k_pushi 1
   k_callx RF_609A, 2
   k_pushiw UMINATO2_D_BD2E
-  k_callx RF_3619, 2
+  k_callx text_printf_mode1, 2
   k_return
   .byte $00
 UMINATO2_D_B8CE:

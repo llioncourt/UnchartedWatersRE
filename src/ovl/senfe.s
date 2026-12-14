@@ -757,7 +757,7 @@ SENFE_L_A91A:
   k_callx RF_50D1, 12
   k_pushi 1
   k_push -2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; calls 3
 SENFE_F_A92C:
@@ -777,10 +777,10 @@ SENFE_L_A93E:
   k_callx SENFE_F_A8FC, 2
   k_push -4
   k_push -2
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pusharg 13
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; vars: g_king_mission
 SENFE_F_A950:
@@ -818,7 +818,7 @@ SENFE_L_A985:
   k_pushi 1
   k_pushiw SENFE_D_BF46
 SENFE_L_A989:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 11
   k_dec
   k_ldri 5
@@ -835,7 +835,7 @@ SENFE_L_A99F:
   k_pushi 0
   k_pushiw SENFE_D_BF4F
 SENFE_L_A9A3:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_ldl -2
   k_shl1
@@ -843,7 +843,7 @@ SENFE_L_A9A3:
   k_add
   k_deref
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; vars: g_princess, g_king_mission, g_player_name_ptr | calls 10
 SENFE_F_A9B5:
@@ -920,7 +920,7 @@ SENFE_L_AA1F:
   k_callx SENFE_F_A92C, 4
   k_pushi 0
   k_pushiw SENFE_D_BF78
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 11
   k_addlib 20
   k_ldri 7
@@ -932,7 +932,7 @@ SENFE_L_AA1F:
   k_callx RF_40DE, 2
   k_pusha SENFE_D_BC6A
   k_pushiw SENFE_D_BF7E
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -1000,7 +1000,7 @@ SENFE_L_AADB:
   k_callx SENFE_F_A92C, 4
   k_pushi 0
   k_pushiw SENFE_D_BF84
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 11
   k_jumpf SENFE_L_AB06
   k_ldlarg 11
@@ -1018,10 +1018,10 @@ SENFE_L_AB07:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw SENFE_D_BF97
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_pusha SENFE_D_BC7A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -1043,7 +1043,7 @@ SENFE_L_AB37:
   k_pusha SENFE_D_BC80
   k_pusha SENFE_D_BC7E
   k_pushiw SENFE_D_BF9B
-  k_callx RF_3608, 8
+  k_callx text_printf, 8
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -1076,12 +1076,12 @@ SENFE_L_AB6D:
   k_callx SENFE_F_A92C, 4
   k_pushi 0
   k_pushiw SENFE_D_BFB7
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusha g_player_name_ptr
   k_callx RF_40DE, 2
   k_pusha SENFE_D_BC88
   k_pushiw SENFE_D_BFBD
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_pusha SENFE_D_BC8A
   k_pushi 1
   k_callx SENFE_F_A92C, 4
@@ -1392,10 +1392,10 @@ SENFE_L_AD8B:
 SENFE_L_AD91:
   k_pushi 12
   k_pushi 2
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw SENFE_D_C02D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -2
   k_addlib 20
   k_ldri 7
@@ -1407,13 +1407,13 @@ SENFE_L_AD91:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw SENFE_D_C038
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_push -2
   k_callx SENFE_F_A973, 4
   k_pushi 0
   k_pushiw SENFE_D_C03A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushib 23
   k_pushiw $8000
   k_pushi 0
@@ -1436,10 +1436,10 @@ SENFE_L_AD91:
   k_callx RF_3DF1, 14
   k_pushib 17
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw SENFE_D_C03C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_title
   k_shl1
   k_ldriw $1C56
@@ -1457,12 +1457,12 @@ SENFE_L_AE1C:
   k_pushi 0
   k_pushiw SENFE_D_C040
 SENFE_L_AE20:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusha g_player_name_ptr
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw SENFE_D_C049
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; sys: memset_long, vram_load_tiles, vram_load_obj_tiles, brightness_set | calls 15
 SENFE_F_AE34:
@@ -1647,7 +1647,7 @@ SENFE_L_AFB7:
 SENFE_L_AFBA:
   k_pushl
   k_pushiw SENFE_D_C3B7
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
 SENFE_L_AFC2:
   k_pushi 1
   k_callx RF_4F2A, 2
@@ -1656,12 +1656,12 @@ SENFE_L_AFC2:
   k_callx RF_28CC, 2
   k_pushi 0
   k_pusha SENFE_D_C29C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusha g_player_name_ptr
   k_callx RF_40DE, 2
   k_pushi 0
   k_pusha SENFE_D_C29E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 8
   k_callx RF_3DDF, 2
   k_call SENFE_F_AF17
@@ -1850,12 +1850,12 @@ SENFE_L_B101:
   k_callx RF_28CC, 2
   k_pushi 0
   k_pushiw SENFE_D_C439
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusha g_player_name_ptr
   k_callx RF_40DE, 2
   k_pushi 0
   k_pusha SENFE_D_C2A4
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 8
   k_callx RF_3DDF, 2
   k_call SENFE_F_AF17
@@ -1903,7 +1903,7 @@ SENFE_F_B14A:
   k_jumpf SENFE_L_B1AB
   k_pushi 0
   k_pushiw SENFE_D_C45E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 13
   k_dec
   k_ldri 5
@@ -1915,7 +1915,7 @@ SENFE_F_B14A:
   k_jumpf SENFE_L_B1A4
   k_pushi 0
   k_pushiw SENFE_D_C478
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_ldl -6
   k_shl1
@@ -1923,10 +1923,10 @@ SENFE_F_B14A:
   k_add
   k_deref
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_pushiw SENFE_D_C484
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 SENFE_L_B1A4:
   k_ldla $F18A
   k_dec
@@ -1939,12 +1939,12 @@ SENFE_L_B1AB:
   k_callx RF_28CC, 2
   k_pushi 0
   k_pusha SENFE_D_C2A0
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusha g_player_name_ptr
   k_callx RF_40DE, 2
   k_pushi 0
   k_pusha SENFE_D_C2A2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 8
   k_callx RF_3DDF, 2
   k_call SENFE_F_AF17
@@ -2033,12 +2033,12 @@ SENFE_L_B245:
   k_callx RF_28CC, 2
   k_pushi 0
   k_pusha SENFE_D_C2A8
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusha g_player_name_ptr
   k_callx RF_40DE, 2
   k_pushi 0
   k_pusha SENFE_D_C2AA
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 8
   k_callx RF_3DDF, 2
   k_call SENFE_F_AF17
@@ -2052,7 +2052,7 @@ SENFE_L_B245:
   k_callx SENFE_F_A92C, 4
   k_pushi 0
   k_pushiw SENFE_D_C4A7
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusha g_player_name_ptr
   k_callx RF_40DE, 2
   k_ldla $F18A
@@ -2060,7 +2060,7 @@ SENFE_L_B245:
   k_stla $F18A
   k_pushi 1
   k_pusha SENFE_D_C0A0
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_callx RF_4F2A, 2
   k_call RF_472D
@@ -2144,24 +2144,24 @@ SENFE_F_B35E:
   k_stlba $EF6A
   k_pushi 0
   k_pushiw SENFE_D_C4A9
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_4AC6
   k_pushi 0
   k_pushiw SENFE_D_C4AE
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_4AF7
   k_pushi 0
   k_pushiw SENFE_D_C4B0
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_4A99
   k_pushi 0
   k_pushiw SENFE_D_C4B3
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusha g_player_name_ptr
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw SENFE_D_C4BF
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -2
   k_stlba $EF6A
   k_return
@@ -2173,7 +2173,7 @@ SENFE_F_B3A8:
   k_call SENFE_F_B35E
   k_pushi 0
   k_pushiw SENFE_D_C4C2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; sys: memset_long | vars: g_ships, g_cargo | calls 3
 SENFE_F_B3BE:
@@ -2766,7 +2766,7 @@ SENFE_F_B6BA:
   k_callx RF_4F65, 12
   k_pushi 1
   k_pushiw SENFE_D_C502
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 3
   k_stl -6
   k_ldli 13
@@ -2778,12 +2778,12 @@ SENFE_F_B6BA:
   k_ldl -6
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlarg 11
   k_jumpf SENFE_L_B731
   k_pusharg 11
   k_pushiw SENFE_D_C509
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldli 1
   k_stl -16
 SENFE_L_B731:
@@ -2797,10 +2797,10 @@ SENFE_L_B731:
   k_ldl -6
   k_inc
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw SENFE_D_C512
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 11
   k_swap
   k_ldl -6
@@ -2827,10 +2827,10 @@ SENFE_L_B763:
   k_jumpf SENFE_L_B776
   k_pushi 6
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw SENFE_D_C51C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 SENFE_L_B776:
   k_ldlarg 15
   k_stl -2
@@ -2854,10 +2854,10 @@ SENFE_L_B77E:
   k_inc
   k_pushl
   k_push -10
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw SENFE_D_C532
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -2
   k_derefb
   k_pushl
@@ -2905,10 +2905,10 @@ SENFE_L_B7CD:
   k_jumpt SENFE_L_B7EC
   k_pushi 4
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw SENFE_D_C4EB
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call SENFE_F_AF17
   k_return
@@ -2932,10 +2932,10 @@ SENFE_L_B7FE:
 SENFE_L_B805:
   k_pushi 4
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw SENFE_D_C4EB
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call SENFE_F_AF17
 SENFE_L_B819:
@@ -3049,7 +3049,7 @@ SENFE_L_B849:
   k_callx SENFE_F_A92C, 4
   k_pushi 0
   k_pushiw SENFE_D_C53B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 0
   k_stln -58
   k_jump SENFE_L_B901
@@ -3063,16 +3063,16 @@ SENFE_L_B8D6:
   k_callx RF_604A, 12
   k_pushi 1
   k_pushiw SENFE_D_C53D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 4
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushiw SENFE_D_C547
   k_pushi 0
   k_callx SENFE_F_A92C, 4
   k_pushi 0
   k_pushiw SENFE_D_C548
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 SENFE_L_B901:
   k_ldl -18
   k_jumpf SENFE_L_B913
@@ -3087,10 +3087,10 @@ SENFE_L_B913:
   k_pushi 0
   k_pushiw SENFE_D_C54F
 SENFE_L_B917:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_pushiw SENFE_D_C55F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -14
   k_pushl
   k_ldl -10
@@ -3134,7 +3134,7 @@ SENFE_L_B955:
   k_call SENFE_F_B35E
   k_pushi 0
   k_pushiw SENFE_D_C57D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 8
   k_callx RF_3DDF, 2
   k_ldlarg 13
@@ -3310,7 +3310,7 @@ SENFE_L_BA57:
   k_call SENFE_F_AF17
   k_pushi 1
   k_pushiw SENFE_D_C599
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 0
   k_pushi 2
   k_callx RF_3E7E, 4
@@ -3495,7 +3495,7 @@ SENFE_L_BBC5:
   k_call SENFE_F_AF17
   k_pushi 1
   k_pushiw SENFE_D_C5A0
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump SENFE_L_BBDC
 SENFE_L_BBD8:
   k_ldli 4

@@ -46,11 +46,11 @@ S_IBENT_F_B80F:
   k_deref
   k_pushl
   k_pushiw S_IBENT_D_BAC3
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
 S_IBENT_L_B843:
   k_pushi 1
   k_pushiw S_IBENT_D_BAC8
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 11
   k_addlib 20
   k_ldri 7
@@ -95,7 +95,7 @@ S_IBENT_F_B85B:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_IBENT_D_BACA
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_pushiw $2710
   k_ldla g_king_mission+6
@@ -124,7 +124,7 @@ S_IBENT_L_B8DB:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_IBENT_D_BAFE
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldli 0
   k_stlba g_princess
@@ -158,25 +158,25 @@ S_IBENT_L_B8EF:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_IBENT_D_BB25
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_IBENT_D_BB44
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf S_IBENT_L_B94F
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_IBENT_D_BB6F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_jump S_IBENT_L_B9B5
 S_IBENT_L_B94F:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_IBENT_D_BB93
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla g_king_mission+6
   k_ldri 1
   k_shr
@@ -191,7 +191,7 @@ S_IBENT_L_B94F:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_IBENT_D_BBB7
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_IBENT_L_B98A
 S_IBENT_L_B97D:
   k_ldla g_king_mission+6
@@ -257,12 +257,12 @@ S_IBENT_L_B9B7:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_IBENT_D_BC0D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_IBENT_D_BC46
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission+3
   k_addlib 20
   k_ldri 7
@@ -286,7 +286,7 @@ S_IBENT_L_BA2F:
   k_pushi 0
   k_pushiw S_IBENT_D_BC58
 S_IBENT_L_BA33:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission+3
   k_dec
   k_ldri 5
@@ -300,7 +300,7 @@ S_IBENT_L_BA33:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_IBENT_D_BC60
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -308,7 +308,7 @@ S_IBENT_L_BA33:
   k_call RF_60B2
   k_pusha g_king_mission+6
   k_pushiw S_IBENT_D_BC76
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_call RF_3CFF
   k_jumpf S_IBENT_L_BA9E
   k_call RF_60B2
@@ -317,7 +317,7 @@ S_IBENT_L_BA33:
   k_shr
   k_pushl
   k_pushiw S_IBENT_D_BCA6
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushiw $2710
   k_ldla g_king_mission+6
   k_ldri 1
@@ -336,7 +336,7 @@ S_IBENT_L_BA9E:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_IBENT_D_BCE2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 0
 S_IBENT_L_BAAA:
   k_stlba g_princess

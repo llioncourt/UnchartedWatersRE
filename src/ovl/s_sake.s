@@ -363,7 +363,7 @@ S_SAKE_F_BA0A:
   k_jumpf S_SAKE_L_BA2D
   k_pushi 0
   k_pushiw S_SAKE_D_C680
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusha g_player_name_ptr
   k_callx RF_40DE, 2
   k_pushi 0
@@ -372,13 +372,13 @@ S_SAKE_F_BA0A:
 S_SAKE_L_BA2D:
   k_pushi 0
   k_pushiw S_SAKE_D_C698
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusha g_player_name_ptr
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_SAKE_D_C6B4
 S_SAKE_L_BA40:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; calls 1
 S_SAKE_F_BA45:
@@ -440,7 +440,7 @@ S_SAKE_L_BA7C:
   k_deref
   k_pushl
   k_pushiw S_SAKE_D_C6C7
-  k_callx RF_3608, 10
+  k_callx text_printf, 10
   k_return
 ; calls 4
 S_SAKE_F_BA99:
@@ -455,7 +455,7 @@ S_SAKE_F_BA99:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_SAKE_D_C6D5
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -2
   k_addlib 16
   k_pushl
@@ -496,7 +496,7 @@ S_SAKE_L_BAF0:
   k_pushi 0
   k_pushiw S_SAKE_D_C6E0
 S_SAKE_L_BAF4:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -2
   k_shl1
   k_ldriw $1B24
@@ -512,7 +512,7 @@ S_SAKE_F_BB09:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_SAKE_D_C6E7
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 11
   k_addlib 20
   k_ldri 7
@@ -524,7 +524,7 @@ S_SAKE_F_BB09:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_SAKE_D_C6E9
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlarg 11
   k_dec
   k_ldrib 51
@@ -550,7 +550,7 @@ S_SAKE_F_BB09:
   k_pushi 0
   k_pushiw S_SAKE_D_C6F2
 S_SAKE_L_BB58:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_SAKE_L_BBC6
 S_SAKE_L_BB5F:
   k_ldl -2
@@ -561,12 +561,12 @@ S_SAKE_L_BB5F:
   k_stl -6
   k_pushi 0
   k_pushiw S_SAKE_D_C70E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_push -6
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_SAKE_D_C724
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -6
   k_addlib 16
   k_pushl
@@ -586,7 +586,7 @@ S_SAKE_L_BB90:
 S_SAKE_L_BB9B:
   k_pushi 0
   k_pushiw S_SAKE_D_C742
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_push -2
   k_callx S_SAKE_F_BACA, 2
   k_jump S_SAKE_L_BBC6
@@ -599,7 +599,7 @@ S_SAKE_L_BBAB:
   k_stl -8
   k_pushi 0
   k_pushiw S_SAKE_D_C74E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -8
   k_inc
   k_derefb
@@ -628,7 +628,7 @@ S_SAKE_F_BBC7:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_SAKE_D_C76B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_return
 S_SAKE_L_BBF3:
@@ -671,7 +671,7 @@ S_SAKE_L_BC16:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_SAKE_D_C792
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_push -4
   k_callx S_SAKE_F_BA99, 2
   k_ldla $F18A
@@ -690,7 +690,7 @@ S_SAKE_L_BC4A:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_SAKE_D_C7BC
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_return
 ; vars: g_king_mission | calls 11
@@ -711,14 +711,14 @@ S_SAKE_L_BC87:
   k_pushi 0
   k_pushiw S_SAKE_D_C803
 S_SAKE_L_BC8B:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_SAKE_L_BCA8
 S_SAKE_L_BC92:
   k_call S_SAKE_F_B966
   k_jumpt S_SAKE_L_BC87
   k_pushi 0
   k_pushiw S_SAKE_D_C82A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission
   k_pushl
   k_callx S_SAKE_F_BA99, 2
@@ -739,7 +739,7 @@ S_SAKE_L_BCB2:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_SAKE_D_C847
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission+3
   k_shl1
   k_ldriw $1B49
@@ -750,7 +750,7 @@ S_SAKE_L_BCB2:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_SAKE_D_C86E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -778,14 +778,14 @@ S_SAKE_L_BD2A:
   k_pushi 0
   k_pushiw S_SAKE_D_C896
 S_SAKE_L_BD2E:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_SAKE_L_BD52
 S_SAKE_L_BD35:
   k_call S_SAKE_F_B966
   k_jumpt S_SAKE_L_BD2A
   k_pushi 0
   k_pushiw S_SAKE_D_C8BE
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission
   k_ldrib 19
   k_mul
@@ -818,14 +818,14 @@ S_SAKE_L_BD81:
   k_pushi 0
   k_pushiw S_SAKE_D_C956
 S_SAKE_L_BD85:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_SAKE_L_BDA2
 S_SAKE_L_BD8C:
   k_call S_SAKE_F_B966
   k_jumpt S_SAKE_L_BD81
   k_pushi 0
   k_pushiw S_SAKE_D_C97E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission
   k_pushl
   k_callx S_SAKE_F_BA99, 2
@@ -858,7 +858,7 @@ S_SAKE_L_BDDC:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_SAKE_D_C99B
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call RF_60B2
   k_ldliw g_fleets
@@ -880,7 +880,7 @@ S_SAKE_L_BDDC:
   k_jumpf S_SAKE_L_BE13
   k_pushi 1
   k_pushiw S_SAKE_D_C9C4
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_SAKE_L_C122
 S_SAKE_L_BE13:
   k_ldl -22
@@ -944,7 +944,7 @@ S_SAKE_L_BE3C:
   k_deref
   k_pushl
   k_pushiw S_SAKE_D_C9E8
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_jump S_SAKE_L_C122
 S_SAKE_L_BE6A:
   k_ldla $EF52
@@ -958,14 +958,14 @@ S_SAKE_L_BE6A:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_SAKE_D_CA08
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushib 31
   k_callx RF_40C3, 2
   k_pushl
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_SAKE_D_CA21
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $EF52
   k_derefb
   k_jumpf S_SAKE_L_BEB1
@@ -994,7 +994,7 @@ S_SAKE_L_BEBD:
   k_pushi 0
   k_pushiw S_SAKE_D_CA24
 S_SAKE_L_BEC7:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_SAKE_L_C11B
 S_SAKE_L_BECE:
   k_ldla $EF52
@@ -1038,12 +1038,12 @@ S_SAKE_L_BF0B:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_SAKE_D_CA43
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_push -2
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_SAKE_D_CA5D
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -1088,7 +1088,7 @@ S_SAKE_L_BF4E:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_SAKE_D_CAFC
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldla $EF52
   k_addli 2
@@ -1101,28 +1101,28 @@ S_SAKE_L_BF4E:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_SAKE_D_CB33
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushib 31
   k_callx RF_40C3, 2
   k_pushl
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_SAKE_D_CB39
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission+8
   k_pushl
   k_callx S_SAKE_F_BACA, 2
   k_pushi 0
   k_pushiw S_SAKE_D_CB45
 S_SAKE_L_BFBF:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_SAKE_L_C014
 S_SAKE_L_BFC6:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_SAKE_D_CB61
 S_SAKE_L_BFCD:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 4
   k_swap
   k_ldlba g_princess
@@ -1133,7 +1133,7 @@ S_SAKE_L_BFDD:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_SAKE_D_CBAB
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $EF52
   k_addli 2
   k_derefb
@@ -1184,7 +1184,7 @@ S_SAKE_L_C033:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_SAKE_D_CBDC
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldla $EF52
   k_addli 2
@@ -1197,14 +1197,14 @@ S_SAKE_L_C033:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_SAKE_D_CC08
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushib 31
   k_callx RF_40C3, 2
   k_pushl
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_SAKE_D_CC0E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission+8
   k_pushl
   k_callx S_SAKE_F_BACA, 2
@@ -1227,7 +1227,7 @@ S_SAKE_L_C07E:
   k_call RF_60B2
   k_push -20
   k_pushiw S_SAKE_D_CC36
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_call RF_3CFF
   k_jumpf S_SAKE_L_C0BC
   k_call RF_60B2
@@ -1253,7 +1253,7 @@ S_SAKE_L_C0D0:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_SAKE_D_CCF0
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $EF52
   k_addli 2
   k_derefb
@@ -1287,7 +1287,7 @@ S_SAKE_L_C10E:
   k_pushi 0
   k_pushiw S_SAKE_D_CD1A
 S_SAKE_L_C112:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_push -6
   k_callx S_SAKE_F_BA99, 2
 S_SAKE_L_C11B:
@@ -1321,7 +1321,7 @@ S_SAKE_L_C14E:
 S_SAKE_L_C15B:
   k_pushi 0
   k_pushiw S_SAKE_D_CD7F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission
   k_ldrib 19
   k_mul
@@ -1332,7 +1332,7 @@ S_SAKE_L_C15B:
   k_pushi 0
   k_pushiw S_SAKE_D_CD94
 S_SAKE_L_C176:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -1357,14 +1357,14 @@ S_SAKE_L_C1A9:
   k_pushi 0
   k_pushiw S_SAKE_D_CDC3
 S_SAKE_L_C1AD:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_SAKE_L_C1CA
 S_SAKE_L_C1B4:
   k_call S_SAKE_F_B966
   k_jumpt S_SAKE_L_C1A9
   k_pushi 0
   k_pushiw S_SAKE_D_CDE5
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission
   k_pushl
   k_callx S_SAKE_F_BA99, 2
@@ -1410,7 +1410,7 @@ S_SAKE_L_C21D:
 S_SAKE_L_C22A:
   k_pushi 0
   k_pushiw S_SAKE_D_CE3E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission
   k_ldrib 19
   k_mul
@@ -1421,7 +1421,7 @@ S_SAKE_L_C22A:
   k_pushi 0
   k_pushiw S_SAKE_D_CE51
 S_SAKE_L_C245:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -1439,7 +1439,7 @@ S_SAKE_F_C254:
   k_call S_SAKE_F_BA0A
   k_pushi 0
   k_pushiw S_SAKE_D_CE67
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -1462,18 +1462,18 @@ S_SAKE_L_C27D:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_SAKE_D_CE8F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_SAKE_D_CEC9
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission+3
   k_pushl
   k_callx S_SAKE_F_BACA, 2
   k_pushi 0
   k_pushiw S_SAKE_D_CEE3
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_SAKE_L_C2D3
 S_SAKE_L_C2CB:
   k_ldlba g_king_mission+3
@@ -1495,7 +1495,7 @@ S_SAKE_L_C2DD:
   k_call S_SAKE_F_BA0A
   k_pushi 0
   k_pushiw S_SAKE_D_CEF3
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -1513,7 +1513,7 @@ S_SAKE_F_C308:
   k_call S_SAKE_F_BA0A
   k_pushi 0
   k_pushiw S_SAKE_D_CF0F
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -1534,7 +1534,7 @@ S_SAKE_L_C331:
   k_jumpf S_SAKE_L_C37E
   k_pushi 0
   k_pushiw S_SAKE_D_CF37
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlba g_king_mission+3
   k_shl1
   k_ldriw $1B24
@@ -1545,7 +1545,7 @@ S_SAKE_L_C331:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_SAKE_D_CF53
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -1554,7 +1554,7 @@ S_SAKE_L_C37E:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_SAKE_D_CF71
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 S_SAKE_L_C389:
   k_call RF_472D
 S_SAKE_L_C38C:
@@ -1568,7 +1568,7 @@ S_SAKE_L_C38C:
   k_call S_SAKE_F_BA0A
   k_pushi 0
   k_pushiw S_SAKE_D_CF99
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -1642,12 +1642,12 @@ S_SAKE_L_C432:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_SAKE_D_CFC0
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushn -31
   k_callx S_SAKE_F_BA99, 2
   k_pushi 0
   k_pushiw S_SAKE_D_CFC9
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldln -29
   k_shl1
   k_ldriw $1B49
@@ -1718,7 +1718,7 @@ S_SAKE_L_C4B5:
   k_stln -33
   k_pushi 0
   k_pushiw S_SAKE_D_CFE8
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_push -2
   k_callx RF_40DE, 2
   k_ldln -33
@@ -1728,7 +1728,7 @@ S_SAKE_L_C4B5:
   k_pushi 0
   k_pushiw S_SAKE_D_CFFD
 S_SAKE_L_C4FC:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_SAKE_L_C5AF
 S_SAKE_L_C503:
   k_ldln -31
@@ -1749,7 +1749,7 @@ S_SAKE_L_C503:
   k_jumpf S_SAKE_L_C52E
   k_pushi 0
   k_pushiw S_SAKE_D_D021
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldln -33
   k_shl1
   k_ldriw $1B49
@@ -1767,7 +1767,7 @@ S_SAKE_L_C535:
   k_stln -37
   k_pushi 0
   k_pushiw S_SAKE_D_D069
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldln -31
   k_ldrib 19
   k_mul
@@ -1777,7 +1777,7 @@ S_SAKE_L_C535:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_SAKE_D_D084
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldln -37
   k_addlib 16
   k_pushl
@@ -1802,7 +1802,7 @@ S_SAKE_L_C578:
 S_SAKE_L_C596:
   k_pushi 0
   k_pushiw S_SAKE_D_D08A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldln -29
   k_shl1
   k_ldriw $1B24
@@ -1823,7 +1823,7 @@ S_SAKE_L_C5BA:
   k_pushi 1
   k_pushiw S_SAKE_D_D0C1
 S_SAKE_L_C5BE:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_jump S_SAKE_L_C5B6
 S_SAKE_L_C5C5:
   k_pushi 1
@@ -1879,7 +1879,7 @@ S_SAKE_L_C5E9:
   k_call RF_60B2
   k_push -2
   k_pushiw S_SAKE_D_D165
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_pushi 1
   k_callx RF_3DDF, 2
   k_ldl -2

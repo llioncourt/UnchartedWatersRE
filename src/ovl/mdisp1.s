@@ -66,10 +66,10 @@ MDISP1_F_B03F:
   k_callx RF_3DF1, 14
   k_pushi 1
   k_pushiw MDISP1_D_BB1A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 3
   k_pushib 16
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_push -2
   k_callx RF_40DE, 2
   k_call RF_4A99
@@ -77,7 +77,7 @@ MDISP1_F_B03F:
   k_call RF_4AF7
   k_pushi 1
   k_pushiw MDISP1_D_BB1E
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_return
 ; sys: file_seek, file_palette_dma | vars: g_fh_fdata | calls 2
 MDISP1_F_B098:
@@ -1645,15 +1645,15 @@ MDISP1_F_BA88:
   k_jumpf MDISP1_L_BAF4
   k_pushi 12
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw MDISP1_D_BD5A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_push -2
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw MDISP1_D_BD68
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_callx RF_3DDF, 2
   k_pushiw $2000
@@ -1679,10 +1679,10 @@ MDISP1_F_BA88:
 MDISP1_L_BAF4:
   k_pushi 12
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw MDISP1_D_BD6C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_callx RF_3DDF, 2
   k_pushiw $2000

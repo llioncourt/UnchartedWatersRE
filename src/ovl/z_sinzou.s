@@ -60,7 +60,7 @@ Z_SINZOU_L_D038:
   k_addli 11
   k_pushl
   k_push -4
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldl -4
   k_stla $F18C
   k_pushi 0
@@ -70,7 +70,7 @@ Z_SINZOU_L_D038:
   k_add
   k_deref
   k_pushl
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldl -2
   k_inc
 Z_SINZOU_L_D069:
@@ -101,12 +101,12 @@ Z_SINZOU_F_D085:
   k_func 0
   k_pushi 10
   k_pushi 14
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 11
   k_callx Z_SINZOU_F_D071, 2
   k_pushl
   k_pushiw Z_SINZOU_D_D857
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_return
 Z_SINZOU_F_D09E:
   k_func 0
@@ -151,12 +151,12 @@ Z_SINZOU_F_D0CA:
   k_func 0
   k_pushi 14
   k_pushi 14
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 11
   k_callx Z_SINZOU_F_D09E, 2
   k_pushl
   k_pushiw Z_SINZOU_D_D867
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_return
 Z_SINZOU_F_D0E3:
   k_func 2
@@ -202,12 +202,12 @@ Z_SINZOU_F_D111:
   k_func 0
   k_pushi 12
   k_pushi 14
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 11
   k_callx Z_SINZOU_F_D0E3, 2
   k_pushl
   k_pushiw Z_SINZOU_D_D877
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_return
 Z_SINZOU_F_D12A:
   k_func 2
@@ -244,42 +244,42 @@ Z_SINZOU_F_D151:
   k_func 0
   k_pushib 16
   k_pushi 14
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 11
   k_callx Z_SINZOU_F_D12A, 2
   k_pushl
   k_pushiw Z_SINZOU_D_D887
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_return
 ; calls 2
 Z_SINZOU_F_D16B:
   k_func 0
   k_pushi 12
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 11
   k_pushiw Z_SINZOU_D_D896
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_return
 ; calls 2
 Z_SINZOU_F_D17F:
   k_func 0
   k_pushi 14
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 11
   k_pushiw Z_SINZOU_D_D8A0
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_return
 ; calls 2
 Z_SINZOU_F_D193:
   k_func 0
   k_pushib 16
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusharg 11
   k_pushiw Z_SINZOU_D_D8AA
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_return
 ; calls 4
 Z_SINZOU_F_D1A8:
@@ -290,7 +290,7 @@ Z_SINZOU_F_D1A8:
   k_call RF_60B2
   k_pushi 1
   k_pushiw Z_SINZOU_D_D8B4
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_stl -2
   k_ldl -2
@@ -542,13 +542,13 @@ Z_SINZOU_L_D282:
 Z_SINZOU_L_D313:
   k_pushib 25
   k_pushi 6
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw Z_SINZOU_D_D8FD
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_pushiw Z_SINZOU_D_D914
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 Z_SINZOU_L_D32A:
   k_pushi 1
   k_push -18
@@ -557,10 +557,10 @@ Z_SINZOU_L_D32A:
   k_jumpf Z_SINZOU_L_D32A
   k_pushib 25
   k_pushi 6
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 1
   k_pushiw Z_SINZOU_D_D918
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf Z_SINZOU_L_D354
   k_pushib 30
@@ -730,15 +730,15 @@ Z_SINZOU_F_D41F:
   k_callx Z_SINZOU_F_D151, 2
   k_pushib 18
   k_pushib 19
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pusha g_player_gold
   k_pushiw Z_SINZOU_D_D9B5
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
 Z_SINZOU_L_D45A:
   k_call RF_60B2
   k_pushi 1
   k_pushiw Z_SINZOU_D_D9BE
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 2
   k_pushi 4
   k_pushiw Z_SINZOU_D_D975
@@ -787,12 +787,12 @@ Z_SINZOU_L_D482:
   k_longw $0E, $FFEF
   k_pushib 17
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_longw $0C, $FFEF
   k_long $27
   k_pushl
   k_pushiw Z_SINZOU_D_D9D1
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_call Z_SINZOU_F_D1A8
   k_jumpf Z_SINZOU_L_D45A
 Z_SINZOU_L_D4C7:
@@ -831,7 +831,7 @@ Z_SINZOU_L_D4EF:
   k_call RF_60B2
   k_pushi 1
   k_pushiw Z_SINZOU_D_D9DB
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_pushn -7
   k_pushn -3
@@ -867,12 +867,12 @@ Z_SINZOU_L_D52B:
   k_call RF_60B2
   k_pushi 1
   k_pushiw Z_SINZOU_D_D9EB
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call RF_60B2
   k_pushi 1
   k_pushiw Z_SINZOU_D_DA27
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_pushi 2
   k_pushiw Z_SINZOU_D_D983
@@ -973,12 +973,12 @@ Z_SINZOU_L_D56B:
 Z_SINZOU_L_D5E4:
   k_pushib 17
   k_pushi 3
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_longw $0C, $FFEF
   k_long $27
   k_pushl
   k_pushiw Z_SINZOU_D_DA47
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_call Z_SINZOU_F_D1A8
   k_jumpf Z_SINZOU_L_D4C7
   k_call RF_60B2
@@ -986,7 +986,7 @@ Z_SINZOU_L_D5E4:
   k_long $27
   k_pushl
   k_pushiw Z_SINZOU_D_DA51
-  k_callx RF_3619, 4
+  k_callx text_printf_mode1, 4
   k_ldla g_player_gold
   k_stln -9
   k_call RF_3CFF
@@ -1106,7 +1106,7 @@ Z_SINZOU_F_D6FD:
   k_deref
   k_pushl
   k_pushiw Z_SINZOU_D_DCA0
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -1114,7 +1114,7 @@ Z_SINZOU_F_D6FD:
   k_call RF_60B2
   k_pushi 1
   k_pushiw Z_SINZOU_D_DCA4
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_3CFF
   k_jumpf Z_SINZOU_L_D747
   k_pusharg 17
@@ -1187,7 +1187,7 @@ Z_SINZOU_L_D7B0:
   k_call RF_60B2
   k_pushi 1
   k_pushiw Z_SINZOU_D_DD04
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldlbf -1
   k_inc
   k_pushl

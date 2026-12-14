@@ -35,10 +35,10 @@ S_NWAKA_F_B81B:
   k_stla $EF66
   k_pushi 8
   k_pushi 6
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_pushi 0
   k_pushiw S_NWAKA_D_BA62
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushiw $20FA
   k_pushi 9
   k_pushi 1
@@ -62,7 +62,7 @@ S_NWAKA_L_B84E:
   k_mul
   k_addli 4
   k_pushl
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_ldlbf -1
   k_shl1
   k_ldrarg 15
@@ -104,12 +104,12 @@ S_NWAKA_F_B898:
   k_callx RF_609A, 2
   k_pushi 0
   k_pushiw S_NWAKA_D_BA79
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pusharg 13
   k_callx RF_40DE, 2
   k_pushib 25
   k_pushi 8
-  k_callx RF_2F8F, 4
+  k_callx text_locate, 4
   k_call RF_3CFF
   k_stl -2
   k_ldl -2
@@ -262,7 +262,7 @@ S_NWAKA_L_B9C0:
   k_call RF_60B2
   k_pushi 1
   k_pushiw S_NWAKA_D_BAA8
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_pushi 5
   k_pushi 2
@@ -318,7 +318,7 @@ S_NWAKA_L_BA21:
   k_call RF_60B2
   k_pushi 0
   k_pushiw S_NWAKA_D_BAC2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_leal -62
   k_pushl
   k_ldl -2
@@ -330,7 +330,7 @@ S_NWAKA_L_BA21:
   k_callx RF_40DE, 2
   k_pushi 0
   k_pushiw S_NWAKA_D_BAD6
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A

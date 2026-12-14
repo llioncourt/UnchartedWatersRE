@@ -273,7 +273,7 @@ HANTEI_F_B196:
   k_call RF_60B2
   k_pushi 1
   k_pusha HANTEI_D_B7BE
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldli 0
   k_return
@@ -307,7 +307,7 @@ HANTEI_L_B1DA:
   k_call RF_60B2
   k_pushi 1
   k_pushiw HANTEI_D_B876
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldl -2
   k_swap
@@ -320,7 +320,7 @@ HANTEI_L_B20C:
   k_call RF_60B2
   k_pushi 1
   k_pushiw HANTEI_D_B8A8
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldli 10
   k_return
@@ -334,7 +334,7 @@ HANTEI_L_B224:
   k_call RF_60B2
   k_pushi 1
   k_pusha HANTEI_D_B7C4
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 1
   k_pushi 2
   k_pushiw HANTEI_D_B8E4
@@ -381,7 +381,7 @@ HANTEI_L_B288:
   k_pushi 1
   k_pushiw HANTEI_D_B929
 HANTEI_L_B28C:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldli 0
   k_return
@@ -394,7 +394,7 @@ HANTEI_F_B295:
   k_callx RF_609A, 2
   k_pushi 1
   k_pusha HANTEI_D_B7C2
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_pushi 1
   k_pusha $F9A0
@@ -404,7 +404,7 @@ HANTEI_F_B295:
   k_call RF_60B2
   k_pushi 1
   k_pushiw HANTEI_D_B946
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_pusharg 13
   k_ldlbf 11
@@ -417,13 +417,13 @@ HANTEI_F_B295:
   k_call RF_60B2
   k_pushi 1
   k_pushiw HANTEI_D_B982
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call RF_60EE
   k_call RF_60B2
   k_pushi 1
   k_pushiw HANTEI_D_B9AF
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_pushi 6
   k_pushib 16
@@ -499,7 +499,7 @@ HANTEI_F_B377:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw HANTEI_D_B9F0
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldli 10
   k_swap
   k_ldla g_player_gold
@@ -518,7 +518,7 @@ HANTEI_F_B39F:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw HANTEI_D_BA12
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_pushib 120
   k_callx rand, 2
@@ -537,7 +537,7 @@ HANTEI_F_B39F:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw HANTEI_D_BA3A
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_jump HANTEI_L_B41C
 HANTEI_L_B3E6:
@@ -546,7 +546,7 @@ HANTEI_L_B3E6:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw HANTEI_D_BA47
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_pushi 1
   k_pusha $F9A0
@@ -556,7 +556,7 @@ HANTEI_L_B3E6:
   k_call RF_60B2
   k_pushi 0
   k_pushiw HANTEI_D_BA61
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -603,7 +603,7 @@ HANTEI_F_B41E:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw HANTEI_D_BA98
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_pushi 1
   k_pusha $F9A0
@@ -642,7 +642,7 @@ HANTEI_L_B497:
   k_call RF_60B2
   k_pushi 1
   k_pushiw HANTEI_D_BB01
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_ldl -2
   k_swap
@@ -655,7 +655,7 @@ HANTEI_L_B4C2:
   k_pushi 1
   k_pushiw HANTEI_D_BB19
 HANTEI_L_B4C9:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call HANTEI_F_B377
 HANTEI_L_B4D3:
@@ -675,7 +675,7 @@ HANTEI_F_B4D5:
   k_call RF_60B2
   k_pushi 1
   k_pushiw HANTEI_D_BB42
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_jump HANTEI_L_B51A
 HANTEI_L_B4FE:
@@ -687,7 +687,7 @@ HANTEI_L_B4FE:
   k_call RF_60B2
   k_pushi 1
   k_pushiw HANTEI_D_BB7C
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call HANTEI_F_B377
 HANTEI_L_B51A:
@@ -705,7 +705,7 @@ HANTEI_F_B51C:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw HANTEI_D_BBEE
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_pushi 1
   k_pusha $F9A0
@@ -725,7 +725,7 @@ HANTEI_F_B51C:
   k_deref
   k_pushl
   k_pushiw HANTEI_D_BC26
-  k_callx RF_3608, 4
+  k_callx text_printf, 4
   k_ldla $F18A
   k_dec
   k_stla $F18A
@@ -738,7 +738,7 @@ HANTEI_L_B578:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw HANTEI_D_BC52
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_pushi 2
   k_pushi 3
   k_pushiw HANTEI_D_BBB7
@@ -875,7 +875,7 @@ HANTEI_L_B68D:
   k_callx RF_609A, 2
   k_pushi 1
   k_pushiw HANTEI_D_BDAC
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
   k_call RF_472D
   k_call RF_60B2
   k_pushi 3
@@ -903,7 +903,7 @@ HANTEI_L_B6DB:
   k_pushi 1
   k_pushiw HANTEI_D_BE8A
 HANTEI_L_B6E4:
-  k_callx RF_2FB9, 4
+  k_callx text_print, 4
 HANTEI_L_B6E8:
   k_return
 ; vars: g_fleets | calls 10
