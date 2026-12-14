@@ -150,7 +150,7 @@ RF_20CC:
   k_callx syscall, 12  ; sys 11 vram_load_tiles
   k_pushib 35
   k_callx syscall, 2  ; sys 35 screen_on
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_pushiw $00E0
   k_pushi 0
   k_pushi 0
@@ -1311,7 +1311,7 @@ RL_28D8:
   k_pushi 0
   k_pushib 56
   k_callx syscall, 6  ; sys 56 anim_control
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_pushi 0
   k_pushib 37
   k_callx syscall, 4  ; sys 37 brightness_set
@@ -1839,7 +1839,7 @@ RL_2BB6:
   k_callx RF_4F48, 2
   k_pushib 30
   k_callx delay_frames, 2
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_pushi 0
   k_pushi 0
   k_pushib 56
@@ -4310,7 +4310,7 @@ RL_3D52:
   k_ldli 0
   k_return
 ; sys: oam_hide_all, tilemap_clear
-RF_3D5C:
+bg_map_clear:
   k_func 0
   k_pushi 8
   k_callx syscall, 2  ; sys 8 oam_hide_all
@@ -4330,14 +4330,14 @@ RL_3D73:
   k_callx syscall, 8  ; sys 4 tilemap_clear
   k_return
 ; calls 1
-RF_3D7C:
+bg_maps_clear_all:
   k_func 0
   k_pushi 1
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
   k_pushi 2
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
   k_pushi 3
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
   k_return
 ; sys: wait_frames | calls 1
 RF_3D91:
@@ -4361,7 +4361,7 @@ RL_3DAA:
 RL_3DB1:
   k_return
 ; sys: wait_frames | calls 1
-RF_3DB2:
+delay_frames_breakable:
   k_func 0
   k_jump RL_3DC9
 RL_3DBA:
@@ -4386,7 +4386,7 @@ RF_3DD1:
   k_ldri 6
   k_mul
   k_pushl
-  k_callx RF_3DB2, 2
+  k_callx delay_frames_breakable, 2
   k_return
 ; calls 1
 RF_3DDF:
@@ -14766,7 +14766,7 @@ RL_7D63:
   k_callx syscall, 10  ; sys 36 memset_long
   k_pushi 1
   k_callx RF_4F48, 2
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_call RF_7C5A
   k_ldliw $00FF
   k_stlba $F274

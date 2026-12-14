@@ -2060,7 +2060,7 @@ JOURIKU_F_A21F:
   k_call RF_2F18
   k_pushi 1
   k_callx RF_4F48, 2
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_call RF_7C5A
   k_pushi 2
   k_pushib 16

@@ -880,7 +880,7 @@ MDISP1_L_B5E1:
   k_pushi 0
   k_pushib 37
   k_callx syscall, 4  ; sys 37 brightness_set
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_ldlba g_fleets+1
   k_pushl
   k_callx $9762, 2

@@ -1019,7 +1019,7 @@ ENDING_F_9CF5:
   k_pushib 60
   k_pushib 16
   k_callx syscall, 4  ; sys 16 wait_frames
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_pushi 0
   k_pushi 1
   k_pushib 21
@@ -1259,7 +1259,7 @@ ENDING_L_9EC2:
   k_pushiw $00B4
   k_pushib 16
   k_callx syscall, 4  ; sys 16 wait_frames
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_pushi 0
   k_pushi 0
   k_callx RF_530E, 4
@@ -1289,7 +1289,7 @@ ENDING_L_9EC2:
   k_callx syscall, 4  ; sys 16 wait_frames
   k_pushi 2
   k_callx RF_4F48, 2
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_return
 ; vars: g_fh_cbmap0 | calls 1
 ENDING_F_9F37:
@@ -2038,7 +2038,7 @@ ENDING_F_A4B9:
   k_pushi 0
   k_pushib 37
   k_callx syscall, 4  ; sys 37 brightness_set
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_pushi 1
   k_pushib 29
   k_pushiw $C6A0
@@ -2190,7 +2190,7 @@ ENDING_F_A4B9:
   k_pushib 120
   k_pushib 16
   k_callx syscall, 4  ; sys 16 wait_frames
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_pusha g_fh_cbmap0
   k_pushiw ENDING_D_AFA0
   k_pushi 8
@@ -2386,7 +2386,7 @@ ENDING_F_A797:
   k_func 0
   k_pushi 1
   k_callx RF_4F48, 2
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_pushi 0
   k_pushi 1
   k_pushi 2

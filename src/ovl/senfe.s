@@ -1129,7 +1129,7 @@ SENFE_L_AC02:
 ; vars: g_fh_cbmap0 | calls 2
 SENFE_F_AC0C:
   k_func 0
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_pusha g_fh_cbmap0
   k_pushiw $05EC
   k_pushib 28
@@ -1478,7 +1478,7 @@ SENFE_F_AE34:
   k_stla $F572
   k_ldli 0
   k_stla $F302
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_pushi 1
   k_pushib 16
   k_callx RF_21EA, 4
@@ -1530,7 +1530,7 @@ SENFE_F_AE34:
   k_stla $F42A
   k_pushi 1
   k_callx RF_4F48, 2
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_call RF_4DD8
   k_pushi 0
   k_pushi 2
@@ -1572,7 +1572,7 @@ SENFE_L_AF2B:
   k_pushi 1
   k_callx RF_4F48, 2
   k_call RF_4DD8
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_pushi 0
   k_pushi 2
   k_callx RF_3E7E, 4

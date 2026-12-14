@@ -49,7 +49,7 @@ ZOUSEN_F_B027:
   k_pushi 11
   k_callx syscall, 12  ; sys 11 vram_load_tiles
   k_pushi 1
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
   k_call RF_4DD8
   k_pusha g_fh_cbmap0
   k_pushiw $8478
@@ -545,9 +545,9 @@ ZOUSEN_L_B3E9:
   k_pushiw ZOUSEN_D_C5FE
   k_callx RF_4B44, 2
   k_pushi 1
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
   k_pushi 3
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
   k_call RF_4DD8
 ZOUSEN_L_B404:
   k_pushib 25
@@ -593,7 +593,7 @@ ZOUSEN_L_B454:
   k_jumpt ZOUSEN_L_B404
 ZOUSEN_L_B460:
   k_pushi 3
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
   k_call RF_4DD8
   k_ldli 10
   k_swap
@@ -2794,7 +2794,7 @@ ZOUSEN_L_C395:
   k_ne
   k_jumpf ZOUSEN_L_C3ED
   k_pushi 3
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
 ZOUSEN_L_C3ED:
   k_call ZOUSEN_F_B08B
 ZOUSEN_L_C3F0:

@@ -536,9 +536,9 @@ Z_SINZOU_L_D282:
   k_pushiw Z_SINZOU_D_D8CF
   k_callx RF_4B44, 2
   k_pushi 3
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
   k_pushi 1
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
 Z_SINZOU_L_D313:
   k_pushib 25
   k_pushi 6
@@ -575,7 +575,7 @@ Z_SINZOU_L_D354:
   k_jumpt Z_SINZOU_L_D313
 Z_SINZOU_L_D360:
   k_pushi 3
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
   k_ldlbf -3
   k_addli 5
   k_return

@@ -650,9 +650,9 @@ Z_TYUUKO_L_D3AD:
   k_pushiw Z_TYUUKO_D_D7E2
   k_callx RF_4B44, 2
   k_pushi 3
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
   k_pushi 1
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
 Z_TYUUKO_L_D45A:
   k_pushib 25
   k_pushi 6
@@ -689,7 +689,7 @@ Z_TYUUKO_L_D49C:
   k_jumpt Z_TYUUKO_L_D45A
 Z_TYUUKO_L_D4A8:
   k_pushi 3
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
   k_ldlbf -3
   k_addli 5
   k_return

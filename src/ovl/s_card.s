@@ -58,7 +58,7 @@ S_CARD_F_B04D:
   k_pushi 2
   k_pushi 1
   k_callx RF_4B55, 10
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_call $978F
   k_pushi 0
   k_callx $9825, 2
@@ -97,7 +97,7 @@ S_CARD_L_B0B8:
   k_pushi 8
   k_callx syscall, 2  ; sys 8 oam_hide_all
   k_call RF_4DD8
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_call $97F5
   k_pushi 0
   k_ldliw $2750

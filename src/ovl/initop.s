@@ -125,7 +125,7 @@ INITOP_F_96FE:
   k_stlba $EA8A
   k_pushi 8
   k_callx syscall, 2  ; sys 8 oam_hide_all
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_pushi 0
   k_pushi 0
   k_callx RF_530E, 4
@@ -147,7 +147,7 @@ INITOP_F_972A:
   k_call INITOP_F_96FE
   k_call INITOP_F_9ECB
   k_call RF_4F05
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_pushi 0
   k_pushi 0
   k_callx RF_530E, 4
@@ -259,7 +259,7 @@ INITOP_F_97CB:
 INITOP_F_980E:
   k_func 0
   k_pushi 3
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
   k_call INITOP_F_9751
   k_pushi 0
   k_pushi 2
@@ -309,7 +309,7 @@ INITOP_F_9873:
   k_call INITOP_F_97CB
   k_call INITOP_F_9751
   k_pushi 3
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
   k_pushi 0
   k_pushi 2
   k_pushib 26
@@ -414,7 +414,7 @@ INITOP_L_994F:
   k_ldliw g_hero_name
   k_stla g_player_name_ptr
   k_pushi 3
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
   k_call INITOP_F_9751
   k_pushiw $2000
   k_pushib 17
@@ -862,7 +862,7 @@ INITOP_L_9CA1:
   k_jumpt INITOP_L_9C7F
   k_call INITOP_F_9751
   k_pushi 3
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
   k_pushi 0
   k_pushi 2
   k_pushib 26
@@ -899,7 +899,7 @@ INITOP_L_9CF6:
   k_jumpf INITOP_L_9CC0
   k_call INITOP_F_9751
   k_pushi 3
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
   k_ldlbf -7
   k_jumpf INITOP_L_9D1C
   k_leal -49
@@ -1592,7 +1592,7 @@ INITOP_L_A21D:
   k_pushi 0
   k_pushib 37
   k_callx syscall, 4  ; sys 37 brightness_set
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_pushi 0
   k_pushi 0
   k_callx RF_3E7E, 4
@@ -1828,7 +1828,7 @@ INITOP_F_A3E5:
   k_func 2
   k_call INITOP_F_A26F
   k_pushi 3
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
   k_pushi 15
   k_pushib 16
   k_callx syscall, 4  ; sys 16 wait_frames
@@ -1920,7 +1920,7 @@ INITOP_L_A475:
   k_callx RF_4F48, 2
   k_call sound_stop_gated
   k_call RF_4DD8
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_call INITOP_F_A26F
   k_pushi 0
   k_pushi 0
@@ -2754,7 +2754,7 @@ INITOP_L_AA4F:
   k_pushi 2
   k_callx RF_3EC3, 6
   k_pushi 2
-  k_callx RF_3D5C, 2
+  k_callx bg_map_clear, 2
   k_pushib 31
   k_pusha INITOP_D_B20E
   k_pushi 0
@@ -3218,7 +3218,7 @@ INITOP_F_AD8D:
   k_callx RF_530E, 4
   k_pushi 8
   k_callx syscall, 2  ; sys 8 oam_hide_all
-  k_call RF_3D7C
+  k_call bg_maps_clear_all
   k_ldli 0
   k_stla $F320
   k_call INITOP_F_9F8A
