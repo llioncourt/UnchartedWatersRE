@@ -217,8 +217,11 @@ Gerado de `tools_snes/names.py`. O que não tem nome aqui mantém o rótulo de e
 | root | $3F4F | `map_rom_read` |
 | root | $41CD | `item_best_power` |
 | root | $4353 | `port_owner_update` |
+| root | $4F05 | `palette_all_black` |
+| root | $530E | `bg_scroll_all` |
 | root | $5449 | `map_load_zone` |
 | root | $54D9 | `map_open` |
+| root | $7DB7 | `scene_reset` |
 | root | $7DF5 | `is_leap_year` |
 | root | $7E20 | `days_in_month` |
 | root | $8029 | `daily_step` |

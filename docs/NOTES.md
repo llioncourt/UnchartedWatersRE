@@ -106,9 +106,12 @@ Feito nesta janela (ROM IDENTICAL conferido com ca65/ld65 depois das trocas):
 - `root` $7E20 `days_in_month(ano, mês)`: lê a tabela `RD_949E[mês]` e soma 1 quando o mês é 1 (fevereiro, contando de 0) e `is_leap_year` ($7DF5) dá verdadeiro para `ano + 1500`; logo `g_year` guarda o ano menos 1500.
 - `daily_step` começa com `rand(20)`: se der 0, roda o overlay ibento (1 chance em 20 por dia).
 - `root` $3D91 `pad_wait_change(estado, n)`: espera até n quadros enquanto `pad_buttons(0)` continuar igual ao primeiro argumento.
+- `root` $4F05 `palette_all_black`: zera um buffer local de 512 bytes e manda para a CGRAM com `palette_dma` a partir da cor 0 (as 256 cores ficam pretas).
+- `root` $530E `bg_scroll_all(x, y)`: chama `bg_scroll` com o mesmo x e y para as camadas 1, 2 e 3.
+- `root` $7DB7 `scene_reset`: se `$EF6A` for diferente de 1, chama `RF_58B6(0, 0, 0)` e `palette_all_black`; depois zera `$F28C` e chama `bg_scroll_all(0, 0)`. `daily_step` chama esta função logo antes de rodar o overlay uminato.
 
 Não identificado (fica por endereço): o significado do bit 2 de `$EA89` e do byte `$F277`; `root` $229B chama `sound_effect(0)` (sensou, uarugo, scom), mas o efeito de 0 não está provado; o que o modo 0/1 muda dentro de `text_print`.
 
-Total desta janela: 31 funções de `root` nomeadas; restam 200 rótulos `RF_` no `root`, mais os overlays. Para conferir: `python3 build.py <ROM>` com ca65/ld65 no PATH tem que dar ROM IDENTICAL.
+Total desta janela: 34 funções de `root` nomeadas; restam 197 rótulos `RF_` no `root`, mais os overlays. Para conferir: `python3 build.py <ROM>` com ca65/ld65 no PATH tem que dar ROM IDENTICAL.
 
-Onde retomar: o próximo passo natural é `daily_step` ($8029) e o que ela chama (frotas, `RF_7DB7`), depois `RF_3C4E` (chama `text_print` e `text_printf_mode1`) e `RF_3935` (converte número em dígitos e mexe em sprites; papel ainda não provado). Também há funções pequenas de `root` ainda sem nome (lista: rótulos `RF_` com até 9 instruções em `src/root.s`), por exemplo $23C0 e $66E1 (leem os campos +22 e +20 da carga do navio, `$E9A6 + 24×s`, ainda sem significado) e $59A3 (tabela `RD_8FDB`). Cada nome novo entra em `tools_snes/names.py`, na fonte e em `docs/NAMES.md`, e o build tem que continuar ROM IDENTICAL.
+Onde retomar: o próximo passo natural é o resto de `daily_step` ($8029): o laço das frotas e `RF_58B6` (usa `sprite_anim_stream`), depois `RF_3C4E` (chama `text_print` e `text_printf_mode1`) e `RF_3935` (converte número em dígitos e mexe em sprites; papel ainda não provado). Também há funções pequenas de `root` ainda sem nome (lista: rótulos `RF_` com até 9 instruções em `src/root.s`), por exemplo $23C0 e $66E1 (leem os campos +22 e +20 da carga do navio, `$E9A6 + 24×s`, ainda sem significado) e $59A3 (tabela `RD_8FDB`). Cada nome novo entra em `tools_snes/names.py`, na fonte e em `docs/NAMES.md`, e o build tem que continuar ROM IDENTICAL.

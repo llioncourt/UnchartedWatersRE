@@ -1435,7 +1435,7 @@ UCOM_L_9E8D:
   k_pushiw $01F7
 UCOM_L_9EA3:
   k_pushi 0
-  k_callx RF_530E, 4
+  k_callx bg_scroll_all, 4
   k_ldlba g_fleets+8
   k_pushl
   k_ldlba g_fleets+3

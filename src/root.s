@@ -162,7 +162,7 @@ base_gfx_load:
   k_callx syscall, 6  ; sys 20 layers_enable
   k_pushi 0
   k_pushi 0
-  k_callx RF_530E, 4
+  k_callx bg_scroll_all, 4
   k_pushi 0
   k_pushi 0
   k_callx RF_3E7E, 4
@@ -1306,7 +1306,7 @@ RF_28CC:
   k_jumpf RL_28D8
   k_return
 RL_28D8:
-  k_call RF_4F05
+  k_call palette_all_black
   k_pushi 0
   k_pushi 0
   k_pushib 56
@@ -1319,7 +1319,7 @@ RL_28D8:
   k_stlba $F28C
   k_pushi 0
   k_pushi 0
-  k_callx RF_530E, 4
+  k_callx bg_scroll_all, 4
   k_call RF_281B
   k_ldlarg 11
   k_ldri 1
@@ -7367,7 +7367,7 @@ RL_4EED:
   k_callx RF_3DF1, 14
   k_return
 ; sys: memset_long, palette_dma
-RF_4F05:
+palette_all_black:
   k_func 1024
   k_pushiw $0200
   k_pushi 0
@@ -8012,7 +8012,7 @@ RL_52EE:
   k_callx syscall, 12  ; sys 11 vram_load_tiles
   k_return
 ; sys: bg_scroll
-RF_530E:
+bg_scroll_all:
   k_func 0
   k_pusharg 13
   k_pusharg 11
@@ -8920,7 +8920,7 @@ RL_589D:
 RL_58A8:
   k_pushl
   k_pushi 0
-  k_callx RF_530E, 4
+  k_callx bg_scroll_all, 4
   k_pushi 1
   k_pushib 16
   k_callx syscall, 4  ; sys 16 wait_frames
@@ -14501,7 +14501,7 @@ RF_7B51:
   k_stlba $F28C
   k_pushi 0
   k_pushi 0
-  k_callx RF_530E, 4
+  k_callx bg_scroll_all, 4
   k_pushi 0
   k_pushi 2
   k_pushib 19
@@ -14803,7 +14803,7 @@ RL_7D9D:
 RL_7DB6:
   k_return
 ; calls 3
-RF_7DB7:
+scene_reset:
   k_func 0
   k_ldlba $EF6A
   k_ldri 1
@@ -14813,13 +14813,13 @@ RF_7DB7:
   k_pushi 0
   k_pushi 0
   k_callx RF_58B6, 6
-  k_call RF_4F05
+  k_call palette_all_black
 RL_7DCE:
   k_ldli 0
   k_stlba $F28C
   k_pushi 0
   k_pushi 0
-  k_callx RF_530E, 4
+  k_callx bg_scroll_all, 4
   k_return
 ; calls 3
 RF_7DD9:
@@ -14834,7 +14834,7 @@ RF_7DD9:
   k_stlba $F28C
   k_pushi 0
   k_pushi 0
-  k_callx RF_530E, 4
+  k_callx bg_scroll_all, 4
   k_return
 is_leap_year:
   k_func 2
@@ -15223,7 +15223,7 @@ RL_8043:
   k_jumpf RL_8099
   k_ldl -2
   k_jumpt RL_8071
-  k_call RF_7DB7
+  k_call scene_reset
   k_pushi 1
   k_pushi 7
   k_callx overlay9600_load, 4

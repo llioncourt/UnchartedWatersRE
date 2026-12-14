@@ -2114,7 +2114,7 @@ UARUGO_L_A112:
   k_stlba $F28C
   k_pushi 7
   k_pushi 0
-  k_callx RF_530E, 4
+  k_callx bg_scroll_all, 4
   k_pushi 1
   k_pushib 16
   k_callx syscall, 4  ; sys 16 wait_frames
@@ -2134,7 +2134,7 @@ UARUGO_L_A161:
   k_stlba $F28C
   k_pushiw $01F7
   k_pushi 0
-  k_callx RF_530E, 4
+  k_callx bg_scroll_all, 4
   k_pushi 1
   k_pushib 16
   k_callx syscall, 4  ; sys 16 wait_frames

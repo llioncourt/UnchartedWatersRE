@@ -307,7 +307,7 @@ JOURIKU_L_980E:
 JOURIKU_L_9811:
   k_pushl
   k_pushi 0
-  k_callx RF_530E, 4
+  k_callx bg_scroll_all, 4
   k_pushi 1
   k_pushib 16
   k_callx syscall, 4  ; sys 16 wait_frames

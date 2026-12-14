@@ -1262,7 +1262,7 @@ ENDING_L_9EC2:
   k_call bg_maps_clear_all
   k_pushi 0
   k_pushi 0
-  k_callx RF_530E, 4
+  k_callx bg_scroll_all, 4
   k_pusha g_fh_cbmap0
   k_pushiw $9E48
   k_pushi 11
@@ -2394,7 +2394,7 @@ ENDING_F_A797:
   k_callx syscall, 8  ; sys 4 tilemap_clear
   k_pushi 0
   k_pushi 0
-  k_callx RF_530E, 4
+  k_callx bg_scroll_all, 4
   k_pusha g_player_name_ptr
   k_pushiw $F302
   k_callx $8979, 4

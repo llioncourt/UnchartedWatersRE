@@ -128,7 +128,7 @@ INITOP_F_96FE:
   k_call bg_maps_clear_all
   k_pushi 0
   k_pushi 0
-  k_callx RF_530E, 4
+  k_callx bg_scroll_all, 4
   k_pushi 0
   k_pushiw INITOP_D_ADF4
   k_callx text_print, 4
@@ -146,11 +146,11 @@ INITOP_F_972A:
   k_call INITOP_F_AD8D
   k_call INITOP_F_96FE
   k_call INITOP_F_9ECB
-  k_call RF_4F05
+  k_call palette_all_black
   k_call bg_maps_clear_all
   k_pushi 0
   k_pushi 0
-  k_callx RF_530E, 4
+  k_callx bg_scroll_all, 4
   k_return
 ; sys: color_math, window_off
 INITOP_F_9751:
@@ -3215,7 +3215,7 @@ INITOP_F_AD8D:
   k_func 2
   k_pushi 0
   k_pushi 0
-  k_callx RF_530E, 4
+  k_callx bg_scroll_all, 4
   k_pushi 8
   k_callx syscall, 2  ; sys 8 oam_hide_all
   k_call bg_maps_clear_all
@@ -3243,7 +3243,7 @@ INITOP_F_AD8D:
   k_callx INITOP_F_A86D, 2
   k_pushi 0
   k_pushi 0
-  k_callx RF_530E, 4
+  k_callx bg_scroll_all, 4
   k_call base_gfx_load
   k_pushi 15
   k_pushib 37
