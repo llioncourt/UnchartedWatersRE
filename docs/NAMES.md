@@ -218,6 +218,7 @@ Gerado de `tools_snes/names.py`. O que não tem nome aqui mantém o rótulo de e
 | root | $4353 | `port_owner_update` |
 | root | $5449 | `map_load_zone` |
 | root | $54D9 | `map_open` |
+| root | $7DF5 | `is_leap_year` |
 | root | $7E20 | `days_in_month` |
 | root | $8029 | `daily_step` |
 | root | $8272 | `deadline_check` |

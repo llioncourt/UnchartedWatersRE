@@ -14836,7 +14836,7 @@ RF_7DD9:
   k_pushi 0
   k_callx RF_530E, 4
   k_return
-RF_7DF5:
+is_leap_year:
   k_func 2
   k_ldlarg 11
   k_ldri 4
@@ -14884,7 +14884,7 @@ days_in_month:
   k_ldlarg 11
   k_addliw $05DC
   k_pushl
-  k_callx RF_7DF5, 2
+  k_callx is_leap_year, 2
   k_jumpf RL_7E42
   k_ldl -2
   k_inc

@@ -103,6 +103,8 @@ Feito nesta janela (ROM IDENTICAL conferido com ca65/ld65 depois das trocas):
 - `root` $366B `str_to_long`: pula espaços e tabs e converte os dígitos decimais seguintes num valor de 32 bits.
 - `root` $218F `game_init`: chama `display_setup` ($205A, monta uma tabela local e chama `display_init`), `data_files_open` ($2159, abre sgdata, cbmap0, fdata e kdata e guarda os handles em `g_fh_*`) e `base_gfx_load` ($20CC, chamada também pelo overlay initop: `screen_off`, descomprime gráficos do banco $0C com `lz_decompress` e sobe para a VRAM com `vram_load_tiles`).
 - `root` $82A5 `calendar_loop`: laço principal do calendário. Para cada mês (`g_month` < 12) chama `daily_step` ($8029) uma vez por dia enquanto `g_day` < `days_in_month(g_year, g_month)` ($7E20), sai se `g_ending` ligar; no fim do mês zera `g_day`, roda o overlay maituki e avança `g_month`; no fim do ano zera `g_month` e chama `deadline_check`.
+- `root` $7E20 `days_in_month(ano, mês)`: lê a tabela `RD_949E[mês]` e soma 1 quando o mês é 1 (fevereiro, contando de 0) e `is_leap_year` ($7DF5) dá verdadeiro para `ano + 1500`; logo `g_year` guarda o ano menos 1500.
+- `daily_step` começa com `rand(20)`: se der 0, roda o overlay ibento (1 chance em 20 por dia).
 
 Não identificado (fica por endereço): o significado do bit 2 de `$EA89` e do byte `$F277`; `root` $229B chama `sound_effect(0)` (sensou, uarugo, scom), mas o efeito de 0 não está provado; o que o modo 0/1 muda dentro de `text_print`.
 
