@@ -3257,7 +3257,7 @@ text_printf_mode1:
   k_callx text_vprintf, 6
   k_return
 ; sys: pad_read
-RF_362A:
+pad_buttons:
   k_func 2
   k_ldlarg 11
   k_jumpf RL_363E
@@ -3408,10 +3408,10 @@ RL_3721:
 RL_372B:
   k_return
 ; calls 1
-RF_372C:
+pad_buttons_any:
   k_func 0
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_return
 ; sys: wait_frames | calls 1
 RF_3737:
@@ -3456,7 +3456,7 @@ RL_3778:
   k_callx RF_3737, 2
   k_jumpf RL_375E
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_return
 ; sys: sprites_hide | vars: g_fh_fdata | calls 4
 RF_3787:
@@ -3546,7 +3546,7 @@ RL_37E9:
   k_push -10
   k_callx RF_3D91, 4
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stl -10
   k_switchn 7
     .word $8000, RL_3835
@@ -3564,7 +3564,7 @@ RL_3823:
   k_callx syscall, 6  ; sys 58 sprites_hide
 RL_382B:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpt RL_382B
   k_ldl -2
   k_return
@@ -3577,7 +3577,7 @@ RL_3835:
   k_callx syscall, 6  ; sys 58 sprites_hide
 RL_3842:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpt RL_3842
   k_ldlib -1
   k_return
@@ -3592,7 +3592,7 @@ RL_384D:
   k_callx syscall, 6  ; sys 58 sprites_hide
 RL_385C:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpt RL_385C
   k_ldlib -2
   k_return
@@ -3953,7 +3953,7 @@ RL_3A88:
   k_stln -30
 RL_3ACC:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_ldrn -42
   k_ne
   k_jumpt RL_3AEA
@@ -3976,7 +3976,7 @@ RL_3AEA:
   k_stln -46
 RL_3AF4:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stln -42
   k_switchn 6
     .word $8000, RL_3B77
@@ -4152,7 +4152,7 @@ RL_3C32:
   k_jumpf RL_3A88
 RL_3C37:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpt RL_3C37
   k_pushi 9
   k_pushi 0
@@ -4257,7 +4257,7 @@ RL_3CF0:
   k_callx RF_3737, 2
   k_jumpf RL_3CC3
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_return
 ; calls 3
 RF_3CFF:
@@ -4267,7 +4267,7 @@ RF_3CFF:
   k_callx text_print, 4
 RL_3D0C:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpt RL_3D0C
 RL_3D14:
   k_call RF_3CBE
@@ -4286,7 +4286,7 @@ RL_3D28:
   k_callx text_print, 4
 RL_3D30:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpt RL_3D30
   k_ldli 1
   k_return
@@ -4305,7 +4305,7 @@ RL_3D4A:
   k_callx text_print, 4
 RL_3D52:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpt RL_3D52
   k_ldli 0
   k_return
@@ -4345,7 +4345,7 @@ RF_3D91:
   k_jump RL_3DAA
 RL_3D99:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_ldrarg 11
   k_ne
   k_jumpt RL_3DB1
@@ -4366,7 +4366,7 @@ delay_frames_breakable:
   k_jump RL_3DC9
 RL_3DBA:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpt RL_3DD0
   k_pushi 1
   k_pushib 16
@@ -10543,7 +10543,7 @@ RL_6363:
   k_push -6
   k_callx RF_3D91, 4
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stl -6
 RL_6391:
   k_ldl -6
@@ -13230,7 +13230,7 @@ RF_7332:
   k_callx RF_71D3, 4
 RL_736A:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stl -18
   k_ldl -18
   k_ldriw $8000
@@ -14344,7 +14344,7 @@ RL_7A42:
   k_stl -16
 RL_7A44:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stl -18
   k_ldl -18
   k_ldriw $8000
@@ -15319,7 +15319,7 @@ RL_80F0:
   k_and
   k_jumpf RL_813B
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stl -12
   k_push -12
   k_callx RF_7F4A, 2
@@ -15380,7 +15380,7 @@ RL_813B:
   k_call RF_7D57
 RL_8160:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stl -12
   k_push -12
   k_callx RF_7F4A, 2

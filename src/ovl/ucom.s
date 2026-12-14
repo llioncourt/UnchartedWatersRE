@@ -4331,7 +4331,7 @@ UCOM_L_B128:
   k_callx syscall, 4  ; sys 16 wait_frames
 UCOM_L_B12F:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stl -18
   k_ldl -8
   k_jumpf UCOM_L_B15A
@@ -5623,7 +5623,7 @@ UCOM_L_B8E8:
   k_push -8
   k_callx RF_3D91, 4
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stl -8
   k_switchn 6
     .word $8000, UCOM_L_B975
@@ -5653,7 +5653,7 @@ UCOM_L_B94A:
   k_callx syscall, 6  ; sys 58 sprites_hide
 UCOM_L_B96B:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpt UCOM_L_B96B
   k_ldl -2
   k_return
@@ -5664,7 +5664,7 @@ UCOM_L_B975:
   k_callx syscall, 6  ; sys 58 sprites_hide
 UCOM_L_B97D:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpt UCOM_L_B97D
   k_ldlib -1
   k_return

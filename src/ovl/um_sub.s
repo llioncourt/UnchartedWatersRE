@@ -2399,7 +2399,7 @@ UM_SUB_L_C167:
   k_pushi 0
   k_callx RF_3E5A, 14
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stl -2
   k_pushi 10
   k_push -2

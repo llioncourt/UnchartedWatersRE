@@ -1796,7 +1796,7 @@ OUKYU_L_BDD6:
   k_stln -60
 OUKYU_L_BDF1:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stln -54
   k_ldln -54
   k_ldriw $8000

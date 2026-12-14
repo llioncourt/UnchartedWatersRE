@@ -1547,7 +1547,7 @@ KOUEKI_L_B9D4:
   k_stl -4
 KOUEKI_L_B9D5:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stl -6
   k_ldl -6
   k_ldriw $0080

@@ -2682,7 +2682,7 @@ SENFE_F_B674:
   k_func 2
 SENFE_L_B679:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stl -2
   k_ldl -2
   k_ldriw $0080

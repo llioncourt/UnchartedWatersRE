@@ -95,8 +95,9 @@ Feito nesta janela (ROM IDENTICAL conferido com ca65/ld65 depois das trocas):
 - `root` $2F49 `text_cursor_clamp`: prende `$F188` em 0..31 e `$F18A` em 0..29.
 - `root` $33FD `long_to_decimal`: escreve em decimal o número de 32 bits do segundo argumento num buffer apontado pelo primeiro (ponteiro para ponteiro, que avança), recursivo por 10, dígito = valor + `'0'`; devolve a quantidade de dígitos.
 - `root` $3D5C `bg_map_clear`: `oam_hide_all` e depois `tilemap_clear` do mapa do argumento (1-3), preenchendo com $2000 no mapa 3 e com 0 nos outros; $3D7C `bg_maps_clear_all` chama para os mapas 1, 2 e 3.
-- `root` $3DB2 `delay_frames_breakable`: espera até N quadros (`wait_frames(1)` por volta), mas sai antes se `RF_362A(0)` devolver diferente de zero.
+- `root` $3DB2 `delay_frames_breakable`: espera até N quadros (`wait_frames(1)` por volta), mas sai antes se `pad_buttons(0)` devolver botão apertado.
+- `root` $362A `pad_buttons`: com argumento n > 0 devolve `pad_read((n − 1) mod 2)`; com 0 devolve `pad_read(0)` e, se vier zero, `pad_read(1)`. $372C `pad_buttons_any` é `pad_buttons(0)`.
 
-Não identificado (fica por endereço): o significado do bit 2 de `$EA89` e do byte `$F277`; `root` $229B chama `sound_effect(0)` (sensou, uarugo, scom), mas o efeito de 0 não está provado; o que o modo 0/1 muda dentro de `text_print`; `RF_362A` (usada como condição de saída de `delay_frames_breakable`).
+Não identificado (fica por endereço): o significado do bit 2 de `$EA89` e do byte `$F277`; `root` $229B chama `sound_effect(0)` (sensou, uarugo, scom), mas o efeito de 0 não está provado; o que o modo 0/1 muda dentro de `text_print`.
 
 Onde retomar: funções pequenas de `root` ainda sem nome (lista: rótulos `RF_` com até 9 instruções em `src/root.s`), por exemplo $23C0 e $66E1 (leem os campos +22 e +20 da carga do navio, `$E9A6 + 24×s`, ainda sem significado) e $59A3 (tabela `RD_8FDB`). Cada nome novo entra em `tools_snes/names.py`, na fonte e em `docs/NAMES.md`, e o build tem que continuar ROM IDENTICAL.

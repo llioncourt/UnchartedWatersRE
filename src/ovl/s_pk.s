@@ -772,7 +772,7 @@ S_PK_F_BC4E:
   k_pushi 5
   k_callx syscall, 14  ; sys 5 tilemap_write
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stl -2
   k_pushi 8
   k_push -2
@@ -786,7 +786,7 @@ S_PK_L_BC81:
   k_callx S_PK_F_BC1A, 4
   k_call S_PK_F_B8D7
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_ldriw $0080
   k_eq
   k_jumpt S_PK_L_BC81
@@ -794,7 +794,7 @@ S_PK_L_BC81:
   k_stl -14
 S_PK_L_BC9E:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stl -2
   k_push -14
   k_push -2

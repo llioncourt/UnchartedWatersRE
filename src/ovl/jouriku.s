@@ -689,7 +689,7 @@ JOURIKU_L_9A29:
   k_push -10
   k_callx RF_3D91, 4
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stl -10
   k_switchn 6
     .word $8000, JOURIKU_L_9A7D
@@ -711,7 +711,7 @@ JOURIKU_L_9A60:
   k_callx syscall, 12  ; sys 19 sprite_commit
 JOURIKU_L_9A73:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpt JOURIKU_L_9A73
   k_ldl -2
   k_return
@@ -720,7 +720,7 @@ JOURIKU_L_9A7D:
   k_callx syscall, 2  ; sys 8 oam_hide_all
 JOURIKU_L_9A82:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpt JOURIKU_L_9A82
   k_ldlib -1
   k_return

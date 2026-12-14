@@ -123,7 +123,7 @@ UMINATO_F_968B:
   k_callx RF_3E5A, 14
 UMINATO_L_96AD:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stl -2
   k_pushi 12
   k_push -2
@@ -2020,7 +2020,7 @@ UMINATO_L_A1BB:
   k_jump UMINATO_L_A216
 UMINATO_L_A1C3:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stl -2
   k_ldl -2
   k_jumpt UMINATO_L_A13F

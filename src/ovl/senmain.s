@@ -1894,7 +1894,7 @@ SENMAIN_F_AFDC:
   k_func 2
 SENMAIN_L_AFE1:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpt SENMAIN_L_AFE1
   k_call $97F5
   k_ldli 0
@@ -1925,7 +1925,7 @@ SENMAIN_L_B001:
   k_push -2
   k_callx RF_3D91, 4
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stl -2
   k_switchn 7
     .word $8000, SENMAIN_L_B043
@@ -2527,7 +2527,7 @@ SENMAIN_L_B3C7:
   k_stl -4
 SENMAIN_L_B3CA:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpt SENMAIN_L_B3CA
   k_ldli 0
   k_stl -8
@@ -2538,13 +2538,13 @@ SENMAIN_L_B3D4:
   k_callx SENMAIN_F_B37E, 6
 SENMAIN_L_B3DD:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpt SENMAIN_L_B3DD
   k_pushi 6
   k_push -8
   k_callx RF_3D91, 4
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stl -8
   k_switchn 13
     .word $8000, SENMAIN_L_B4A5
@@ -3435,7 +3435,7 @@ SENMAIN_L_B982:
   k_callx text_print, 4
 SENMAIN_L_B9CD:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpt SENMAIN_L_B9CD
   k_call RF_472D
   k_ldl -6
@@ -3705,7 +3705,7 @@ SENMAIN_F_BB64:
   k_stl -6
 SENMAIN_L_BB6D:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpt SENMAIN_L_BB6D
 SENMAIN_L_BB75:
   k_pusharg 13
@@ -3718,7 +3718,7 @@ SENMAIN_L_BB75:
   k_push -6
   k_callx RF_3D91, 4
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stl -6
   k_switchn 5
     .word $8000, SENMAIN_L_BBA5
@@ -3735,7 +3735,7 @@ SENMAIN_L_BBA5:
   k_return
 SENMAIN_L_BBA8:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpt SENMAIN_L_BBA8
   k_ldlib -2
   k_return

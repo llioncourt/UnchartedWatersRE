@@ -645,7 +645,7 @@ INITOP_L_9AFC:
   k_ldli 12
   k_stln -53
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_stln -55
   k_switchn 10
     .word $8000, INITOP_L_9BA9
@@ -1659,7 +1659,7 @@ INITOP_L_A28B:
   k_inc
   k_jumpf INITOP_L_A2A9
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpf INITOP_L_A29F
   k_ldli 1
   k_stla $F320
@@ -1939,7 +1939,7 @@ INITOP_L_A4C8:
   k_inc
   k_jumpf INITOP_L_A4EA
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_ldriw $1000
   k_eq
   k_jumpf INITOP_L_A4E0
@@ -2385,7 +2385,7 @@ INITOP_L_A7BA:
   k_jump INITOP_L_A7F0
 INITOP_L_A7BD:
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_ldriw $1000
   k_eq
   k_jumpf INITOP_L_A7F0
@@ -3105,7 +3105,7 @@ INITOP_L_ACA7:
   k_pushi 6
   k_callx syscall, 16  ; sys 6 tilemap_copy
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_jumpt INITOP_L_ACDC
   k_ldli 1
   k_stl -18
@@ -3115,7 +3115,7 @@ INITOP_L_ACDC:
   k_eq
   k_jumpf INITOP_L_ACEF
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_ldriw $1000
   k_eq
   k_jumpf INITOP_L_ACEF
@@ -3126,7 +3126,7 @@ INITOP_L_ACEF:
   k_ult
   k_jumpf INITOP_L_AD0F
   k_pushi 0
-  k_callx RF_362A, 2
+  k_callx pad_buttons, 2
   k_ldriw $1000
   k_eq
   k_jumpf INITOP_L_AD05
