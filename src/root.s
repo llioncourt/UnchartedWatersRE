@@ -206,7 +206,7 @@ game_main:
   k_pushi 1
   k_pushi 0
   k_callx overlay9600_load, 4
-  k_call RF_82A5
+  k_call calendar_loop
   k_pushi 1
   k_pushi 10
   k_callx overlay9600_load, 4
@@ -14869,7 +14869,7 @@ RL_7E1C:
   k_ldli 1
   k_jump RL_7E16
 ; calls 1
-RF_7E20:
+days_in_month:
   k_func 2
   k_ldlarg 13
   k_shl1
@@ -15187,7 +15187,7 @@ RL_7FE3:
   k_callx RF_7F6C, 2
   k_return
 ; vars: g_fleets, g_captains, g_ending | calls 13
-RF_8029:
+daily_step:
   k_func 12
   k_pushib 20
   k_callx rand, 2
@@ -15562,7 +15562,7 @@ RL_829E:
   k_jumpt RL_8296
   k_return
 ; vars: g_month, g_year, g_ending, g_day | calls 4
-RF_82A5:
+calendar_loop:
   k_func 2
   k_jump RL_82EC
 RL_82AD:
@@ -15570,11 +15570,11 @@ RL_82AD:
   k_pushl
   k_ldlba g_year
   k_pushl
-  k_callx RF_7E20, 4
+  k_callx days_in_month, 4
   k_stl -2
   k_jump RL_82CD
 RL_82BD:
-  k_call RF_8029
+  k_call daily_step
   k_ldlba g_ending
   k_jumpt RL_82D5
   k_ldlba g_day
