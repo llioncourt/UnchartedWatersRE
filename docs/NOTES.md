@@ -108,4 +108,6 @@ Feito nesta janela (ROM IDENTICAL conferido com ca65/ld65 depois das trocas):
 
 Não identificado (fica por endereço): o significado do bit 2 de `$EA89` e do byte `$F277`; `root` $229B chama `sound_effect(0)` (sensou, uarugo, scom), mas o efeito de 0 não está provado; o que o modo 0/1 muda dentro de `text_print`.
 
-Onde retomar: funções pequenas de `root` ainda sem nome (lista: rótulos `RF_` com até 9 instruções em `src/root.s`), por exemplo $23C0 e $66E1 (leem os campos +22 e +20 da carga do navio, `$E9A6 + 24×s`, ainda sem significado) e $59A3 (tabela `RD_8FDB`). Cada nome novo entra em `tools_snes/names.py`, na fonte e em `docs/NAMES.md`, e o build tem que continuar ROM IDENTICAL.
+Total desta janela: 30 funções de `root` nomeadas; restam 201 rótulos `RF_` no `root`, mais os overlays. Para conferir: `python3 build.py <ROM>` com ca65/ld65 no PATH tem que dar ROM IDENTICAL.
+
+Onde retomar: o próximo passo natural é `daily_step` ($8029) e o que ela chama (frotas, `RF_7DB7`), depois `RF_3C4E` (chama `text_print` e `text_printf_mode1`) e `RF_3935` (converte número em dígitos e mexe em sprites; papel ainda não provado). Também há funções pequenas de `root` ainda sem nome (lista: rótulos `RF_` com até 9 instruções em `src/root.s`), por exemplo $23C0 e $66E1 (leem os campos +22 e +20 da carga do navio, `$E9A6 + 24×s`, ainda sem significado) e $59A3 (tabela `RD_8FDB`). Cada nome novo entra em `tools_snes/names.py`, na fonte e em `docs/NAMES.md`, e o build tem que continuar ROM IDENTICAL.
