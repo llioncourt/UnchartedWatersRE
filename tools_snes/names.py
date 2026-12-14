@@ -128,6 +128,7 @@ FUNCS = {
     ('root', 0x2F8F): 'text_locate', ('root', 0x2FAC): 'text_row_set', ('root', 0x2FB9): 'text_print',
     ('root', 0x33DB): 'parse_decimal', ('root', 0x3453): 'text_vprintf', ('root', 0x3608): 'text_printf',
     ('root', 0x3619): 'text_printf_mode1',
+    ('root', 0x2F49): 'text_cursor_clamp', ('root', 0x33FD): 'long_to_decimal',
     ('cminato', 0x96CA): 'rival_merchant_trade', ('cminato', 0x9AFF): 'rival_fleet_home',
     ('cminato', 0xA102): 'rival_pick_destination',
     ('ibento', 0x983A): 'mission_crates_set', ('ibento', 0x985D): 'mission_letter_set',

@@ -91,8 +91,10 @@ Feito nesta janela (ROM IDENTICAL conferido com ca65/ld65 depois das trocas):
 - `root` $3453 `text_vprintf`: formatador estilo printf; copia o formato para um buffer local de 179 bytes, trata `%`, o flag `-` e a largura em dígitos (via `parse_decimal`), fecha com 0 e entrega o buffer a `text_print` junto com o terceiro argumento (modo).
 - `root` $3608 `text_printf` e $3619 `text_printf_mode1`: chamam `text_vprintf` com os argumentos variáveis e modo 0 ou 1.
 - `root` $2FB9 `text_print`: escreve a string no tilemap (`tilemap_write`, `tilemap_copy`, `tilemap_clear`) a partir da posição `$F188`/`$F18A`; se `$F188` sair de 0..30 volta para `$F18E`, se `$F18A` sair de 0..28 volta para 0.
-- `root` $2F8F `text_locate`: grava o primeiro argumento em `$F188` e o segundo em `$F18A` (valor negativo mantém o atual) e chama `RF_2F49`; $2FAC `text_row_set` grava só `$F18A`.
+- `root` $2F8F `text_locate`: grava o primeiro argumento em `$F188` e o segundo em `$F18A` (valor negativo mantém o atual) e chama `text_cursor_clamp`; $2FAC `text_row_set` grava só `$F18A`.
+- `root` $2F49 `text_cursor_clamp`: prende `$F188` em 0..31 e `$F18A` em 0..29.
+- `root` $33FD `long_to_decimal`: escreve em decimal o número de 32 bits do segundo argumento num buffer apontado pelo primeiro (ponteiro para ponteiro, que avança), recursivo por 10, dígito = valor + `'0'`; devolve a quantidade de dígitos.
 
-Não identificado (fica por endereço): o significado do bit 2 de `$EA89` e do byte `$F277`; `root` $229B chama `sound_effect(0)` (sensou, uarugo, scom), mas o efeito de 0 não está provado; o que o modo 0/1 muda dentro de `text_print`; `RF_2F49` (chamada depois de mudar a posição do texto).
+Não identificado (fica por endereço): o significado do bit 2 de `$EA89` e do byte `$F277`; `root` $229B chama `sound_effect(0)` (sensou, uarugo, scom), mas o efeito de 0 não está provado; o que o modo 0/1 muda dentro de `text_print`.
 
 Onde retomar: funções pequenas de `root` ainda sem nome (lista: rótulos `RF_` com até 9 instruções em `src/root.s`), por exemplo $23C0 e $66E1 (leem os campos +22 e +20 da carga do navio, `$E9A6 + 24×s`, ainda sem significado) e $59A3 (tabela `RD_8FDB`). Cada nome novo entra em `tools_snes/names.py`, na fonte e em `docs/NAMES.md`, e o build tem que continuar ROM IDENTICAL.

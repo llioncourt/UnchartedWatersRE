@@ -2308,7 +2308,7 @@ RL_2F36:
   k_jumpf RL_2F36
 RL_2F48:
   k_return
-RF_2F49:
+text_cursor_clamp:
   k_func 0
   k_ldla $F188
   k_ldri 0
@@ -2362,14 +2362,14 @@ RL_2F9E:
   k_ldlarg 13
   k_stla $F18A
 RL_2FA8:
-  k_call RF_2F49
+  k_call text_cursor_clamp
   k_return
 ; calls 1
 text_row_set:
   k_func 0
   k_ldlarg 11
   k_stla $F18A
-  k_call RF_2F49
+  k_call text_cursor_clamp
   k_return
 ; sys: tilemap_copy, tilemap_write, tilemap_clear, memcpy_long | calls 3
 text_print:
@@ -2945,7 +2945,7 @@ RL_33F0:
   k_ldl -2
   k_return
 ; calls 1
-RF_33FD:
+long_to_decimal:
   k_func 2
   k_longw $0C, $000D
   k_longd $19, $0000000A
@@ -2971,14 +2971,14 @@ RL_3429:
   k_long $02
   k_long $14
   k_pusharg 11
-  k_callx RF_33FD, 6
+  k_callx long_to_decimal, 6
   k_stl -2
   k_longw $0C, $000D
   k_longd $19, $0000000A
   k_long $1E
   k_long $14
   k_pusharg 11
-  k_callx RF_33FD, 6
+  k_callx long_to_decimal, 6
   k_ldl -2
   k_inc
   k_return
@@ -3108,7 +3108,7 @@ RL_353D:
   k_long $14
   k_leal -15
   k_pushl
-  k_callx RF_33FD, 6
+  k_callx long_to_decimal, 6
   k_swap
   k_ldln -23
   k_sub
